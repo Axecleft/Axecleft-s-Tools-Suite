@@ -54,7 +54,7 @@ Cliquez sur le titre pour ouvrir cette section.
 | **Vive / faible (pieds)** | Les rayons de la lumière. Vide : d'après les [Réglages de génération](fr-Réglages-de-génération). |
 | **Intelligent** | **Selon les réglages de génération (aléatoire)**, **Non**, **Oui, tout aléatoire**, ou **Oui, choisir les caractéristiques**. Demande D35E 3.1 ou plus récent et son compendium Tables d'objets intelligents ; c'est donc masqué sous Foundry 11. |
 | **Maudit** | **Non**, **Malédiction aléatoire (tables du SRD)**, un type de malédiction, ou l'une de vos malédictions personnalisées. Voir [Objets maudits](fr-Objets-maudits). |
-| **Indice gravé** | **Selon les réglages de génération (aléatoire)**, **Oui** ou **Non** : un motif ou une inscription qui laisse deviner son pouvoir. |
+| **Indice gravé** | **Selon les réglages de génération (aléatoire)**, **Oui** ou **Non** : un motif ou une inscription qui laisse deviner son pouvoir. Armes, armures et boucliers. |
 | **Identifié** | **Commencer identifié**. Sinon, les objets magiques commencent non identifiés. |
 | **Munitions** | Pour des munitions : combien de pièces. Les munitions magiques sont tarifées par 50. |
 | **Objets à créer** | Combien, **pour chaque cible**. Les parties aléatoires sont tirées pour chacun. |

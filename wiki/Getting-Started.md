@@ -13,7 +13,7 @@ Optional: **Babele** and a translation module (for example the French D35E trans
 ## Installing
 
 1. In Foundry's **Add-on Modules** tab, choose **Install Module** and paste the module's manifest URL (all of them are on [Install links](Install-Links)), or search for it by name.
-2. Install the modules you want. They don't depend on each other, but they recommend each other because each one adds to the shared windows.
+2. Install the modules you want. They don't depend on each other, but each one recommends all the others, so Foundry offers to install the rest of the suite with the first one you install: tick the ones you want. One link is enough to get them all.
 3. In your world, open **Game Settings → Manage Modules**, tick the modules and save. Foundry reloads the world.
 
 > **Foundry 11 users:** install the **1.11.x** downloads. The 1.14.x versions need Foundry 13 or 14.
@@ -38,7 +38,7 @@ The other modules each stand alone:
 | Module | What you get |
 |---|---|
 | **Axecleft's Hoard Editor** | The **Hoards** tab of the Treasure Generator (needs Gemstones, Armory or Curios for the Treasure Generator). See [Hoard Editor](Hoard-Editor). |
-| **Axecleft's Adventurers and Minions** | The character builder: Build, Random and Edit. See [Adventurers and Minions](Adventurers-and-Minions). |
+| **Axecleft's Adventurers and Minions** | The character builder (Build, Random and Edit), the [Creature Builder](AM-Creature-Builder) and the [encounter generator](AM-Encounters). See [Adventurers and Minions](Adventurers-and-Minions). |
 | **Axecleft's VooDoo** | Mobile accounts and the phone window. See [VooDoo](VooDoo). |
 | **Axecleft's Printable Sheets** | Print buttons and menu entries. See [Printable Sheets](Printable-Sheets). |
 | **Axecleft's Tool Suite** | The suite manager: modules on and off, update checks. See [Axecleft's Tool Suite](Axecleft's-Tools-Suite). |
@@ -54,7 +54,7 @@ All the tools are in the **Axecleft's Tools** group on Foundry's left toolbar, n
 - **Merchant Generator**: create, stock and restock merchants.
 - **Shop Tags**: tag compendium items with the shops that sell them.
 - **Random Trap Generator**: roll random traps by CR and create trap actors.
-- **Adventurers and Minions**: build, roll or edit characters and NPCs (with A&M).
+- **Adventurers and Minions**: build, roll or edit characters and NPCs, build creatures and encounters (with A&M).
 - **Mobile accounts**: create your players' phone accounts (with VooDoo).
 
 The Treasure Generator also has a **Treasure** button at the top of the **Items** sidebar.
@@ -68,6 +68,8 @@ The last button, **User Guide**, opens this wiki in your web browser.
 ## Tours
 
 Most windows have guided tours. Open **Configure Settings → Tour Management** and look under the module's name, or use **Tour of this tab** in a window's ⋮ menu (Foundry 13–14). On Foundry 11 the window's title bar has a **Tour** button instead. Players get tours for the windows they use too (the shop sheet, A&M, the VooDoo phone window).
+
+**Help on hover**: in a window that has a tour, turn on **Help on hover** in its ⋮ menu (Foundry 11: the **Help** button in its title bar), then rest the mouse on a part of the window. What the tour says about that part pops up beside it, without starting the tour.
 
 ## First things to set up
 

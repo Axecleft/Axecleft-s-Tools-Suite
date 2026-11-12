@@ -115,6 +115,8 @@ Foundry's own map, made for touch. Only when **Map** is on for the account.
 
 **Spell areas:** when a spell asks where its area goes, the window switches to the map by itself. Tap or drag where it goes, turn it with the arrow buttons (cones, lines), then **Place** or **Cancel**. D35E places it and finds its targets as on a computer.
 
+**Picking a spot:** when another module asks for a spot on the map (setting a trap from a [trap kit](Trap-Kits#setting-a-trap)), the window switches to the map and asks you to tap it. Dragging still moves the map; **Cancel** gives up. Then it goes back to where you were.
+
 The map stops drawing while another view is showing, to save the battery.
 
 <a id="menu"></a>
@@ -123,14 +125,16 @@ The map stops drawing while another view is showing, to save the battery.
 | Section | What it does |
 |---|---|
 | **Shops and loot** | The merchants and loot piles on the scene, and party storage, that are open to you. Tap one to open its sheet (no map needed). |
-| **Tools** | The one-click buttons a player may use: Axecleft's Tools (My Traps, Crafting and the rest) and other modules' buttons. Buttons that work by clicking on the map are left out. |
+| **Tools** | The one-click buttons a player may use: Axecleft's Tools (My Traps, Crafting and the rest) and other modules' buttons, each listed once. Buttons that work by clicking on the map are left out. After a crafting request is sent, the phone shows its Chat, where the checks are rolled. |
 | **Sidebar** | Journal, Items, Compendiums and Roll Tables, opened at the phone's width. |
-| **Hotbar** | Your macros, page by page (1 to 5). Tap one to run it. |
+| **Hotbar** | Your macros, page by page (1 to 5). Tap one to run it. **Add a macro** puts one in the first empty slot of the page shown (your desktop account's hotbar macros first, then every macro you can run, with a search); **×** takes one off. **Copy my desktop hotbar** puts your desktop account's macros in the same slots. |
 
 Every window opened on the phone keeps to the screen's width and height. A journal's page list starts folded: tap its button to open it.
 
 ### Good to know
 
+- **Macros:** a mobile account owns the same macros as its player (a macro made by dragging an item to the hotbar belongs to that player alone), so the phone can run them.
+- **Token Action HUD** stays off on a mobile account (it would show over the window and does nothing there). The same browser logged in with a normal account still has it.
 - **Lost connection:** the window shows *Reconnecting…* and reloads once the server answers again, also after the phone was asleep.
 - **Home screen:** add the page to the phone's home screen to open it like an app.
 - **Shared phone:** each account keeps its own phone choices (last tab and view, picked creature, map eye), so several mobile accounts can share one phone.

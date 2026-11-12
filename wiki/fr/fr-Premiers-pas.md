@@ -13,7 +13,7 @@ Facultatif : **Babele** et un module de traduction (par exemple la traduction fr
 ## Installation
 
 1. Dans l'onglet **Modules complémentaires** de Foundry, choisissez **Installer un module** et collez l'URL du manifeste du module (tous sont sur [Liens d'installation](fr-Liens-d'installation)), ou cherchez-le par son nom.
-2. Installez les modules voulus. Ils ne dépendent pas les uns des autres, mais se recommandent mutuellement, car chacun enrichit les fenêtres partagées.
+2. Installez les modules voulus. Ils ne dépendent pas les uns des autres, mais chacun recommande tous les autres : avec le premier que vous installez, Foundry propose d'installer le reste de la suite ; cochez ceux que vous voulez. Un seul lien suffit pour tout avoir.
 3. Dans votre monde, ouvrez **Paramètres du jeu → Gérer les modules**, cochez les modules et enregistrez. Foundry recharge le monde.
 
 > **Utilisateurs de Foundry 11 :** installez les téléchargements **1.11.x**. Les versions 1.14.x demandent Foundry 13 ou 14.
@@ -38,7 +38,7 @@ Les autres modules fonctionnent chacun seul :
 | Module | Ce qu'il apporte |
 |---|---|
 | **Éditeur de trésors d'Axecleft** | L'onglet **Trésors** du Générateur de trésors (demande les Gemmes, l'Armurerie ou les Curiosités pour le Générateur de trésors). Voir [Éditeur de trésors](fr-Éditeur-de-trésors). |
-| **Aventuriers et Serviteurs d'Axecleft** | Le créateur de personnages : création, aléatoire et modification. Voir [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs). |
+| **Aventuriers et Serviteurs d'Axecleft** | Le créateur de personnages (création, aléatoire et modification), le [Créateur de créatures](fr-AS-Créateur-de-créatures) et le [Générateur de rencontres](fr-AS-Générateur-de-rencontres). Voir [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs). |
 | **VooDoo d'Axecleft** | Les comptes mobiles et la fenêtre du téléphone. Voir [VooDoo](fr-VooDoo). |
 | **Fiches imprimables d'Axecleft** | Des boutons et des entrées de menu pour imprimer. Voir [Fiches imprimables](fr-Fiches-imprimables). |
 | **Suite d'outils d'Axecleft** | Le gestionnaire de la suite : activer et désactiver les modules, vérifier les mises à jour. Voir [Suite d'outils d'Axecleft](fr-Suite-d'outils-Axecleft). |
@@ -54,7 +54,7 @@ Tous les outils sont dans le groupe **Outils d'Axecleft** de la barre d'outils d
 - **Générateur de marchands** : créer, approvisionner et réapprovisionner des marchands.
 - **Étiquettes de boutique** : étiqueter les objets des compendiums avec les boutiques qui les vendent.
 - **Générateur de pièges aléatoires** : tirer des pièges aléatoires par FP et créer des acteurs pièges.
-- **Aventuriers et Serviteurs** : créer, tirer au hasard ou modifier des personnages et des PNJ (avec A&M).
+- **Aventuriers et Serviteurs** : créer, tirer au hasard ou modifier des personnages et des PNJ, créer des créatures et des rencontres (avec A&M).
 - **Comptes mobiles** : créer les comptes de téléphone de vos joueurs (avec VooDoo).
 
 Le Générateur de trésors a aussi un bouton **Trésor** en haut de la barre latérale **Objets**.
@@ -68,6 +68,8 @@ Le dernier bouton, **Guide d'utilisation**, ouvre ce wiki dans votre navigateur,
 ## Visites guidées
 
 La plupart des fenêtres ont des visites guidées. Ouvrez **Configurer les paramètres → Gestion des visites guidées** et regardez sous le nom du module, ou utilisez **Visite de cet onglet** dans le menu **⋮** d'une fenêtre (Foundry 13–14). Sous Foundry 11, la barre de titre de la fenêtre a un bouton **Visite** à la place. Les joueurs ont aussi des visites guidées pour les fenêtres qu'ils utilisent (la feuille de boutique, A&M, la fenêtre du téléphone VooDoo).
+
+**Aide au survol** : dans une fenêtre qui a une visite guidée, activez **Aide au survol** dans son menu **⋮** (Foundry 11 : le bouton **Aide** de sa barre de titre), puis laissez la souris sur une partie de la fenêtre. Ce que la visite dit de cette partie s'affiche à côté, sans lancer la visite.
 
 ## Premiers réglages
 

@@ -16,7 +16,7 @@ Install **Axecleft's Tool Suite** from Foundry's **Add-on Modules → Install Mo
 
 `https://github.com/Axecleft/Axecleft-s-Tools-Suite/releases/latest/download/module.json`
 
-It offers Traps, Poisons, and Diseases, Armory, Curios, Gemstones and Adventurers and Minions as recommended modules.
+The Tool Suite is one module for both Foundry versions, so it doesn't list the others as recommended modules: their links differ between Foundry 11 and 13–14. To install the whole suite with one link, install any other suite module for your Foundry version instead: each one recommends all the others, the Tool Suite included (see [Install links](Install-Links)).
 
 ## The modules
 
@@ -27,7 +27,7 @@ It offers Traps, Poisons, and Diseases, Armory, Curios, Gemstones and Adventurer
 | Axecleft's Armory | Weapon and armor generation and crafting. | [Armory](https://github.com/Axecleft/Armory) | [Armory-v11](https://github.com/Axecleft/Armory-v11) |
 | Axecleft's Curios | Magic items, consumables, spellbooks and psionics. | [Curios](https://github.com/Axecleft/Curios) | [Curios-v11](https://github.com/Axecleft/Curios-v11) |
 | Axecleft's Gemstones | Gems, jewelry and art objects with the Treasure Generator. | [Axeclefts-Gemstones](https://github.com/Axecleft/Axeclefts-Gemstones) | [Axeclefts-Gemstones-v11](https://github.com/Axecleft/Axeclefts-Gemstones-v11) |
-| Axecleft's Adventurers and Minions | Complete characters and NPCs: build, random and edit. See [Adventurers and Minions](Adventurers-and-Minions). | [Axeclefts-Adventurers-Minions](https://github.com/Axecleft/Axeclefts-Adventurers-Minions) | [Axeclefts-Adventurers-Minions-v11](https://github.com/Axecleft/Axeclefts-Adventurers-Minions-v11) |
+| Axecleft's Adventurers and Minions | Complete characters and NPCs (build, random and edit), creatures and encounters. See [Adventurers and Minions](Adventurers-and-Minions). | [Axeclefts-Adventurers-Minions](https://github.com/Axecleft/Axeclefts-Adventurers-Minions) | [Axeclefts-Adventurers-Minions-v11](https://github.com/Axecleft/Axeclefts-Adventurers-Minions-v11) |
 | Axecleft's Hoard Editor | Treasure hoards: build, fill, place and share out. | [Axeclefts-Hoard-Editor](https://github.com/Axecleft/Axeclefts-Hoard-Editor) | [Axeclefts-Hoard-Editor-v11](https://github.com/Axecleft/Axeclefts-Hoard-Editor-v11) |
 | Axecleft's VooDoo | A mobile character sheet for players' phones. See [VooDoo](VooDoo). | [Axeclefts-VooDoo](https://github.com/Axecleft/Axeclefts-VooDoo) | [Axeclefts-VooDoo-v11](https://github.com/Axecleft/Axeclefts-VooDoo-v11) |
 | Axecleft's Printable Sheets | Paper character sheets, stat blocks, merchants, loot, hoards and traps. | [Axeclefts-Printable-Sheets](https://github.com/Axecleft/Axeclefts-Printable-Sheets) | [Axeclefts-Printable-Sheets-v11](https://github.com/Axecleft/Axeclefts-Printable-Sheets-v11) |

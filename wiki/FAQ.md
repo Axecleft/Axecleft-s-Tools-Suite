@@ -8,6 +8,12 @@ In D35E's Game Master Tools, in the **Axecleft's Tools** group. See [Getting Sta
 **Which modules do I need?**
 Any one of them works alone. Each adds its part to the shared tools: Armory (weapons and armor), Curios (potions, scrolls, wands, wondrous items), Gemstones (gems, art and jewelry), Traps (traps, poisons, diseases). The Treasure Generator, Merchant Generator and Crafting come with whichever modules ship them.
 
+**Can I install the whole suite at once?**
+Yes. Install any one module (except the Tool Suite manager) with the link for your Foundry version: it recommends all the others, and Foundry offers to install them with it. See [Install links](Install-Links).
+
+**What does a part of a window do?**
+Turn on **Help on hover** in the window's ⋮ menu (Foundry 11: its **Help** button) and rest the mouse on that part: its tour text pops up. Windows with tours have it.
+
 **Something is missing on Foundry 11.**
 Intelligent items need D35E 3.1 or later, so their options are hidden on Foundry 11.
 
@@ -54,6 +60,15 @@ It's the **Hoards** tab of the Treasure Generator, and the **Hoard Editor** butt
 
 **A player can't create a character.**
 Without Foundry's **Create New Actors** permission, A&M asks a logged-in GM to create it. A GM must be logged in, and **Players build through the GM** must be on. See [Adventurers and Minions](Adventurers-and-Minions).
+
+**Players can't find Build a creature.**
+The Creature Builder is the GM's unless the world setting **Players can build creatures** is on. See [Creature Builder](AM-Creature-Builder#settings).
+
+**My creature's CR looks wrong.**
+The builder doesn't decide CR for you. On Review, compare it with **Similar SRD creatures** (the SRD's own method) and D35E's estimate, and use either, or type your own on Basics. See [Creature Builder](AM-Creature-Builder#review).
+
+**The encounter generator finds nothing.**
+Choose **Any** for climate, terrain or type, or another difficulty. With a climate or terrain chosen, only creatures whose environment line matches are found. Your own NPCs need a CR, no player owner, and **Include this world's NPCs** ticked; one without an organization line comes alone. See [Encounter generator](AM-Encounters).
 
 **I added classes or feats to a compendium and A&M doesn't show them.**
 A&M reads races, classes and feats once a session. Press **Reload races, classes and feats** on its start page.

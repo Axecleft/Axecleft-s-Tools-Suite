@@ -1,12 +1,12 @@
 # Adventurers and Minions
 
-**Where:** **Axecleft's Tools → Adventurers and Minions**, the **Build a character** button at the top of the Actors directory, or the **Adventurers and Minions** button in the token controls. To change an existing actor: **Edit with Adventurers and Minions** in the actor's right-click menu in the Actors directory, or on its sheet (see [Opening it](#opening-it)).
+**Where:** **Axecleft's Tools → Adventurers and Minions**, the **Build a character** button at the top of the Actors directory, or the **Adventurers and Minions** button in the token controls. To change an existing actor: **Edit with Adventurers and Minions** in the actor's right-click menu in the Actors directory, or on its sheet (see [Opening it](#opening-it)). To change an NPC's racial Hit Dice, attacks and abilities: **Edit with the Creature Builder** in its right-click menu.
 
-Make complete D35E characters and NPCs: build one step by step, roll random ones (one or many at once), or edit an existing actor and add or change its classes and levels. You choose race, ability scores, classes, hit points, skills, feats, spells and gear; D35E works out BAB, saves, skills, AC, attacks and class features from your choices, as its own level-up window does. The SRD rules are checked and shown, never enforced.
+Make complete D35E characters and NPCs: build one step by step, roll random ones (one or many at once), or edit an existing actor and add or change its classes and levels. Build monsters with the **Creature Builder**, and let the **encounter generator** suggest encounters for your party. You choose race, ability scores, classes, hit points, skills, feats, spells and gear; D35E works out BAB, saves, skills, AC, attacks and class features from your choices, as its own level-up window does. The SRD rules are checked and shown, never enforced.
 
 Adventurers and Minions (A&M) replaces the earlier Ability Assigner and Class Assigner: **Build a character** and **Edit an actor** do their jobs.
 
-> 📷 **Screenshot:** the Adventurers and Minions start page, with the three large choices, the Recent list and the GM buttons.
+> 📷 **Screenshot:** the Adventurers and Minions start page, with the five large choices, the Recent list and the GM buttons.
 
 ## Pages of this guide
 
@@ -16,6 +16,8 @@ Adventurers and Minions (A&M) replaces the earlier Ability Assigner and Class As
 | [Random character](AM-Random) | Random characters and NPCs, several at once, a prestige class, the owner. |
 | [Edit an actor](AM-Edit) | Reading an actor back into the steps, trading in gear, the backup copy. |
 | [Variants and builds](AM-Variants-and-Builds) | Variant classes, class feature variants, domain wizards, spontaneous casting, gestalt, Build profiles and Prestige requirements. |
+| [Creature Builder](AM-Creature-Builder) | Monsters from racial Hit Dice and SRD parts, templates and lycanthropes, a random creature at a CR, homebrew components, editing any NPC. |
+| [Encounter generator](AM-Encounters) | Encounters for your party by EL, climate, terrain and type, from the creatures' own organizations; placing them on the scene. |
 
 ## Versions
 
@@ -28,7 +30,7 @@ Adventurers and Minions (A&M) replaces the earlier Ability Assigner and Class As
 
 Everything else works the same on both.
 
-A&M recommends **Axecleft's Gemstones** (the Treasure Generator, for the treasure a character's wealth buys; Armory and Curios have it too), **Axecleft's Armory** (masterwork and magic arms and armor, special materials and abilities) and **Axecleft's Curios** (potions, scrolls, wands, rings and wondrous items in a character's treasure). It works without them.
+A&M recommends the rest of the suite, so installing it offers to install the other modules too. **Axecleft's Gemstones** has the Treasure Generator, for the treasure a character's wealth buys (Armory and Curios have it too); **Axecleft's Armory** masterwork and magic arms and armor, special materials and abilities; **Axecleft's Curios** potions, scrolls, wands, rings and wondrous items; **Axecleft's Traps, Poisons, and Diseases** the condition buffs special attacks use. It works without them.
 
 <a id="opening-it"></a>
 ## Opening it
@@ -39,6 +41,7 @@ A&M recommends **Axecleft's Gemstones** (the Treasure Generator, for the treasur
 | **Build a character** (top of the Actors directory) | The start page. |
 | **Adventurers and Minions** button in the token controls | Edit on the selected token's actor when you own it; otherwise the start page. |
 | **Edit with Adventurers and Minions** (an actor's right-click menu in the Actors directory) | That actor, read into the steps (see [Edit an actor](AM-Edit)). |
+| **Edit with the Creature Builder** (an NPC's right-click menu in the Actors directory) | That NPC in the [Creature Builder](AM-Creature-Builder). |
 | An actor's sheet: the **⋮** menu (Foundry 13–14) or the A&M button in the title bar (Foundry 11) | The same, for that actor. |
 
 ## Who can use it
@@ -58,6 +61,8 @@ A&M is for players too.
 | **Build a character** | Choose everything, step by step. See [Build a character](AM-Build). A character you were building is kept in this browser: **Continue…** goes back to it. |
 | **Random character** | Pick what matters (race, class, level…) and A&M chooses the rest. See [Random character](AM-Random). |
 | **Edit an actor** | Read an existing actor back into the steps and change it. See [Edit an actor](AM-Edit). |
+| **Build a creature** | The Creature Builder: racial Hit Dice, attacks and abilities from the SRD bestiary or your own, or a random creature at a CR. See [Creature Builder](AM-Creature-Builder). GM only unless **Players can build creatures** is on. |
+| **Build an encounter** | GM only. Encounters for your party by EL, climate and terrain, from the creatures' own organizations. See [Encounter generator](AM-Encounters). |
 | **Recent** | The last characters you made or edited in this browser, with **Edit** and **Sheet** buttons to edit them again or open their sheets. |
 | **Build profiles** | GM only. The builds A&M follows for each class. See [Build profiles](AM-Variants-and-Builds#build-profiles). |
 | **Prestige requirements** | GM only. What A&M checks before each prestige class. See [Prestige requirements](AM-Variants-and-Builds#prestige-requirements). |
@@ -67,7 +72,9 @@ While A&M works (Generate, Roll again, Choose for me, Standard gear, Fill in wha
 
 ## Tours
 
-Every page of the window has a tour: the start page, Random, Edit an actor, each step, and (GM) Build profiles and Prestige requirements. Start one from **Configure Settings → Tour Management**, or for the page shown from the window's **⋮** menu → **Tour of this tab** (Foundry 11: the window's **Tour** button). Players can take them too.
+Every page of the window has a tour: the start page, Random, Edit an actor, each step, and (GM) Build profiles and Prestige requirements. The Creature Builder and the encounter generator don't have tours yet: this guide's pages describe them. Start one from **Configure Settings → Tour Management**, or for the page shown from the window's **⋮** menu → **Tour of this tab** (Foundry 11: the window's **Tour** button). Players can take them too.
+
+**Help on hover**: in the window's **⋮** menu (Foundry 11: its **Help** button), turn it on and rest the mouse on a part of the window to see what that part's tour says about it.
 
 When the character being built has no levels yet, a step's tour shows a sample character (a human ranger 3 / rogue 1) so it has something to point at. Your character comes back when the tour ends; the sample is never saved.
 
@@ -89,3 +96,4 @@ When the character being built has no levels yet, a step's tour shows a sample c
 | **Multiclass XP penalty** | On | A character with the SRD multiclass XP penalty gets a **Multiclass XP Penalty** trait that reduces the XP it gains. See [Classes and levels](AM-Build#classes-and-levels). |
 | **Variant classes** | On | The Unearthed Arcana variant classes, class feature variants and domain wizards. Off: they're hidden. See [Variants and builds](AM-Variants-and-Builds). |
 | **Spontaneous casting** | Off | Every caster casts spontaneously. See [Spontaneous casting](AM-Variants-and-Builds#spontaneous-casting). |
+| **Players can build creatures** | Off | Players can open the Creature Builder, make new creatures (through the GM, as characters are) and edit the NPCs they own. Off: the Creature Builder is the GM's only. Homebrew components are always the GM's. See [Creature Builder](AM-Creature-Builder). |

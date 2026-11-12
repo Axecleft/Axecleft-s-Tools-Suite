@@ -24,12 +24,15 @@ Turn each one on or off with **Random light**, **Random intelligence** and **Ins
 |---|---|---|---|---|
 | Magic melee weapons | 30% | 20 / 40 ft | 1% | 15% |
 | Magic ranged weapons | off | 20 / 40 ft | 1% | 15% |
-| Magic armor and shields | 5% | 10 / 20 ft | 1% | — |
-| Other permanent magic items | 1% | 5 / 10 ft | 1% | — |
+| Magic armor and shields | 5% | 10 / 20 ft | 1% | 30% |
+| Other permanent magic items | 1% | 5 / 10 ft | 1% | 30% |
 
 Each cell has a tick box (on or off) and a percentage. These are the defaults:
-- **SRD:** 30% of magic melee weapons shed light (like a *light* spell: 20 ft bright, 40 ft dim), and ranged weapons don't. 15% of weapons carry an inscription that hints at their power. Fewer than 1% of permanent items are intelligent (never potions, scrolls, wands or ammunition).
-- **House rules:** light on armor, shields and other items.
+- **SRD:** 30% of magic melee weapons shed light (like a *light* spell: 20 ft bright, 40 ft dim), and ranged weapons don't. 15% of weapons carry an inscription that hints at their power, and 30% of rings, rods, staffs, wands and wondrous items (the Other row; never potions or scrolls). Fewer than 1% of permanent items are intelligent (never potions, scrolls, wands or ammunition), and **items with charges are never intelligent**: staffs, and rings and rods with charges.
+- **House rules:** light on armor, shields and other items. Inscription hints on armor and shields (the SRD gives none; 30% is the DMG's figure).
+- **Items with charges can be intelligent (house rule)**: off by default. Tick it to let staffs, and rings and rods with charges, roll intelligence too. Wands, potions and scrolls never do.
+
+An inscription hint shows in the item's description, and a vaguer line in its unidentified description.
 
 > **Foundry 11:** the Intelligent column and options are hidden, because D35E 2.4.3 doesn't support intelligent items.
 

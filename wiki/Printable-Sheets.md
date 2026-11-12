@@ -4,7 +4,9 @@
 
 Print D35E actors on paper: characters, NPCs and monsters as a character sheet or a stat block, and merchants, loot piles, hoards, traps and companions in layouts of their own. The print dialog opens with the sheet (no pop-up window, so it works in the Foundry desktop app and in browsers). Choose your printer, or **Save as PDF**.
 
-Axecleft's Printable Sheets is for Foundry 13 and 14.
+Axecleft's Printable Sheets runs on Foundry 13 and 14 (versions 1.14.x) and on Foundry 11 (Axecleft's Printable Sheets for v11, versions 1.11.x).
+
+The printed sheets are in the world's language: every label, heading and worked-out line, and the buttons, menu entries and settings, go through the suite's translation files (see [Languages](Languages)). French is included.
 
 > 📷 **Screenshot:** an actor sheet's title bar with the Print button, and the Actors sidebar right-click menu with the Print entries
 
@@ -12,6 +14,7 @@ Axecleft's Printable Sheets is for Foundry 13 and 14.
 
 - **From the sheet:** click **Print** in the sheet's title bar (or its menu). It prints in the layout set for that kind of actor (see [Choosing the layout](#choosing-the-layout)).
 - **From the Actors sidebar:** right-click a character or NPC and choose **Print: Classic 3.5 sheet**, **Print: eTools-style sheet** or **Print: Monster Manual stat block**. The menu always offers every layout.
+- **A spellbook:** a spellcaster's sheet has a **Spellbook** button in its title bar (**Print Spellbook** in its menu), and the Actors sidebar menu has **Print: Spellbook (two columns)**. See [Spellbook](#spellbook).
 
 Players can print any character they can at least observe. Merchants, loot piles, hoards, traps and companions print in their own layout, picked by what the actor is: see [Merchants, loot, hoards, traps and companions](#merchants-loot-hoards-traps-and-companions).
 
@@ -28,6 +31,13 @@ Three layouts:
 | **Monster Manual stat block** | The familiar stat block (Hit Dice, Initiative, Speed, Armor Class, Base Attack/Grapple, Attack, Full Attack, Space/Reach, Special Attacks, Special Qualities, Saves, Abilities, Skills, Feats), the ecology lines (Environment, Organization, Challenge Rating, Treasure, Alignment, Advancement, Level Adjustment), spells if any, then the actor's biography as its description. |
 
 > 📷 **Screenshot:** page 1 of the Classic 3.5 sheet beside a Monster Manual stat block
+
+<a id="spellbook"></a>
+### Spellbook
+
+**Spellbook (two columns)** prints a caster's spells (or a manifester's powers) as the Player's Handbook lays them out: each spell's name, school, level, components, casting time, range, area or targets, duration, saving throw and spell resistance, then its full description. The numbers are worked out for this caster, as D35E does when the spell is cast: caster level, save DC, ranges and durations, and the values that grow with level. It's offered only for actors with spells.
+
+> 📷 **Screenshot:** a page of the two-column spellbook.
 
 ### The eTools-style sheet
 
@@ -48,7 +58,8 @@ Three layouts:
 - **Attack lines** are built from the actor's attack items (natural attacks and weapon attacks): attack bonus = BAB + ability + size + the item's attack bonus (+1 for Weapon Focus). Secondary natural attacks get –5 (or –2 with Multiattack) and half Strength to damage. Iterative attacks are added for high base attack bonuses. Actors without attack items use their equipped weapons.
 - **Space/Reach** follow the size table: humanoid-shaped creatures (humanoids, giants, outsiders, fey) are tall, others long.
 - **Special Attacks** are picked from the actor's abilities by name (breath weapon, gaze, poison, improved grab, rend, spell-like abilities…). Everything else goes under **Special Qualities**.
-- **Ecology lines** that D35E doesn't store print as blank lines to fill in.
+- **Ecology lines**: **Treasure** prints D35E's treasure setting (Standard, Double standard, None, or the coins, goods and items %); **Organization** what the [Creature Builder](AM-Creature-Builder) records; **Level Adjustment** the race item's and templates' level adjustment; **Advancement** D35E's advancement table (*6–8 HD (Large); 9–15 HD (Huge)*, or *By character class*). Lines with nothing stored print blank, to fill in.
+- **Notes**: the actor's notes print under the stat block (the Creature Builder writes an SRD-style Combat section there). Inline rolls such as `[[/r 1d3]]` print as their dice.
 
 <a id="merchants-loot-hoards-traps-and-companions"></a>
 ## Merchants, loot, hoards, traps and companions

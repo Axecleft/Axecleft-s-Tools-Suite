@@ -16,8 +16,8 @@ Crafting comes with Armory, Curios and Traps. Each module adds its own tabs to t
 | **Crafter** | The character who makes the item. Players pick from the characters they own; the GM from every character and NPC. |
 | Tabs | One per kind of item: arms and armor, specific magic arms, socket crystals, scrolls and potions, wondrous items, alchemy, psionic items, trap kits, magic traps. See [Crafting Tabs](Crafting-Tabs). |
 | Summary | What the item needs and whether the crafter has it, marked ✔ or ✘: the feat, caster level, each spell, alignment, class, level, skill ranks, gp and XP. Then the cost, the time and the checks. |
-| **Send for approval** / **Send to the GM** | A player's button. The request goes to the GM as a chat card. |
-| **Approve and craft now** | The GM's button. Skips the request step. |
+| **Send for approval** / **Send to the GM** | A player's button. The request goes to the GM as a chat card, and the window closes: the next steps are on the card. On a phone with [VooDoo](VooDoo), the phone shows its Chat. |
+| **Approve and craft now** | The GM's button. Skips the request step; the window closes too. |
 | **Update the request** | Shown while you're editing a request from its card. |
 
 Notes on the window:
@@ -109,6 +109,7 @@ The chat card follows the request from start to finish.
 - **Edit**: the GM opens the request in the Crafting window, changes it, and presses **Update the request**. The card says "edited by the GM".
 - **Checks rolled as**: change the roll mode on the card. With a blind roll, the GM resolves the result.
 - If the crafter can't pay when the GM approves, the card says so: reject or edit the request.
+- **The end is announced.** The card is updated where it is, often far up the chat, so when an item is finished (or fails, or its materials are ruined) a short line also goes to the bottom of the chat, *Finished — Poison dart trap kit is in Lyra's inventory*, seen by the same people as the card, with a notification.
 
 ## Settings
 

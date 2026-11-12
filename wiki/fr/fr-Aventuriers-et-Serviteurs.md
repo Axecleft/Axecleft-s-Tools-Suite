@@ -1,12 +1,12 @@
 # Aventuriers et Serviteurs
 
-**Où :** **Outils d'Axecleft → Aventuriers et Serviteurs**, le bouton **Créer un personnage** en haut de la barre latérale des Acteurs, ou le bouton **Aventuriers et Serviteurs** de la barre d'outils des tokens. Pour changer un acteur existant : **Modifier avec Aventuriers et Serviteurs** dans le menu du clic droit de l'acteur dans la barre latérale des Acteurs, ou sur sa fiche (voir [L'ouvrir](#opening-it)).
+**Où :** **Outils d'Axecleft → Aventuriers et Serviteurs**, le bouton **Créer un personnage** en haut de la barre latérale des Acteurs, ou le bouton **Aventuriers et Serviteurs** de la barre d'outils des tokens. Pour changer un acteur existant : **Modifier avec Aventuriers et Serviteurs** dans le menu du clic droit de l'acteur dans la barre latérale des Acteurs, ou sur sa fiche (voir [L'ouvrir](#opening-it)). Pour changer les dés de vie raciaux, les attaques et les propriétés d'un PNJ : **Modifier avec le Créateur de créatures** dans son menu du clic droit.
 
-Créez des personnages et des PNJ D35E complets : construisez-en un étape par étape, tirez-en au hasard (un ou plusieurs d'un coup), ou modifiez un acteur existant pour ajouter ou changer ses classes et ses niveaux. Vous choisissez la race, les valeurs de caractéristiques, les classes, les points de vie, les compétences, les dons, les sorts et l'équipement ; D35E calcule le BBA, les jets de sauvegarde, les compétences, la CA, les attaques et les aptitudes de classe d'après vos choix, comme le fait sa propre fenêtre de passage de niveau. Les règles du SRD sont vérifiées et affichées, jamais imposées.
+Créez des personnages et des PNJ D35E complets : construisez-en un étape par étape, tirez-en au hasard (un ou plusieurs d'un coup), ou modifiez un acteur existant pour ajouter ou changer ses classes et ses niveaux. Vous choisissez la race, les valeurs de caractéristiques, les classes, les points de vie, les compétences, les dons, les sorts et l'équipement ; D35E calcule le BBA, les jets de sauvegarde, les compétences, la CA, les attaques et les aptitudes de classe d'après vos choix, comme le fait sa propre fenêtre de passage de niveau. Les règles du SRD sont vérifiées et affichées, jamais imposées. Créez des monstres avec le **Créateur de créatures**, et laissez le **Générateur de rencontres** proposer des rencontres pour votre groupe.
 
 Aventuriers et Serviteurs (A&M) remplace les anciens Ability Assigner et Class Assigner : **Créer un personnage** et **Modifier un acteur** font leur travail.
 
-> 📷 **Capture d'écran :** la page d'accueil d'Aventuriers et Serviteurs, avec les trois grands choix, la liste des récents et les boutons du MJ.
+> 📷 **Capture d'écran :** la page d'accueil d'Aventuriers et Serviteurs, avec les cinq grands choix, la liste des récents et les boutons du MJ.
 
 ## Pages de ce guide
 
@@ -16,6 +16,8 @@ Aventuriers et Serviteurs (A&M) remplace les anciens Ability Assigner et Class A
 | [Personnage aléatoire](fr-AS-Personnages-aléatoires) | Personnages et PNJ aléatoires, plusieurs d'un coup, une classe de prestige, le propriétaire. |
 | [Modifier un acteur](fr-AS-Modifier-un-acteur) | Relire un acteur dans les étapes, revendre de l'équipement, la copie de sauvegarde. |
 | [Variantes et profils](fr-AS-Variantes-et-profils) | Classes variantes, variantes d'aptitudes de classe, magiciens à domaine, incantation spontanée, gestalt, profils de jeu et conditions des classes de prestige. |
+| [Créateur de créatures](fr-AS-Créateur-de-créatures) | Des monstres à partir de dés de vie raciaux et d'éléments du SRD, archétypes et lycanthropes, une créature aléatoire à un FP donné, composants maison, modification de n'importe quel PNJ. |
+| [Générateur de rencontres](fr-AS-Générateur-de-rencontres) | Des rencontres pour votre groupe selon le NR, le climat, le terrain et le type, d'après l'organisation des créatures ; les placer sur la scène. |
 
 ## Versions
 
@@ -28,7 +30,7 @@ Aventuriers et Serviteurs (A&M) remplace les anciens Ability Assigner et Class A
 
 Tout le reste fonctionne de la même façon sur les deux.
 
-A&M recommande les **Gemmes d'Axecleft** (le Générateur de trésors, pour le trésor que la richesse d'un personnage achète ; l'Armurerie et les Curiosités l'ont aussi), l'**Armurerie d'Axecleft** (armes et armures de maître et magiques, matériaux et propriétés spéciaux) et les **Curiosités d'Axecleft** (potions, parchemins, baguettes, anneaux et objets merveilleux dans le trésor d'un personnage). Il fonctionne sans eux.
+A&M recommande le reste de la suite : l'installer propose d'installer aussi les autres modules. Les **Gemmes d'Axecleft** ont le Générateur de trésors, pour le trésor que la richesse d'un personnage achète (l'Armurerie et les Curiosités l'ont aussi) ; l'**Armurerie d'Axecleft** les armes et armures de maître et magiques, les matériaux et propriétés spéciaux ; les **Curiosités d'Axecleft** les potions, parchemins, baguettes, anneaux et objets merveilleux ; **Pièges, poisons et maladies d'Axecleft** les buffs d'état qu'utilisent les attaques spéciales. Il fonctionne sans eux.
 
 <a id="opening-it"></a>
 ## L'ouvrir
@@ -39,6 +41,7 @@ A&M recommande les **Gemmes d'Axecleft** (le Générateur de trésors, pour le t
 | **Créer un personnage** (en haut de la barre latérale des Acteurs) | La page d'accueil. |
 | Bouton **Aventuriers et Serviteurs** de la barre d'outils des tokens | La modification de l'acteur du token sélectionné si vous en êtes propriétaire ; sinon la page d'accueil. |
 | **Modifier avec Aventuriers et Serviteurs** (menu du clic droit d'un acteur dans la barre latérale des Acteurs) | Cet acteur, relu dans les étapes (voir [Modifier un acteur](fr-AS-Modifier-un-acteur)). |
+| **Modifier avec le Créateur de créatures** (menu du clic droit d'un PNJ dans la barre latérale des Acteurs) | Ce PNJ dans le [Créateur de créatures](fr-AS-Créateur-de-créatures). |
 | La fiche d'un acteur : le menu **⋮** (Foundry 13–14) ou le bouton A&M de la barre de titre (Foundry 11) | La même chose, pour cet acteur. |
 
 <a id="who-can-use-it"></a>
@@ -59,6 +62,8 @@ A&M est aussi pour les joueurs.
 | **Créer un personnage** | Tout choisir, étape par étape. Voir [Créer un personnage](fr-AS-Créer-un-personnage). Un personnage que vous étiez en train de créer est gardé dans ce navigateur : **Reprendre…** vous y ramène. |
 | **Personnage aléatoire** | Choisissez ce qui compte (race, classe, niveau…) et A&M choisit le reste. Voir [Personnage aléatoire](fr-AS-Personnages-aléatoires). |
 | **Modifier un acteur** | Relire un acteur existant dans les étapes et le changer. Voir [Modifier un acteur](fr-AS-Modifier-un-acteur). |
+| **Créer une créature** | Le Créateur de créatures : dés de vie raciaux, attaques et propriétés tirés du bestiaire du SRD ou de vos composants, ou une créature aléatoire à un FP donné. Voir [Créateur de créatures](fr-AS-Créateur-de-créatures). Réservé au MJ, sauf si **Les joueurs peuvent créer des créatures** est activé. |
+| **Créer une rencontre** | MJ seulement. Des rencontres pour votre groupe selon le NR, le climat et le terrain, d'après l'organisation des créatures. Voir [Générateur de rencontres](fr-AS-Générateur-de-rencontres). |
 | **Récents** | Les derniers personnages créés ou modifiés dans ce navigateur, avec les boutons **Modifier** et **Feuille** pour les modifier de nouveau ou ouvrir leur fiche. |
 | **Profils de jeu** | MJ seulement. Les profils qu'A&M suit pour chaque classe. Voir [Profils de jeu](fr-AS-Variantes-et-profils#build-profiles). |
 | **Conditions des classes de prestige** | MJ seulement. Ce qu'A&M vérifie avant chaque classe de prestige. Voir [Conditions des classes de prestige](fr-AS-Variantes-et-profils#prestige-requirements). |
@@ -68,7 +73,9 @@ Pendant qu'A&M travaille (Générer, Relancer, Choisir pour moi, Équipement sta
 
 ## Visites guidées
 
-Chaque page de la fenêtre a sa visite guidée : la page d'accueil, Aléatoire, Modifier un acteur, chaque étape, et (MJ) Profils de jeu et Conditions des classes de prestige. Lancez-en une depuis **Configurer les paramètres → Gestion des visites guidées**, ou, pour la page affichée, depuis le menu **⋮** de la fenêtre → **Visite de cet onglet** (Foundry 11 : le bouton **Visite** de la fenêtre). Les joueurs peuvent les suivre aussi.
+Chaque page de la fenêtre a sa visite guidée : la page d'accueil, Aléatoire, Modifier un acteur, chaque étape, et (MJ) Profils de jeu et Conditions des classes de prestige. Lancez-en une depuis **Configurer les paramètres → Gestion des visites guidées**, ou, pour la page affichée, depuis le menu **⋮** de la fenêtre → **Visite de cet onglet** (Foundry 11 : le bouton **Visite** de la fenêtre). Les joueurs peuvent les suivre aussi. Le Créateur de créatures et le Générateur de rencontres n'ont pas encore de visite guidée : les pages de ce guide les décrivent.
+
+**Aide au survol** : dans le menu **⋮** de la fenêtre (Foundry 11 : son bouton **Aide**), activez-la et laissez la souris sur une partie de la fenêtre pour voir ce qu'en dit sa visite guidée.
 
 Quand le personnage en cours n'a encore aucun niveau, la visite d'une étape montre un personnage d'exemple (un rôdeur 3 / roublard 1 humain) pour avoir quelque chose à montrer. Votre personnage revient à la fin de la visite ; l'exemple n'est jamais enregistré.
 
@@ -90,3 +97,4 @@ Quand le personnage en cours n'a encore aucun niveau, la visite d'une étape mon
 | **Malus d'XP multiclassé** | Activé | Un personnage qui subit le malus d'XP multiclassé du SRD reçoit un trait **Malus d'XP multiclassé** qui réduit l'XP qu'il gagne. Voir [Classes et niveaux](fr-AS-Créer-un-personnage#classes-and-levels). |
 | **Classes variantes** | Activé | Les classes variantes, les variantes d'aptitudes de classe et les magiciens à domaine d'*Arcanes exhumés*. Désactivé : ils sont masqués. Voir [Variantes et profils](fr-AS-Variantes-et-profils). |
 | **Incantation spontanée** | Désactivé | Tous les lanceurs de sorts lancent leurs sorts spontanément. Voir [Incantation spontanée](fr-AS-Variantes-et-profils#spontaneous-casting). |
+| **Les joueurs peuvent créer des créatures** | Désactivé | Les joueurs peuvent ouvrir le Créateur de créatures, créer de nouvelles créatures (par l'intermédiaire du MJ, comme les personnages) et modifier les PNJ dont ils sont propriétaires. Désactivé : le Créateur de créatures est réservé au MJ. Les composants maison sont toujours réservés au MJ. Voir [Créateur de créatures](fr-AS-Créateur-de-créatures). |

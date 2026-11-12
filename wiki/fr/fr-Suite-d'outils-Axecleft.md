@@ -16,7 +16,7 @@ Installez **Suite d'outils d'Axecleft** depuis **Modules complémentaires → In
 
 `https://github.com/Axecleft/Axecleft-s-Tools-Suite/releases/latest/download/module.json`
 
-Il propose Pièges, poisons et maladies, l'Armurerie, les Curiosités, les Gemmes et Aventuriers et Serviteurs comme modules recommandés.
+La Suite d'outils est un seul module pour les deux versions de Foundry : elle ne liste donc pas les autres comme modules recommandés, car leurs liens diffèrent entre Foundry 11 et 13–14. Pour installer toute la suite avec un seul lien, installez plutôt n'importe quel autre module de la suite pour votre version de Foundry : chacun recommande tous les autres, Suite d'outils comprise (voir [Liens d'installation](fr-Liens-d'installation)).
 
 ## Les modules
 
@@ -27,7 +27,7 @@ Il propose Pièges, poisons et maladies, l'Armurerie, les Curiosités, les Gemme
 | Armurerie d'Axecleft | Génération et fabrication d'armes et d'armures. | [Armory](https://github.com/Axecleft/Armory) | [Armory-v11](https://github.com/Axecleft/Armory-v11) |
 | Curiosités d'Axecleft | Objets magiques, consommables, grimoires et psioniques. | [Curios](https://github.com/Axecleft/Curios) | [Curios-v11](https://github.com/Axecleft/Curios-v11) |
 | Gemmes d'Axecleft | Gemmes, bijoux et objets d'art avec le Générateur de trésors. | [Axeclefts-Gemstones](https://github.com/Axecleft/Axeclefts-Gemstones) | [Axeclefts-Gemstones-v11](https://github.com/Axecleft/Axeclefts-Gemstones-v11) |
-| Aventuriers et Serviteurs d'Axecleft | Personnages et PNJ complets : création, aléatoires et modification. Voir [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs). | [Axeclefts-Adventurers-Minions](https://github.com/Axecleft/Axeclefts-Adventurers-Minions) | [Axeclefts-Adventurers-Minions-v11](https://github.com/Axecleft/Axeclefts-Adventurers-Minions-v11) |
+| Aventuriers et Serviteurs d'Axecleft | Personnages et PNJ complets (création, aléatoires et modification), créatures et rencontres. Voir [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs). | [Axeclefts-Adventurers-Minions](https://github.com/Axecleft/Axeclefts-Adventurers-Minions) | [Axeclefts-Adventurers-Minions-v11](https://github.com/Axecleft/Axeclefts-Adventurers-Minions-v11) |
 | Éditeur de trésors d'Axecleft | Trésors : créer, remplir, placer et partager. | [Axeclefts-Hoard-Editor](https://github.com/Axecleft/Axeclefts-Hoard-Editor) | [Axeclefts-Hoard-Editor-v11](https://github.com/Axecleft/Axeclefts-Hoard-Editor-v11) |
 | VooDoo d'Axecleft | Une feuille de personnage mobile pour les téléphones des joueurs. Voir [VooDoo](fr-VooDoo). | [Axeclefts-VooDoo](https://github.com/Axecleft/Axeclefts-VooDoo) | [Axeclefts-VooDoo-v11](https://github.com/Axecleft/Axeclefts-VooDoo-v11) |
 | Fiches imprimables d'Axecleft | Feuilles de personnage papier, blocs de statistiques, marchands, butin, trésors et pièges. | [Axeclefts-Printable-Sheets](https://github.com/Axecleft/Axeclefts-Printable-Sheets) | [Axeclefts-Printable-Sheets-v11](https://github.com/Axecleft/Axeclefts-Printable-Sheets-v11) |

@@ -54,7 +54,7 @@ Click the heading to open this section.
 | **Bright / dim (ft)** | The light's radii. Blank: from [Generation Settings](Generation-Settings). |
 | **Intelligent** | **By Generation settings (random)**, **No**, **Yes, all features random**, or **Yes, choose the features**. Needs D35E 3.1 or later and its Intelligent Item Tables compendium, so it's hidden on Foundry 11. |
 | **Cursed** | **No**, **Random curse (SRD tables)**, a curse type, or one of your custom curses. See [Cursed Items](Cursed-Items). |
-| **Inscription hint** | **By Generation settings (random)**, **Yes** or **No**: a design or inscription that hints at its power. |
+| **Inscription hint** | **By Generation settings (random)**, **Yes** or **No**: a design or inscription that hints at its power. Weapons, armor and shields. |
 | **Identified** | **Start identified**. Otherwise magic items start unidentified. |
 | **Ammunition** | With ammunition: how many pieces. Magic ammunition is priced per 50. |
 | **Items to make** | How many, **for each target**. Random parts are rolled for each one. |

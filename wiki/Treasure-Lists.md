@@ -13,7 +13,7 @@ Your own entries for Axecleft's modules live in a journal named **Axecleft's Tre
 | **Custom Materials** | Gemstones | Material, Used For, Min Value Level, Max Value Level, Name As |
 | **Custom Embellishment Gems** | Gemstones | Gem, Min Value Level, Max Value Level |
 | **Custom Premade Art** | Gemstones | Your own premade art objects and books, generated exactly as written. See [below](#custom-premade-art). |
-| **Custom Curses** | Treasure Generator | Curse, Table, Weight, Items, What it does, Penalties (buff). See [Cursed Items](Cursed-Items#custom-curses). |
+| **Custom Curses** | Treasure Generator | Curse, Table, Weight, Items, What it does, Penalties (buff). The **Lists** tab shows each curse's chance on its table. See [Cursed Items](Cursed-Items#how-likely-is-a-custom-curse). |
 | **Price Corrections** | Treasure Generator | Item, Compendium, Price (gp), Note |
 | **Disabled Entries (module)** | each module | Name, List |
 

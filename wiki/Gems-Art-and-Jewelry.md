@@ -27,6 +27,8 @@ These gem lists and the size/quality choice are also used for gems rolled on the
 
 | Control | What it does |
 |---|---|
+| **Lists** | Which lists random picks come from: **Axecleft's objects**, **Premade pieces** and **Custom** (your own, from the [Treasure Lists](Treasure-Lists)). The count of each is shown. With only **Premade pieces** ticked, **Generate** always gives a premade piece (at a value that has one). |
+| **Construction** | Which kinds of object: **Molded**, **Carved**, **Clothing**, **Book**. Random objects and the materials offered follow the ticks. |
 | **Value** | One of the SRD's 12 art values, from **1: 1d10×10 gp** to **12: 2d6×1,000 gp**, or **Random (SRD odds)**. |
 | **Object** (Art) / **Piece** (Jewelry) | What it is (an amphora, a holy symbol, a tiara…), or **Random**. Each object has a construction: Molded, Carved, Clothing or Book. |
 | **Material** | What it's made of. The list only offers materials that suit the object's construction, grouped by whether they suit the chosen value. **Random (suits the value)** picks a fitting one. Some objects have their own material, shown as "(part of the object)". |
@@ -36,6 +38,10 @@ These gem lists and the size/quality choice are also used for gems rolled on the
 | **Treasure by Level** (Art tab only) | **Art rolled by level can be jewelry too**: art rolled on the Treasure by Level tab can come out as jewelry. |
 
 The preview shows the value range and how many combinations are possible. The suite has 221 objects, 120 materials and 30 embellishment gems.
+
+The **Lists** and **Construction** ticks are remembered in your browser, for each tab. They only change what this tab rolls: Treasure by Level, token loot and merchants keep using every list.
+
+Choosing a premade piece as the **Object** locks **Material**, **Gemstone** and **Workmanship**: it comes as it was made. Your earlier choices come back when you pick another object.
 
 ### Premade pieces
 

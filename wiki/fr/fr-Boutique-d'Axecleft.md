@@ -43,7 +43,7 @@ Le haut de la feuille montre le nom du marchand et sa boutique, et « Vend à �
 
 ### MJ : réglages de la boutique
 
-Cliquez sur **MJ : réglages de la boutique** pour l'ouvrir ou le fermer. Les joueurs ne le voient pas.
+Cliquez sur **MJ : réglages de la boutique** pour l'ouvrir ou le fermer. Les joueurs ne le voient pas. Ouvert, il occupe au plus la moitié de la feuille et défile dans son propre cadre : la liste des objets reste visible en dessous.
 
 | Commande | Effet |
 |---|---|
@@ -108,10 +108,10 @@ Si la boutique ne veut pas traiter avec un personnage, la feuille le dit (« …
 
 Ce que la boutique propose, par genre (**Armes**, **Armures et équipement**, **Consommables**, **Marchandises et butin**), avec **Qté** et **Prix unitaire**.
 - **Acheter** : demande **Combien ?** (quand il y en a plus d'un), puis vous demande de confirmer. Les piles partielles fonctionnent.
-- Le **chariot** en ajoute un au panier, dans la limite du stock.
+- Le **chariot** en ajoute un au panier, dans la limite du stock. **Maj+clic** sur le chariot pour choisir combien en ajouter : une pile de flèches ou de carreaux d'un coup.
 - La **main** à côté d'un objet le vole à l'étalage, quand le MJ le permet.
 
-**Panier** (au-dessus de la liste, dès qu'il contient quelque chose) : chaque objet et sa quantité, **−** pour en retirer un, le **Total** (en rouge quand le personnage n'a pas les moyens), **Tout acheter** pour tout payer d'un coup, et **Vider**.
+**Panier** (au-dessus de la liste, dès qu'il contient quelque chose) : chaque objet et sa quantité, **−** pour en retirer un (**Maj+clic** pour choisir combien), le **Total** (en rouge quand le personnage n'a pas les moyens), **Tout acheter** pour tout payer d'un coup, et **Vider**.
 
 **Payer :** le prix est la valeur de l'objet × le % **Vend à** de la boutique (les marchandises au % des marchandises), moins tout marchandage. Le personnage paie avec les plus grosses pièces qui conviennent et reçoit la monnaie. La bourse du marchand reçoit l'argent.
 

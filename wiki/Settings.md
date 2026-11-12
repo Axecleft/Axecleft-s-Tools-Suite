@@ -55,6 +55,7 @@ See [Adventurers and Minions](Adventurers-and-Minions).
 | **Players can trade in gear** | Off | Editing an actor: players can sell the actor's items for the new levels' gear. Off: players can keep or unequip items; only a GM sells them. |
 | **Spontaneous casting** | Off | Every caster casts spontaneously (Unearthed Arcana). See [Variants and builds](AM-Variants-and-Builds). Reload races, classes and feats on the start page after a change. |
 | **Variant classes** | On | Offer Unearthed Arcana's variant classes with the standard ones. Reload races, classes and feats on the start page after a change. |
+| **Players can build creatures** | Off | Players can open the Creature Builder (A&M's start page), make new creatures (through the GM, as characters are) and edit the NPCs they own. Off: the Creature Builder is the GM's only. Homebrew components are always the GM's. See [Creature Builder](AM-Creature-Builder). |
 | **Multiclass XP penalty** | On | A character whose classes give a multiclass XP penalty (SRD: −20% for each class more than one level below the highest; the favored class doesn't count) gets a **Multiclass XP Penalty** trait, and the XP it gains is reduced by that much. Off: no trait, XP as given. |
 
 ## Axecleft's Armory

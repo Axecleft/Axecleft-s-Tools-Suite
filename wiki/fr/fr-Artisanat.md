@@ -15,8 +15,8 @@ L'Artisanat est fourni avec l'Armurerie, les Curiosités et les Pièges. Chaque 
 | **Artisan** | Le personnage qui fabrique l'objet. Les joueurs choisissent parmi leurs personnages ; le MJ parmi tous les personnages et PNJ. |
 | Onglets | Un par genre d'objet : armes et armures, armes magiques spécifiques, cristaux de sertissage, parchemins et potions, objets merveilleux, alchimie, objets psioniques, kits de piège, pièges magiques. Voir [Onglets d'artisanat](fr-Onglets-artisanat). |
 | Résumé | Ce que demande l'objet et si l'artisan l'a, marqué ✔ ou ✘ : le don, le niveau de lanceur de sort, chaque sort, l'alignement, la classe, le niveau, les degrés de maîtrise, les po et les PX. Puis le coût, le temps et les tests. |
-| **Envoyer pour approbation** / **Envoyer au MJ** | Le bouton d'un joueur. La demande part au MJ sous forme de carte de chat. |
-| **Approuver et fabriquer maintenant** | Le bouton du MJ. Saute l'étape de la demande. |
+| **Envoyer pour approbation** / **Envoyer au MJ** | Le bouton d'un joueur. La demande part au MJ sous forme de carte de chat, et la fenêtre se ferme : les étapes suivantes sont sur la carte. Sur un téléphone avec [VooDoo](fr-VooDoo), le téléphone affiche ses Messages. |
+| **Approuver et fabriquer maintenant** | Le bouton du MJ. Saute l'étape de la demande ; la fenêtre se ferme aussi. |
 | **Mettre à jour la demande** | Affiché pendant que vous modifiez une demande depuis sa carte. |
 
 Remarques sur la fenêtre :
@@ -108,6 +108,7 @@ La carte de chat suit la demande du début à la fin.
 - **Modifier** : le MJ ouvre la demande dans la fenêtre d'Artisanat, la change, et appuie sur **Mettre à jour la demande**. La carte indique « modifié par le MJ ».
 - **Tests lancés en** : changez le mode de jet sur la carte. Avec un jet aveugle, c'est le MJ qui résout le résultat.
 - Si l'artisan ne peut pas payer quand le MJ approuve, la carte le dit : refusez ou modifiez la demande.
+- **La fin est annoncée.** La carte est mise à jour sur place, souvent loin en haut du chat : quand un objet est terminé (ou échoue, ou que ses matériaux sont gâchés), une courte ligne est aussi envoyée en bas du chat, *Terminé — Kit de piège à fléchette empoisonnée est dans l'inventaire de Lyra*, vue par les mêmes personnes que la carte, avec une notification.
 
 ## Paramètres
 

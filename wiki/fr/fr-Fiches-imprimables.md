@@ -4,7 +4,9 @@
 
 Imprimez des acteurs D35E sur papier : les personnages, PNJ et monstres sous forme de feuille de personnage ou de bloc de statistiques, et les marchands, tas de butin, trésors, pièges et compagnons dans des présentations qui leur sont propres. La boîte de dialogue d'impression s'ouvre avec la feuille (pas de fenêtre surgissante : cela fonctionne dans l'application de bureau de Foundry et dans les navigateurs). Choisissez votre imprimante, ou **Enregistrer au format PDF**.
 
-Les Fiches imprimables d'Axecleft sont pour Foundry 13 et 14.
+Les Fiches imprimables d'Axecleft fonctionnent sur Foundry 13 et 14 (versions 1.14.x) et sur Foundry 11 (Fiches imprimables d'Axecleft pour v11, versions 1.11.x).
+
+Les fiches imprimées sont dans la langue du monde : chaque libellé, titre et ligne calculée, ainsi que les boutons, entrées de menu et paramètres, passent par les fichiers de traduction de la suite (voir [Langues](fr-Langues)). Le français est inclus.
 
 > 📷 **Capture d'écran :** la barre de titre d'une feuille d'acteur avec le bouton Imprimer, et le menu du clic droit de la barre latérale des Acteurs avec les entrées Imprimer
 
@@ -12,6 +14,7 @@ Les Fiches imprimables d'Axecleft sont pour Foundry 13 et 14.
 
 - **Depuis la feuille :** cliquez sur **Imprimer** dans la barre de titre de la feuille (ou dans son menu). Elle s'imprime dans la présentation réglée pour ce genre d'acteur (voir [Choisir la présentation](#choosing-the-layout)).
 - **Depuis la barre latérale des Acteurs :** faites un clic droit sur un personnage ou un PNJ et choisissez **Imprimer : feuille 3.5 classique** (*Print: Classic 3.5 sheet*), **Imprimer : feuille style eTools** (*Print: eTools-style sheet*) ou **Imprimer : bloc de statistiques du Manuel des Monstres** (*Print: Monster Manual stat block*). Le menu propose toujours toutes les présentations.
+- **Un grimoire :** la feuille d'un lanceur de sorts a un bouton **Grimoire** dans sa barre de titre (**Imprimer le grimoire** dans son menu), et le menu de la barre latérale des Acteurs a **Imprimer : Grimoire (deux colonnes)**. Voir [Grimoire](#grimoire).
 
 Les joueurs peuvent imprimer tout personnage qu'ils peuvent au moins observer. Les marchands, tas de butin, trésors, pièges et compagnons s'impriment dans leur propre présentation, choisie selon ce qu'est l'acteur : voir [Marchands, butin, trésors, pièges et compagnons](#merchants-loot-hoards-traps-and-companions).
 
@@ -28,6 +31,13 @@ Trois présentations :
 | **Bloc de statistiques du Manuel des Monstres** (*Monster Manual stat block*) | Le bloc de statistiques habituel (Dés de vie, Initiative, Vitesse de déplacement, Classe d'armure, Attaque de base/Lutte, Attaque, Attaque à outrance, Espace occupé/Allonge, Attaques spéciales, Particularités, Jets de sauvegarde, Caractéristiques, Compétences, Dons), les lignes d'écologie (Environnement, Organisation sociale, Facteur de puissance, Trésor, Alignement, Évolution possible, Ajustement de niveau), les sorts s'il y en a, puis la biographie de l'acteur comme description. |
 
 > 📷 **Capture d'écran :** la page 1 de la feuille 3.5 classique à côté d'un bloc de statistiques du Manuel des Monstres
+
+<a id="grimoire"></a>
+### Grimoire
+
+**Grimoire (deux colonnes)** imprime les sorts d'un lanceur (ou les pouvoirs d'un manifesteur) comme le *Manuel des Joueurs* les présente : le nom de chaque sort, son école, son niveau, ses composantes, son temps d'incantation, sa portée, sa zone ou ses cibles, sa durée, son jet de sauvegarde et sa résistance à la magie, puis sa description complète. Les chiffres sont calculés pour ce lanceur, comme D35E le fait quand le sort est lancé : niveau de lanceur, DD de sauvegarde, portées et durées, et les valeurs qui augmentent avec le niveau. Il n'est proposé que pour les acteurs qui ont des sorts.
+
+> 📷 **Capture d'écran :** une page du grimoire en deux colonnes.
 
 ### La feuille style eTools
 
@@ -48,7 +58,8 @@ Trois présentations :
 - Les **lignes d'attaque** sont construites à partir des objets d'attaque de l'acteur (attaques naturelles et attaques d'armes) : bonus d'attaque = BBA + caractéristique + taille + le bonus d'attaque de l'objet (+1 pour Arme de prédilection). Les attaques naturelles secondaires ont –5 (ou –2 avec Attaques multiples) et la moitié de la Force aux dégâts. Les attaques supplémentaires sont ajoutées pour les bonus de base à l'attaque élevés. Les acteurs sans objet d'attaque utilisent leurs armes équipées.
 - **Espace occupé/Allonge** suivent la table des tailles : les créatures de forme humanoïde (humanoïdes, géants, Extérieurs, fées) sont hautes, les autres longues.
 - Les **Attaques spéciales** sont choisies parmi les capacités de l'acteur d'après leur nom (souffle, regard, poison, étreinte, éventration, pouvoirs magiques…). Tout le reste va dans les **Particularités**.
-- Les **lignes d'écologie** que D35E n'enregistre pas s'impriment comme des lignes vides à remplir.
+- **Lignes d'écologie** : **Trésor** imprime le réglage de trésor de D35E (Standard, Double, Aucun, ou les % de pièces, biens et objets) ; **Organisation** ce qu'enregistre le [Créateur de créatures](fr-AS-Créateur-de-créatures) ; **Ajustement de niveau** celui de l'objet de race et des archétypes ; **Progression** la table de progression de D35E (*6–8 DV (G) ; 9–15 DV (TG)*, ou *Selon la classe de personnage*). Les lignes sans rien d'enregistré s'impriment vides, à remplir.
+- **Notes** : les notes de l'acteur s'impriment sous le bloc de statistiques (le Créateur de créatures y écrit une section Combat à la manière du SRD). Les jets intégrés comme `[[/r 1d3]]` s'impriment comme leurs dés.
 
 <a id="merchants-loot-hoards-traps-and-companions"></a>
 ## Marchands, butin, trésors, pièges et compagnons

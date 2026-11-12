@@ -18,7 +18,7 @@ The kit's description gives the trap and its CR, how long setting it takes, and 
 
 1. Open the scene where the trap goes.
 2. On the character sheet, use the trap kit like any item.
-3. Click where to set the trap. Right-click or Esc cancels.
+3. Click where to set the trap. Right-click or Esc cancels. On a phone with [VooDoo](VooDoo), the phone switches to its Map and asks you to tap the spot (dragging still moves the map; **Cancel** gives up), then goes back to where you were.
 4. A chat card, **Trap Kits**, says "{who} sets {trap} (CR {cr}) on {scene}" and how long it takes.
 5. With **Trap kits: GM approves** on, the card waits for the GM: **Approve** or **Cancel**. Otherwise it happens at once.
 
@@ -42,6 +42,8 @@ With **Trap kits: placed traps can be recovered** on, an active mechanical trap 
 - **Failed by more than 10**: the trap is **triggered** on the character. The GM gets a **Trap triggered** card with its attacks and a button, **Target {who} and open the trap**, to resolve it.
 
 Players recover a trap from [My Traps](#my-traps). With **Trap kits: GM approves** on, the GM approves the attempt first.
+
+The GM can recover a trap for a character from **Placed Traps** (the box button): the character who set the trap is offered first, then a selected token's actor and the players' characters. The Disable Device check is that character's, as when a player recovers it.
 
 ## Traps the GM places by hand
 

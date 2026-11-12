@@ -43,7 +43,7 @@ The top of the sheet shows the merchant's name and shop, and "Sells at …%, buy
 
 ### GM: shop settings
 
-Click **GM: shop settings** to open or close it. Players don't see it.
+Click **GM: shop settings** to open or close it. Players don't see it. Open, it takes at most half of the sheet and scrolls in its own box, so the item list stays in view below it.
 
 | Control | What it does |
 |---|---|
@@ -108,10 +108,10 @@ If the shop won't deal with a character, the sheet says so ("… won't deal with
 
 What the shop has, by kind (**Weapons**, **Armor and gear**, **Consumables**, **Goods and loot**), with **Qty** and **Price each**.
 - **Buy**: asks **How many?** (when there's more than one), then asks you to confirm. Partial stacks work.
-- The **cart** adds one to the basket, up to what's in stock.
+- The **cart** adds one to the basket, up to what's in stock. **Shift+click** the cart to choose how many to add: a stack of arrows or bolts in one go.
 - The **hand** beside an item shoplifts it, when the GM allows it.
 
-**Basket** (above the list, once something is in it): each item and how many, **−** to take one off, the **Total** (red when the character can't afford it), **Buy all** to pay for everything at once, and **Empty**.
+**Basket** (above the list, once something is in it): each item and how many, **−** to take one off (**Shift+click** to choose how many), the **Total** (red when the character can't afford it), **Buy all** to pay for everything at once, and **Empty**.
 
 **Paying:** the price is the item's value × the shop's **Sells at** % (trade goods at the trade goods %), less any haggling. The character pays with the biggest coins that fit and gets change. The merchant's purse gets the money.
 

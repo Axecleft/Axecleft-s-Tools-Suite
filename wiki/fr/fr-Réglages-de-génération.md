@@ -24,12 +24,15 @@ Activez ou désactivez chacune avec **Lumière aléatoire**, **Intelligence alé
 |---|---|---|---|---|
 | Armes de corps à corps magiques | 30 % | 6 / 12 m (20 / 40 pieds) | 1 % | 15 % |
 | Armes à distance magiques | désactivé | 6 / 12 m (20 / 40 pieds) | 1 % | 15 % |
-| Armures et boucliers magiques | 5 % | 3 / 6 m (10 / 20 pieds) | 1 % | — |
-| Autres objets magiques permanents | 1 % | 1,5 / 3 m (5 / 10 pieds) | 1 % | — |
+| Armures et boucliers magiques | 5 % | 3 / 6 m (10 / 20 pieds) | 1 % | 30 % |
+| Autres objets magiques permanents | 1 % | 1,5 / 3 m (5 / 10 pieds) | 1 % | 30 % |
 
 Chaque case a une case à cocher (activé ou non) et un pourcentage. Voici les valeurs par défaut :
-- **SRD :** 30 % des armes de corps à corps magiques diffusent de la lumière (comme un sort de *lumière* : 6 m de lumière vive, 12 m de lumière faible), les armes à distance non. 15 % des armes portent une inscription qui laisse deviner leur pouvoir. Moins de 1 % des objets permanents sont intelligents (jamais les potions, parchemins, baguettes ou munitions).
-- **Règles maison :** la lumière sur les armures, boucliers et autres objets.
+- **SRD :** 30 % des armes de corps à corps magiques diffusent de la lumière (comme un sort de *lumière* : 6 m de lumière vive, 12 m de lumière faible), les armes à distance non. 15 % des armes portent une inscription qui laisse deviner leur pouvoir, et 30 % des anneaux, sceptres, bâtons, baguettes et objets merveilleux (la ligne Autres ; jamais les potions ni les parchemins). Moins de 1 % des objets permanents sont intelligents (jamais les potions, parchemins, baguettes ou munitions), et **les objets à charges ne sont jamais intelligents** : les bâtons, et les anneaux et sceptres à charges.
+- **Règles maison :** la lumière sur les armures, boucliers et autres objets. Les indices gravés sur les armures et boucliers (le SRD n'en donne pas ; 30 % est le chiffre du *Guide du Maître*).
+- **Les objets à charges peuvent être intelligents (règle maison)** : désactivé par défaut. Cochez-le pour que les bâtons, et les anneaux et sceptres à charges, puissent aussi être intelligents. Les baguettes, potions et parchemins ne le sont jamais.
+
+Un indice gravé apparaît dans la description de l'objet, et une ligne plus vague dans sa description non identifiée.
 
 Les distances sont saisies en pieds, l'unité de D35E.
 

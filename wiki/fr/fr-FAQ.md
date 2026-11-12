@@ -8,6 +8,12 @@ Dans les outils du MJ de D35E, dans le groupe **Outils d'Axecleft**. Voir [Premi
 **De quels modules ai-je besoin ?**
 N'importe lequel fonctionne seul. Chacun ajoute sa part aux outils partagés : Armurerie (armes et armures), Curiosités (potions, parchemins, baguettes, objets merveilleux), Gemmes (gemmes, art et bijoux), Pièges (pièges, poisons, maladies). Le Générateur de trésors, le Générateur de marchands et l'Artisanat viennent avec les modules qui les fournissent.
 
+**Puis-je installer toute la suite d'un coup ?**
+Oui. Installez n'importe quel module (sauf le gestionnaire Suite d'outils) avec le lien de votre version de Foundry : il recommande tous les autres, et Foundry propose de les installer avec lui. Voir [Liens d'installation](fr-Liens-d'installation).
+
+**À quoi sert une partie d'une fenêtre ?**
+Activez **Aide au survol** dans le menu **⋮** de la fenêtre (Foundry 11 : son bouton **Aide**) et laissez la souris sur cette partie : le texte de sa visite guidée s'affiche. Les fenêtres qui ont une visite guidée l'ont.
+
 **Il manque quelque chose sous Foundry 11.**
 Les objets intelligents demandent D35E 3.1 ou plus récent ; leurs options sont donc masquées sous Foundry 11.
 
@@ -54,6 +60,15 @@ C'est l'onglet **Trésors** du Générateur de trésors, et le bouton **Éditeur
 
 **Un joueur ne peut pas créer de personnage.**
 Sans la permission **Créer de nouveaux acteurs** de Foundry, A&M demande à un MJ connecté de le créer. Un MJ doit être connecté, et **Les joueurs créent par l'intermédiaire du MJ** doit être activé. Voir [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs).
+
+**Les joueurs ne trouvent pas Créer une créature.**
+Le Créateur de créatures est réservé au MJ, sauf si le paramètre du monde **Les joueurs peuvent créer des créatures** est activé. Voir [Créateur de créatures](fr-AS-Créateur-de-créatures#settings).
+
+**Le FP de ma créature semble faux.**
+Le créateur ne décide pas du FP à votre place. Dans Vérification, comparez-le aux **Créatures SRD semblables** (la méthode du SRD) et à l'estimation de D35E, et prenez l'un ou l'autre, ou tapez le vôtre dans Généralités. Voir [Créateur de créatures](fr-AS-Créateur-de-créatures#vérification).
+
+**Le Générateur de rencontres ne trouve rien.**
+Choisissez **Tous** pour le climat, le terrain ou le type, ou une autre difficulté. Avec un climat ou un terrain choisi, seules les créatures dont la ligne d'environnement correspond sont trouvées. Vos propres PNJ doivent avoir un FP, pas de joueur propriétaire, et **Inclure les PNJ de ce monde** coché ; un PNJ sans ligne d'organisation vient seul. Voir [Générateur de rencontres](fr-AS-Générateur-de-rencontres).
 
 **J'ai ajouté des classes ou des dons à un compendium et A&M ne les montre pas.**
 A&M lit les races, les classes et les dons une fois par session. Appuyez sur **Recharger races, classes et dons** sur sa page d'accueil.

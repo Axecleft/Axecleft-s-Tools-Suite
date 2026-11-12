@@ -27,6 +27,8 @@ Ces listes de gemmes et le choix taille/qualité servent aussi pour les gemmes t
 
 | Commande | Effet |
 |---|---|
+| **Listes** | Les listes où puisent les tirages aléatoires : **Objets d'Axecleft**, **Objets spécifiques** et **Personnalisé** (les vôtres, des [Listes de trésors](fr-Listes-de-trésors)). Le nombre de chacune est affiché. Avec seulement **Objets spécifiques** coché, **Générer** donne toujours un objet spécifique (à une valeur qui en a un). |
+| **Type d'artisanat** | Les genres d'objets : **Moulé**, **Sculpté**, **Vêtement**, **Livre**. Les objets aléatoires et les matériaux proposés suivent les cases cochées. |
 | **Valeur** | L'une des 12 valeurs d'art du SRD, de **1 : 1d10×10 po** à **12 : 2d6×1 000 po**, ou **Aléatoire (probabilités du SRD)**. |
 | **Objet** (art) / **Pièce** (bijoux) | Ce que c'est (une amphore, un symbole sacré, un diadème…), ou **Aléatoire**. Chaque objet a une fabrication : Moulé / coulé, Sculpté, Vêtements ou Livre. |
 | **Matériau** | En quoi il est fait. La liste ne propose que les matériaux qui conviennent à la fabrication de l'objet, regroupés selon qu'ils conviennent à la valeur choisie. **Aléatoire (adapté à la valeur)** en choisit un qui convient. Certains objets ont leur propre matériau, affiché « (fait partie de l'objet) ». |
@@ -36,6 +38,10 @@ Ces listes de gemmes et le choix taille/qualité servent aussi pour les gemmes t
 | **Trésor par niveau** (onglet Objets d'art seulement) | **L'art tiré par niveau peut aussi être un bijou** : l'art tiré dans l'onglet Trésor par niveau peut sortir sous forme de bijou. |
 
 L'aperçu montre la fourchette de valeur et le nombre de combinaisons possibles. La suite compte 221 objets, 120 matériaux et 30 gemmes d'ornement.
+
+Les cases **Listes** et **Type d'artisanat** sont mémorisées dans votre navigateur, pour chaque onglet. Elles ne changent que ce que tire cet onglet : Trésor par niveau, le butin des tokens et les marchands utilisent toujours toutes les listes.
+
+Choisir un objet spécifique comme **Objet** verrouille **Matériau**, **Gemme** et **Facture** : il vient tel qu'il a été fait. Vos choix précédents reviennent quand vous choisissez un autre objet.
 
 ### Pièces toutes faites
 

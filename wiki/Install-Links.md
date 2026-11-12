@@ -9,6 +9,8 @@ Open a module below and copy the link for your Foundry version with the code blo
 
 Prefer a drop-down? Use the [install link picker](https://axecleft.github.io/Axecleft-s-Tools-Suite/).
 
+**One link installs the whole suite.** Every module except the Tool Suite manager recommends all the others, so installing any one of them (for example Gemstones) makes Foundry offer the rest: tick the ones you want. Use the link for your Foundry version, so the modules it offers are the right versions too.
+
 <details>
 <summary><b>Axecleft's Gemstones</b> — Gems, art objects and jewelry, with the Treasure Generator and Merchant Generator.</summary>
 

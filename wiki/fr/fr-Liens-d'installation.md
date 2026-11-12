@@ -9,6 +9,8 @@ Ouvrez un module ci-dessous et copiez le lien de votre version de Foundry avec l
 
 Vous préférez une liste déroulante ? Utilisez le [sélecteur de liens d'installation](https://axecleft.github.io/Axecleft-s-Tools-Suite/?lang=fr).
 
+**Un seul lien installe toute la suite.** Chaque module, sauf le gestionnaire Suite d'outils, recommande tous les autres : en installer un (par exemple les Gemmes) fait proposer le reste par Foundry ; cochez ceux que vous voulez. Prenez le lien de votre version de Foundry, pour que les modules proposés soient aussi les bonnes versions.
+
 <details>
 <summary><b>Axecleft's Gemstones</b> — Gemmes, objets d'art et bijoux, avec le Générateur de trésors et le Générateur de marchands.</summary>
 

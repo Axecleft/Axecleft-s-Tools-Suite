@@ -15,7 +15,7 @@ Les noms des pages et des colonnes sont donnés ci-dessous en anglais, avec leur
 | **Custom Materials** (Matériaux personnalisés) | Gemmes | Material, Used For, Min Value Level, Max Value Level, Name As |
 | **Custom Embellishment Gems** (Gemmes d'ornement personnalisées) | Gemmes | Gem, Min Value Level, Max Value Level |
 | **Custom Premade Art** (Art tout fait personnalisé) | Gemmes | Vos propres objets d'art et livres tout faits, générés exactement tels qu'ils sont écrits. Voir [ci-dessous](#custom-premade-art). |
-| **Custom Curses** (Malédictions personnalisées) | Générateur de trésors | Curse, Table, Weight, Items, What it does, Penalties (buff). Voir [Objets maudits](fr-Objets-maudits#malédictions-personnalisées). |
+| **Custom Curses** (Malédictions personnalisées) | Générateur de trésors | Curse, Table, Weight, Items, What it does, Penalties (buff). L'onglet **Listes** montre la probabilité de chaque malédiction sur sa table. Voir [Objets maudits](fr-Objets-maudits#quelle-est-la-probabilité-dune-malédiction-personnalisée-). |
 | **Price Corrections** (Corrections de prix) | Générateur de trésors | Item, Compendium, Price (gp), Note |
 | **Disabled Entries (module)** (Entrées désactivées) | chaque module | Name, List |
 

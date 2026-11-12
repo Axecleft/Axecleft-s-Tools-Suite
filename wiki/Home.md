@@ -11,12 +11,12 @@ A set of Foundry VTT modules for the **D35E** (D&D 3.5) system that build charac
 | **Axecleft's Curios** | Potions, scrolls, wands, rings, rods, staffs, wondrous items and their psionic equivalents; the Curios Workshop |
 | **Axecleft's Traps, Poisons, and Diseases** | SRD traps, poisons and diseases; the Random Trap Generator, the Poison and Disease Creator and trap kits |
 | **Axecleft's Hoard Editor** | The Treasure Generator's **Hoards** tab: build, fill, save, place and share out treasure hoards |
-| **Axecleft's Adventurers and Minions** | Complete characters and NPCs: build step by step, random (one or many), and edit existing actors |
+| **Axecleft's Adventurers and Minions** | Complete characters and NPCs: build step by step, random (one or many), and edit existing actors; monsters with the Creature Builder; encounters for your party |
 | **Axecleft's VooDoo** | A player's character sheet on their phone: mobile accounts, a touch window for the sheet, chat, combat and the map |
 | **Axecleft's Printable Sheets** | Paper character sheets and stat blocks, and printouts of merchants, loot, hoards, traps and companions |
 | **Axecleft's Tool Suite** | Turns the Axecleft modules on and off and checks for their updates, on Foundry 11 and 13–14 |
 
-Each module works on its own, and they work better together. The **Treasure Generator**, **Merchant Generator**, **Crafting** windows and the **Axecleft's Shop** sheet are shared: whichever modules you install add their own tabs and items to them.
+Each module works on its own, and they work better together. Each one recommends the rest, so installing any of them offers to install the whole suite (see [Install links](Install-Links)). The **Treasure Generator**, **Merchant Generator**, **Crafting** windows and the **Axecleft's Shop** sheet are shared: whichever modules you install add their own tabs and items to them.
 
 ## Where to start
 
@@ -26,6 +26,7 @@ Each module works on its own, and they work better together. The **Treasure Gene
 - Loot chests and the party's stash: [Loot and party storage](Axecleft's-Shop#loot-containers-and-party-storage).
 - Treasure hoards: [Hoard Editor](Hoard-Editor).
 - Making characters and NPCs: [Adventurers and Minions](Adventurers-and-Minions).
+- Making monsters: [Creature Builder](AM-Creature-Builder). Encounters for your party: [Encounter generator](AM-Encounters).
 - Players on phones: [VooDoo](VooDoo).
 - Printing sheets: [Printable Sheets](Printable-Sheets).
 - Letting players make items: [Crafting](Crafting).
@@ -39,6 +40,8 @@ Each module works on its own, and they work better together. The **Treasure Gene
 ## Tours
 
 Most windows have guided tours: **Configure Settings → Tour Management**, under the module's name, or **Tour of this tab** in the window's ⋮ menu (Foundry 13–14). On Foundry 11 a **Tour** button sits in the window's title bar.
+
+**Help on hover**: in a window that has a tour, turn on **Help on hover** in its ⋮ menu (Foundry 11: the **Help** button in its title bar), then rest the mouse on a part of the window. What the tour says about that part pops up beside it, without starting the tour.
 
 ## Support the suite
 

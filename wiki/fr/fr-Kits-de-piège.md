@@ -17,7 +17,7 @@ La description du kit donne le piège et son FP, le temps de pose, et son DD de 
 
 1. Ouvrez la scène où va le piège.
 2. Sur la feuille de personnage, utilisez le kit de piège comme n'importe quel objet.
-3. Cliquez là où poser le piège. Un clic droit ou Échap annule.
+3. Cliquez là où poser le piège. Un clic droit ou Échap annule. Sur un téléphone avec [VooDoo](fr-VooDoo), le téléphone passe à sa Carte et vous demande de toucher l'endroit (glisser déplace toujours la carte ; **Annuler** abandonne), puis revient là où vous étiez.
 4. Une carte de chat, **Kits de piège**, indique « {qui} pose {piège} (FP {fp}) sur {scène} » et le temps que cela prend.
 5. Avec **Kits de piège : le MJ approuve** activé, la carte attend le MJ : **Approuver** ou **Annuler**. Sinon, c'est immédiat.
 
@@ -41,6 +41,8 @@ Avec **Kits de piège : les pièges posés peuvent être récupérés** activé,
 - **Échec de plus de 10** : le piège se **déclenche** sur le personnage. Le MJ reçoit une carte **Piège déclenché** avec ses attaques et un bouton, **Cibler {qui} et ouvrir le piège**, pour le résoudre.
 
 Les joueurs récupèrent un piège depuis [Mes pièges](#mes-pièges). Avec **Kits de piège : le MJ approuve** activé, le MJ approuve d'abord la tentative.
+
+Le MJ peut récupérer un piège pour un personnage depuis **Pièges posés** (le bouton boîte) : le personnage qui a posé le piège est proposé en premier, puis l'acteur d'un token sélectionné et les personnages des joueurs. Le test de Désamorçage/sabotage est celui de ce personnage, comme quand un joueur le récupère.
 
 ## Les pièges posés à la main par le MJ
 

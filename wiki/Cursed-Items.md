@@ -90,10 +90,17 @@ Add your own curses on the **Custom Curses** page of the Treasure Lists journal 
 |---|---|
 | **Curse** | Its name. |
 | **Table** | **Curse** (a curse of its own, rolled alongside delusion, opposite effect and the others), **Drawback**, **Dependent situation** (for intermittent functioning, for example "under a full moon"), **Cursed psionic item**, or **Specific cursed item** (an item's name from your item compendiums or Items sidebar). |
-| **Weight** | Its share of the d% table, on the same scale as the SRD's rows. A row rolled on 01–05 has weight 5, and "opposite effect" has 20. |
+| **Weight** | Its share of the d% table, on the same scale as the SRD's rows. A row rolled on 01–05 has weight 5, and "opposite effect" has 20. See [How likely is a custom curse?](#how-likely-is-a-custom-curse) |
 | **Items** | Which magic items can get it: arms and armor, rings, rods, staffs, wondrous items, potions, scrolls, wands. None ticked: any. |
 | **What it does** | The text the GM sees, and the buff's description. |
 | **Penalties (buff)** | Penalties for the curse buff while the curse is active, for example `-2 attack; -2 saves; -1 str; -4 spot; -5 hp`. |
+
+<a id="how-likely-is-a-custom-curse"></a>
+### How likely is a custom curse?
+
+A custom curse joins its SRD table with its weight, so its chance is its weight divided by the table's total weight. Each SRD table totals 100: a curse of weight 10, alone in its table, comes up 10 times in 110 rolls (about 9%), and the SRD's own rows a little less often than before. The Treasure Generator's **Lists** tab shows the chance of each of your curses, for example *Leaden Hands: 4.8% of the rolls on the Drawback table (weight 5 of 105)*.
+
+The share of items from your compendiums (treasure and merchants) doesn't apply to curses.
 
 Penalty keywords (in English, in every language): `attack`, `melee`, `ranged`, `damage`, `ac`, `saves`, `fort`, `ref`, `will`, `checks`, `skills`, `hp`, `init`, `speed`, `str`, `dex`, `con`, `int`, `wis`, `cha`, and any skill name (`spot`, `move silently`, `use magic device`…). A positive number is a bonus.
 

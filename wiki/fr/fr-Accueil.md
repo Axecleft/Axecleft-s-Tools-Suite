@@ -11,12 +11,12 @@ Un ensemble de modules Foundry VTT pour le système **D35E** (D&D 3.5) qui crée
 | **Curiosités d'Axecleft** | Potions, parchemins, baguettes, anneaux, sceptres, bâtons, objets merveilleux et leurs équivalents psioniques ; l'Atelier des Curiosités |
 | **Pièges, poisons et maladies d'Axecleft** | Pièges, poisons et maladies du SRD ; le Générateur de pièges aléatoires, le Créateur de poisons et maladies et les kits de piège |
 | **Éditeur de trésors d'Axecleft** | L'onglet **Trésors** du Générateur de trésors : créer, remplir, enregistrer, placer et partager des trésors |
-| **Aventuriers et Serviteurs d'Axecleft** | Des personnages et PNJ complets : création pas à pas, aléatoire (un ou plusieurs), et modification d'acteurs existants |
+| **Aventuriers et Serviteurs d'Axecleft** | Des personnages et PNJ complets : création pas à pas, aléatoire (un ou plusieurs), et modification d'acteurs existants ; des monstres avec le Créateur de créatures ; des rencontres pour votre groupe |
 | **VooDoo d'Axecleft** | La fiche de personnage d'un joueur sur son téléphone : comptes mobiles, une fenêtre tactile pour la fiche, le chat, le combat et la carte |
 | **Fiches imprimables d'Axecleft** | Des fiches de personnage papier et des blocs de statistiques, et des impressions de marchands, de butin, de trésors, de pièges et de compagnons |
 | **Suite d'outils d'Axecleft** | Active et désactive les modules d'Axecleft et vérifie leurs mises à jour, sous Foundry 11 et 13–14 |
 
-Chaque module fonctionne seul, et ils fonctionnent mieux ensemble. Les fenêtres **Générateur de trésors**, **Générateur de marchands** et **Artisanat**, ainsi que la feuille **Boutique d'Axecleft**, sont partagées : chaque module installé y ajoute ses propres onglets et objets.
+Chaque module fonctionne seul, et ils fonctionnent mieux ensemble. Chacun recommande tous les autres : en installer un propose d'installer toute la suite (voir [Liens d'installation](fr-Liens-d'installation)). Les fenêtres **Générateur de trésors**, **Générateur de marchands** et **Artisanat**, ainsi que la feuille **Boutique d'Axecleft**, sont partagées : chaque module installé y ajoute ses propres onglets et objets.
 
 ## Par où commencer
 
@@ -26,6 +26,7 @@ Chaque module fonctionne seul, et ils fonctionnent mieux ensemble. Les fenêtres
 - Coffres de butin et réserve du groupe : [Butin et réserve du groupe](fr-Boutique-d'Axecleft#loot-containers-and-party-storage).
 - Trésors : [Éditeur de trésors](fr-Éditeur-de-trésors).
 - Créer des personnages et des PNJ : [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs).
+- Créer des monstres : [Créateur de créatures](fr-AS-Créateur-de-créatures). Des rencontres pour votre groupe : [Générateur de rencontres](fr-AS-Générateur-de-rencontres).
 - Joueurs sur téléphone : [VooDoo](fr-VooDoo).
 - Imprimer des fiches : [Fiches imprimables](fr-Fiches-imprimables).
 - Laisser les joueurs fabriquer des objets : [Artisanat](fr-Artisanat).
@@ -39,6 +40,8 @@ Chaque module fonctionne seul, et ils fonctionnent mieux ensemble. Les fenêtres
 ## Visites guidées
 
 La plupart des fenêtres ont des visites guidées : **Configurer les paramètres → Gestion des visites guidées**, sous le nom du module, ou **Visite de cet onglet** dans le menu **⋮** de la fenêtre (Foundry 13–14). Sous Foundry 11, un bouton **Visite** se trouve dans la barre de titre de la fenêtre.
+
+**Aide au survol** : dans une fenêtre qui a une visite guidée, activez **Aide au survol** dans son menu **⋮** (Foundry 11 : le bouton **Aide** de sa barre de titre), puis laissez la souris sur une partie de la fenêtre. Ce que la visite dit de cette partie s'affiche à côté, sans lancer la visite.
 
 ## Soutenir la suite
 

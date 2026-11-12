@@ -36,6 +36,8 @@
 - [Random characters](AM-Random)
 - [Edit an actor](AM-Edit)
 - [Variants and builds](AM-Variants-and-Builds)
+- [Creature Builder](AM-Creature-Builder)
+- [Encounter generator](AM-Encounters)
 
 **At the table**
 - [VooDoo: the phone sheet](VooDoo)

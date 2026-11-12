@@ -88,10 +88,16 @@ Ajoutez vos propres malédictions à la page **Custom Curses** (Malédictions pe
 |---|---|
 | **Malédiction** | Son nom. |
 | **Table** | **Malédiction** (une malédiction à part entière, tirée avec l'illusion trompeuse, l'effet inversé et les autres), **Inconvénient**, **Situation (fonctionnement dépendant)** (pour le fonctionnement intermittent, par exemple « sous la pleine lune »), **Objet psionique maudit**, ou **Objet maudit spécifique** (le nom d'un objet de vos compendiums d'objets ou de la barre latérale des Objets). |
-| **Poids** | Sa part de la table de d%, à la même échelle que les lignes du SRD. Une ligne tirée sur 01–05 a un poids de 5, et « effet inversé » a 20. |
+| **Poids** | Sa part de la table de d%, à la même échelle que les lignes du SRD. Une ligne tirée sur 01–05 a un poids de 5, et « effet inversé » a 20. Voir [Quelle est la probabilité d'une malédiction personnalisée ?](#quelle-est-la-probabilité-dune-malédiction-personnalisée-) |
 | **Objets** | Quels objets magiques peuvent la recevoir : armes et armures, anneaux, sceptres, bâtons, objets merveilleux, potions, parchemins, baguettes. Aucun coché : tous. |
 | **Effet** | Le texte que voit le MJ, et la description du buff. |
 | **Malus (buff)** | Les malus du buff de malédiction tant que la malédiction est active, par exemple `-2 attack; -2 saves; -1 str; -4 spot; -5 hp`. |
+
+### Quelle est la probabilité d'une malédiction personnalisée ?
+
+Une malédiction personnalisée rejoint sa table du SRD avec son poids : sa probabilité est son poids divisé par le poids total de la table. Chaque table du SRD totalise 100 : une malédiction de poids 10, seule dans sa table, sort 10 fois sur 110 tirages (environ 9 %), et les lignes du SRD un peu moins souvent qu'avant. L'onglet **Listes** du Générateur de trésors montre la probabilité de chacune de vos malédictions, par exemple *Mains de plomb : 4,8 % des tirages sur la table Inconvénient (poids 5 sur 105)*.
+
+La part d'objets tirés de vos compendiums (trésors et marchands) ne s'applique pas aux malédictions.
 
 Mots-clés des malus (en anglais, quelle que soit la langue) : `attack` (attaque), `melee` (corps à corps), `ranged` (distance), `damage` (dégâts), `ac` (CA), `saves` (jets de sauvegarde), `fort`, `ref`, `will` (Vigueur, Réflexes, Volonté), `checks` (tests), `skills` (compétences), `hp` (points de vie), `init` (initiative), `speed` (vitesse), `str`, `dex`, `con`, `int`, `wis`, `cha` (For, Dex, Con, Int, Sag, Cha), et tout nom de compétence en anglais (`spot`, `move silently`, `use magic device`…). Un nombre positif est un bonus.
 

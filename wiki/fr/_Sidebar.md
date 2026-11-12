@@ -36,6 +36,8 @@
 - [Personnages aléatoires](fr-AS-Personnages-aléatoires)
 - [Modifier un acteur](fr-AS-Modifier-un-acteur)
 - [Variantes et profils](fr-AS-Variantes-et-profils)
+- [Créateur de créatures](fr-AS-Créateur-de-créatures)
+- [Générateur de rencontres](fr-AS-Générateur-de-rencontres)
 
 **À la table**
 - [VooDoo : la fiche sur téléphone](fr-VooDoo)

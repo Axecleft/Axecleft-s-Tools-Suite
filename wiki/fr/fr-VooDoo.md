@@ -115,6 +115,8 @@ La carte de Foundry elle-même, adaptée au tactile. Seulement quand **Carte** e
 
 **Zones de sorts :** quand un sort demande où placer sa zone, la fenêtre passe d'elle-même à la carte. Touchez ou faites glisser là où elle doit aller, tournez-la avec les boutons flèches (cônes, lignes), puis **Placer** ou **Annuler**. D35E la place et trouve ses cibles comme sur un ordinateur.
 
+**Choisir un endroit :** quand un autre module demande un endroit sur la carte (poser un piège depuis un [kit de piège](fr-Kits-de-piège)), la fenêtre passe à la carte et vous demande de le toucher. Glisser déplace toujours la carte ; **Annuler** abandonne. Puis elle revient là où vous étiez.
+
 La carte cesse de s'afficher pendant qu'une autre vue est affichée, pour économiser la batterie.
 
 <a id="menu"></a>
@@ -123,14 +125,16 @@ La carte cesse de s'afficher pendant qu'une autre vue est affichée, pour écono
 | Section | Effet |
 |---|---|
 | **Boutiques et butin** | Les marchands et tas de butin de la scène, et la réserve du groupe, qui vous sont ouverts. Touchez-en un pour ouvrir sa fiche (pas besoin de carte). |
-| **Outils** | Les boutons en un clic qu'un joueur peut utiliser : les Outils d'Axecleft (Mes pièges, Artisanat et le reste) et les boutons d'autres modules. Les boutons qui fonctionnent en cliquant sur la carte sont laissés de côté. |
+| **Outils** | Les boutons en un clic qu'un joueur peut utiliser : les Outils d'Axecleft (Mes pièges, Artisanat et le reste) et les boutons d'autres modules, chacun une seule fois. Les boutons qui fonctionnent en cliquant sur la carte sont laissés de côté. Après l'envoi d'une demande d'artisanat, le téléphone affiche ses Messages, où les tests sont lancés. |
 | **Barre latérale** | Journal, Objets, Compendiums et Tables aléatoires, ouverts à la largeur du téléphone. |
-| **Barre de macros** | Vos macros, page par page (1 à 5). Touchez-en une pour la lancer. |
+| **Barre de macros** | Vos macros, page par page (1 à 5). Touchez-en une pour la lancer. **Ajouter une macro** en place une dans le premier emplacement libre de la page affichée (d'abord les macros de la barre de votre compte sur l'ordinateur, puis toutes celles que vous pouvez lancer, avec une recherche) ; **×** en retire une. **Copier ma barre de macros de l'ordinateur** met les macros de votre compte sur l'ordinateur dans les mêmes emplacements. |
 
 Chaque fenêtre ouverte sur le téléphone tient dans la largeur et la hauteur de l'écran. La liste des pages d'un journal commence repliée : touchez son bouton pour l'ouvrir.
 
 ### Bon à savoir
 
+- **Macros :** un compte mobile possède les mêmes macros que son joueur (une macro faite en glissant un objet dans la barre appartient à ce joueur seul), donc le téléphone peut les lancer.
+- **Token Action HUD** reste désactivé sur un compte mobile (il s'afficherait par-dessus la fenêtre et n'y sert à rien). Le même navigateur connecté avec un compte normal l'a toujours.
 - **Connexion perdue :** la fenêtre affiche *Reconnexion…* et se recharge dès que le serveur répond de nouveau, y compris après une mise en veille du téléphone.
 - **Écran d'accueil :** ajoutez la page à l'écran d'accueil du téléphone pour l'ouvrir comme une application.
 - **Téléphone partagé :** chaque compte garde ses propres choix sur le téléphone (dernier onglet et dernière vue, créature choisie, œil de la carte), donc plusieurs comptes mobiles peuvent partager un téléphone.
