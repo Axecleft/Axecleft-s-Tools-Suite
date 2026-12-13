@@ -148,7 +148,7 @@ On the actor: one **Divine Rank** buff that D35E calculates, the immunities D35E
 
 Gear by the DMG: an NPC's gear value, or a PC's wealth for its level.
 
-> 📷 **Screenshot:** the Equipment step, with Standard gear, the Add row, the load line and the treasure for the rest.
+> **<img width="1051" height="945" alt="image" src="https://github.com/user-attachments/assets/a1969d63-d86a-4889-8986-0c8fa1450cf8" />**
 
 | Control | What it does |
 |---|---|
