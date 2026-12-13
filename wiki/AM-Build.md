@@ -6,7 +6,7 @@ Make a character or NPC step by step. Random characters and edited actors use th
 
 A&M records your choices the way D35E's level-up window does: the actor is made with D35E's level-up progression on, and its level records (class, hit points and skill points for each level) are on the sheet. D35E then works out BAB, saves, skill totals, AC, attacks, spell slots and class features. Rules that are broken are shown, never enforced.
 
-> 📷 **Screenshot:** the Build window on the Classes and levels step, with the step bar, the summary on the right and Back / Next / Create at the bottom.
+> **<img width="1002" height="744" alt="image" src="https://github.com/user-attachments/assets/c7d2e36c-5228-4d59-8e09-b6c0f6fa6c17" />**
 
 ## The window
 
