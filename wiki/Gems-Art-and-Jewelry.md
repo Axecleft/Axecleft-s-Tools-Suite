@@ -55,6 +55,9 @@ Names are built from the parts, for example *Fine, Silver Holy Symbol set with T
 
 Your own gems, art objects, materials, embellishment gems and premade pieces go on the [Treasure Lists](Treasure-Lists) pages: **Custom Gems**, **Custom Art & Jewelry**, **Custom Materials**, **Custom Embellishment Gems** and **Custom Premade Art**.
 
+> **<img width="603" height="964" alt="image" src="https://github.com/user-attachments/assets/56950e1b-d197-464b-adf9-e135dde73328" />**
+
+
 ## Tours
 
 The Gems, Art Objects and Jewelry tabs each have a guided tour, in the window's **⋮** menu (**Tour of this tab**). See [Tours](Treasure-Generator#tours).
