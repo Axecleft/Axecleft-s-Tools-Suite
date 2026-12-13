@@ -8,7 +8,8 @@ The Hoards tab lives in the [Treasure Generator](Treasure-Generator), so the Hoa
 
 Recommended with it: Armory and Curios (magic arms and other magic items for hoards) and Axecleft's Traps, Poisons, and Diseases (trap actors for every SRD trap, to trap a chest).
 
-> 📷 **Screenshot:** the Treasure Generator's Hoards tab with a hoard chosen, showing the hoard list, the chest picture and Contents
+> **<img width="606" height="1006" alt="image" src="https://github.com/user-attachments/assets/4b13ea4d-048e-4e91-86e4-cb034f76de57" />**
+
 
 The tab has these parts, from top to bottom: [Hoard](#hoard), [the hoard's name and Players can loot it](#players-can-loot-it), [Contents](#contents), [Target value](#target-value), [Gather loot](#gather-loot), [On the scene](#on-the-scene), [Give to one](#give-to-one) and [Share among the party](#share-among-the-party).
 
@@ -43,7 +44,8 @@ Under the list, the hoard's chest picture and name, and the **Players can loot i
 <a id="contents"></a>
 ## Contents
 
-> 📷 **Screenshot:** the Contents section with coins, a few items and the totals
+> **<img width="601" height="866" alt="image" src="https://github.com/user-attachments/assets/23d7d118-339a-4474-b041-fbf52d2724a3" />**
+
 
 ### Coins
 
@@ -162,7 +164,8 @@ A line says which of these you're seeing. With none at all, the tab says to tick
 - **Items** go out most valuable first, each to whoever has the least so far. A stack of up to 50 is shared item by item; a bigger stack goes as one.
 - The window lists each character's coins, items, value and weight, and the coins left in the hoard. Press **Yes** to share out.
 
-> 📷 **Screenshot:** the Share Out window with each character's coins, items, value and weight
+> **<img width="594" height="856" alt="image" src="https://github.com/user-attachments/assets/d3c4737c-b73e-4b43-b2d7-b7e09acca143" />**
+> **<img width="564" height="582" alt="image" src="https://github.com/user-attachments/assets/118b5695-9b21-4257-9014-e6f72819f182" />**
 
 ## Tours
 
