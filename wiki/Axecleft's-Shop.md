@@ -40,7 +40,11 @@ The top of the sheet shows the merchant's name and shop, and "Sells at …%, buy
 
 **Character sheet** (top right, GM only): opens the merchant on D35E's own NPC sheet, beside the shop, to roll its stats, skills, saves and attacks. The shop stays the actor's sheet.
 
-> 📷 **Screenshot:** a merchant's sheet as the GM sees it, with **GM: shop settings** open.
+> **<img width="1060" height="344" alt="image" src="https://github.com/user-attachments/assets/c5103c0c-0f50-4175-b627-c41d085183ea" />**
+> **<img width="1056" height="341" alt="image" src="https://github.com/user-attachments/assets/292c6c29-8810-4bcf-9cd3-448296729017" />**
+> **<img width="1060" height="338" alt="image" src="https://github.com/user-attachments/assets/b897d661-7ec5-4ebb-ae6d-15e3b657aac0" />**
+
+ open.
 
 ### GM: shop settings
 
