@@ -45,7 +45,8 @@ The six ability scores before racial adjustments, and the increases every fourth
 
 One row per character level: the class taken at it, hit points, BAB, saves and what the level brings.
 
-> 📷 **Screenshot:** the Classes and levels step of a ranger 3 / rogue 1, with the Gains column, the favored class line and the To check list.
+> **<img width="1046" height="942" alt="image" src="https://github.com/user-attachments/assets/40ba721a-2a7a-44f7-994f-8604df1c58da" />**
+
 
 | Control | What it does |
 |---|---|
