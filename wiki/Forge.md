@@ -83,6 +83,9 @@ A guided tour of the Forge tab is in the window's **⋮** menu (**Tour of this t
 <a id="crystals-tab"></a>
 ## Crystals tab (socket crystals)
 
+> **<img width="604" height="486" alt="image" src="https://github.com/user-attachments/assets/1726aa1a-ab4a-487f-9994-f45f7b9f7b7d" />**
+
+
 **Where:** Treasure Generator → **Crystals** tab. Only while **Configure Settings → Axecleft's Armory → Socket crystals** is on (off by default; Foundry reloads when you change it).
 
 Make socket crystals, random or chosen. The list holds the Armory's nine example crystals (three each for weapons, armor and shields, one of each rank: Cinder Shard, Stormglass Prism, Huntsman's Eye; Hushstone, Hearthfire Garnet, Ironheart Opal; Warden's Pebble, Mirror Mica, Aegis Beryl), and the crystals in your item compendiums, such as augment crystals in Axecleft's Shared Data. Your compendiums are read each time the window opens. A crystal from a compendium is a copy of the compendium item.
@@ -90,6 +93,9 @@ Make socket crystals, random or chosen. The list holds the Armory's nine example
 Set [Put items in](Treasure-Generator#put-items-in) and press **Generate**. The tab has its own tour.
 
 ### Using a crystal
+
+> **<img width="563" height="739" alt="image" src="https://github.com/user-attachments/assets/a4d0d514-4e2b-494e-8d25-6cee411e2c98" />**
+
 
 While the setting is on, a weapon, armor or shield a character carries has a **Socket crystal** button on its sheet. Pick a crystal from the character's inventory and it's set into the item (one crystal per item). A **Crystal** button on the item then takes it out and puts it back in the inventory. A crystal's own sheet has a **Set into…** button.
 
