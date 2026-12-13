@@ -53,7 +53,7 @@ Guided tours walk through a tab one part at a time, pointing out what each contr
 
 - **Tour of this tab**: in the window's **⋮** menu (top right). It starts the tour of the tab that's open.
 - **Configure Settings → Tour Management**: Foundry's list of every tour.
-- **Foundry 11**: a **Tour** button in the window's title bar instead of the ⋮ menu.
+- **Foundry 11**: **Tour** in the window's title bar (**Axecleft** menu) instead of the ⋮ menu.
 
 The welcome window that opens when Foundry starts also has **Take a tour**, which opens Tour Management.
 

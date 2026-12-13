@@ -1,6 +1,6 @@
 # Printable Sheets (Axecleft's Printable Sheets)
 
-**Where:** the **Print** button in an actor sheet's title bar (or the sheet's menu), or right-click an actor in the **Actors** sidebar and choose a **Print: …** entry. GM and players.
+**Where:** **Print** in an actor sheet's title bar (in its **Axecleft** menu when the sheet has other suite buttons), or right-click an actor in the **Actors** sidebar and choose a **Print: …** entry. GM and players.
 
 Print D35E actors on paper: characters, NPCs and monsters as a character sheet or a stat block, and merchants, loot piles, hoards, traps and companions in layouts of their own. The print dialog opens with the sheet (no pop-up window, so it works in the Foundry desktop app and in browsers). Choose your printer, or **Save as PDF**.
 
@@ -8,13 +8,13 @@ Axecleft's Printable Sheets runs on Foundry 13 and 14 (versions 1.14.x) and on F
 
 The printed sheets are in the world's language: every label, heading and worked-out line, and the buttons, menu entries and settings, go through the suite's translation files (see [Languages](Languages)). French is included.
 
-> 📷 **Screenshot:** an actor sheet's title bar with the Print button, and the Actors sidebar right-click menu with the Print entries
+> 📷 **Screenshot:** an actor sheet's title bar with the Axecleft menu open on Print, and the Actors sidebar right-click menu with the Print entries
 
 ## How to print
 
-- **From the sheet:** click **Print** in the sheet's title bar (or its menu). It prints in the layout set for that kind of actor (see [Choosing the layout](#choosing-the-layout)).
+- **From the sheet:** click **Print** in the sheet's title bar (its **Axecleft** menu). It prints in the layout set for that kind of actor (see [Choosing the layout](#choosing-the-layout)).
 - **From the Actors sidebar:** right-click a character or NPC and choose **Print: Classic 3.5 sheet**, **Print: eTools-style sheet** or **Print: Monster Manual stat block**. The menu always offers every layout.
-- **A spellbook:** a spellcaster's sheet has a **Spellbook** button in its title bar (**Print Spellbook** in its menu), and the Actors sidebar menu has **Print: Spellbook (two columns)**. See [Spellbook](#spellbook).
+- **A spellbook:** a spellcaster's sheet has **Spellbook** in its title bar's **Axecleft** menu, and the Actors sidebar menu has **Print: Spellbook (two columns)**. See [Spellbook](#spellbook).
 
 Players can print any character they can at least observe. Merchants, loot piles, hoards, traps and companions print in their own layout, picked by what the actor is: see [Merchants, loot, hoards, traps and companions](#merchants-loot-hoards-traps-and-companions).
 

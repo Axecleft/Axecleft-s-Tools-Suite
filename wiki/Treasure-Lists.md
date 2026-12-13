@@ -1,6 +1,6 @@
 # Treasure Lists and the Lists tab
 
-Your own entries for Axecleft's modules live in a journal named **Axecleft's Treasure Lists**: custom gems, art objects, materials, curses, price corrections, and the built-in entries you've switched off. Each list is a page with a table. Edit the tables in the journal directly, or use the Treasure Generator's **Lists** tab.
+Your own entries for every Axecleft module live in a journal named **Axecleft's Treasure Lists**: custom gems, art objects, materials, curses, price corrections, Adventurers and Minions' deities, domains and creature details, and the built-in entries you've switched off. Each list is a page with a table. Edit the tables in the journal directly, or use the Treasure Generator's **Lists** tab.
 
 > **<img width="964" height="805" alt="image" src="https://github.com/user-attachments/assets/357aa51d-aae2-4ce5-af94-2646a7da8357" />**
 
@@ -15,6 +15,9 @@ Your own entries for Axecleft's modules live in a journal named **Axecleft's Tre
 | **Custom Premade Art** | Gemstones | Your own premade art objects and books, generated exactly as written. See [below](#custom-premade-art). |
 | **Custom Curses** | Treasure Generator | Curse, Table, Weight, Items, What it does, Penalties (buff). The **Lists** tab shows each curse's chance on its table. See [Cursed Items](Cursed-Items#how-likely-is-a-custom-curse). |
 | **Price Corrections** | Treasure Generator | Item, Compendium, Price (gp), Note |
+| **Deities** | Adventurers and Minions | Deity, Title, Alignment, Domains, Favored Weapon, Portfolio, Holy Symbol. See [Build a character](AM-Build#basics). |
+| **Domains** | Adventurers and Minions | Domain, Alignment, Granted Power, 1st to 9th (its domain spells). See [Build a character](AM-Build#spells). |
+| **Creature Details** | Adventurers and Minions | Creature, Environment, Organization: your wording for what the Creature Builder fills in from the SRD. See [Creature Builder](AM-Creature-Builder#basics). |
 | **Disabled Entries (module)** | each module | Name, List |
 
 The journal is written in your world's language, page names included. Each page explains its columns one per line, and ends with an example row in a separate table that is never read. Keep the column headings as they are: the modules read the tables back by them. When the world's language changes, the pages are rewritten the next time the GM loads the world, keeping your rows; a page whose column headings were changed by hand is left alone.
@@ -58,7 +61,9 @@ Fix the price of compendium items without editing the compendium.
 
 ### Disabled Entries
 
-Built-in entries that should never be used, one page per module. **List** is the list they belong to (for example `gems`, `curses`), or `any`. A switched-off entry is never rolled or offered.
+Built-in entries that should never be used, one page per module. **List** is the list they belong to (for example `gems`, `curses`, `deities`), or `any`. A switched-off entry is never rolled or offered.
+
+Adventurers and Minions' built-in deities are the module's own examples (the SRD names no gods): switch off the ones you don't want on its Disabled Entries page, and add your own on **Deities**. A row there with the same name as a built-in deity replaces it.
 
 ## The Lists tab
 

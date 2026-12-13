@@ -25,8 +25,8 @@ Adventurers and Minions (A&M) replaces the earlier Ability Assigner and Class As
 |---|---|---|
 | Game system | D35E 3.1 | D35E 2.4.3 |
 | Module | Axecleft's Adventurers and Minions, **1.14.x** | Axecleft's Adventurers and Minions for v11, **1.11.x** |
-| Edit from an actor's sheet | The sheet's **⋮** menu | The A&M button in the sheet's title bar |
-| Tour of a page | The window's **⋮** menu → **Tour of this tab** | The window's **Tour** button |
+| Edit from an actor's sheet | **A&M** in the sheet's title bar (its **Axecleft** menu) | The same |
+| Tour of a page | The window's **⋮** menu → **Tour of this tab** | **Tour** in the window's title bar (its **Axecleft** menu) |
 
 Everything else works the same on both.
 
@@ -42,7 +42,7 @@ A&M recommends the rest of the suite, so installing it offers to install the oth
 | **Adventurers and Minions** button in the token controls | Edit on the selected token's actor when you own it; otherwise the start page. |
 | **Edit with Adventurers and Minions** (an actor's right-click menu in the Actors directory) | That actor, read into the steps (see [Edit an actor](AM-Edit)). |
 | **Edit with the Creature Builder** (an NPC's right-click menu in the Actors directory) | That NPC in the [Creature Builder](AM-Creature-Builder). |
-| An actor's sheet: the **⋮** menu (Foundry 13–14) or the A&M button in the title bar (Foundry 11) | The same, for that actor. |
+| An actor's sheet: **A&M** in the title bar's **Axecleft** menu | The same, for that actor. |
 
 ## Who can use it
 
@@ -74,7 +74,7 @@ While A&M works (Generate, Roll again, Choose for me, Standard gear, Fill in wha
 
 Every page of the window has a tour: the start page, Random, Edit an actor, each step, and (GM) Build profiles and Prestige requirements. The Creature Builder and the encounter generator don't have tours yet: this guide's pages describe them. Start one from **Configure Settings → Tour Management**, or for the page shown from the window's **⋮** menu → **Tour of this tab** (Foundry 11: the window's **Tour** button). Players can take them too.
 
-**Help on hover**: in the window's **⋮** menu (Foundry 11: its **Help** button), turn it on and rest the mouse on a part of the window to see what that part's tour says about it.
+**Help on hover**: in the window's **⋮** menu (Foundry 11: **Help** in its title bar's **Axecleft** menu), turn it on and rest the mouse on a part of the window to see what that part's tour says about it.
 
 When the character being built has no levels yet, a step's tour shows a sample character (a human ranger 3 / rogue 1) so it has something to point at. Your character comes back when the tour ends; the sample is never saved.
 

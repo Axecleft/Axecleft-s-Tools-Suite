@@ -1,6 +1,6 @@
 # Fiches imprimables (Fiches imprimables d'Axecleft)
 
-**Où :** le bouton **Imprimer** (*Print*) de la barre de titre d'une feuille d'acteur (ou le menu de la feuille), ou un clic droit sur un acteur dans la barre latérale des **Acteurs** puis une entrée **Imprimer : …** (*Print: …*). MJ et joueurs.
+**Où :** **Imprimer** (*Print*) dans la barre de titre d'une feuille d'acteur (dans son menu **Axecleft** quand la feuille a d'autres boutons de la suite), ou un clic droit sur un acteur dans la barre latérale des **Acteurs** puis une entrée **Imprimer : …** (*Print: …*). MJ et joueurs.
 
 Imprimez des acteurs D35E sur papier : les personnages, PNJ et monstres sous forme de feuille de personnage ou de bloc de statistiques, et les marchands, tas de butin, trésors, pièges et compagnons dans des présentations qui leur sont propres. La boîte de dialogue d'impression s'ouvre avec la feuille (pas de fenêtre surgissante : cela fonctionne dans l'application de bureau de Foundry et dans les navigateurs). Choisissez votre imprimante, ou **Enregistrer au format PDF**.
 
@@ -8,13 +8,13 @@ Les Fiches imprimables d'Axecleft fonctionnent sur Foundry 13 et 14 (versions 1.
 
 Les fiches imprimées sont dans la langue du monde : chaque libellé, titre et ligne calculée, ainsi que les boutons, entrées de menu et paramètres, passent par les fichiers de traduction de la suite (voir [Langues](fr-Langues)). Le français est inclus.
 
-> 📷 **Capture d'écran :** la barre de titre d'une feuille d'acteur avec le bouton Imprimer, et le menu du clic droit de la barre latérale des Acteurs avec les entrées Imprimer
+> 📷 **Capture d'écran :** la barre de titre d'une feuille d'acteur avec le menu Axecleft ouvert sur Imprimer, et le menu du clic droit de la barre latérale des Acteurs avec les entrées Imprimer
 
 ## Comment imprimer
 
-- **Depuis la feuille :** cliquez sur **Imprimer** dans la barre de titre de la feuille (ou dans son menu). Elle s'imprime dans la présentation réglée pour ce genre d'acteur (voir [Choisir la présentation](#choosing-the-layout)).
+- **Depuis la feuille :** cliquez sur **Imprimer** dans la barre de titre de la feuille (son menu **Axecleft**). Elle s'imprime dans la présentation réglée pour ce genre d'acteur (voir [Choisir la présentation](#choosing-the-layout)).
 - **Depuis la barre latérale des Acteurs :** faites un clic droit sur un personnage ou un PNJ et choisissez **Imprimer : feuille 3.5 classique** (*Print: Classic 3.5 sheet*), **Imprimer : feuille style eTools** (*Print: eTools-style sheet*) ou **Imprimer : bloc de statistiques du Manuel des Monstres** (*Print: Monster Manual stat block*). Le menu propose toujours toutes les présentations.
-- **Un grimoire :** la feuille d'un lanceur de sorts a un bouton **Grimoire** dans sa barre de titre (**Imprimer le grimoire** dans son menu), et le menu de la barre latérale des Acteurs a **Imprimer : Grimoire (deux colonnes)**. Voir [Grimoire](#grimoire).
+- **Un grimoire :** la feuille d'un lanceur de sorts a **Grimoire** dans le menu **Axecleft** de sa barre de titre, et le menu de la barre latérale des Acteurs a **Imprimer : Grimoire (deux colonnes)**. Voir [Grimoire](#grimoire).
 
 Les joueurs peuvent imprimer tout personnage qu'ils peuvent au moins observer. Les marchands, tas de butin, trésors, pièges et compagnons s'impriment dans leur propre présentation, choisie selon ce qu'est l'acteur : voir [Marchands, butin, trésors, pièges et compagnons](#merchants-loot-hoards-traps-and-companions).
 

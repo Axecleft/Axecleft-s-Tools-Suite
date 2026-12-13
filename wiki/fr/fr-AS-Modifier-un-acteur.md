@@ -1,6 +1,6 @@
 # Modifier un acteur (Aventuriers et Serviteurs)
 
-**Où :** [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs) → **Modifier un acteur** ; **Modifier avec Aventuriers et Serviteurs** dans le menu du clic droit d'un acteur dans la barre latérale des Acteurs ; la fiche d'un acteur (le menu **⋮** sous Foundry 13–14, le bouton A&M de la barre de titre sous Foundry 11) ; ou le bouton **Aventuriers et Serviteurs** de la barre d'outils des tokens, pour l'acteur du token sélectionné si vous en êtes propriétaire.
+**Où :** [Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs) → **Modifier un acteur** ; **Modifier avec Aventuriers et Serviteurs** dans le menu du clic droit d'un acteur dans la barre latérale des Acteurs ; la fiche d'un acteur (**A&M** dans le menu **Axecleft** de sa barre de titre) ; ou le bouton **Aventuriers et Serviteurs** de la barre d'outils des tokens, pour l'acteur du token sélectionné si vous en êtes propriétaire.
 
 Relisez un acteur existant dans les étapes, ajoutez des niveaux ou changez des classes, et n'appliquez que ce qui a changé. Une copie de l'acteur est gardée d'abord. Les joueurs peuvent modifier les acteurs dont ils sont propriétaires.
 

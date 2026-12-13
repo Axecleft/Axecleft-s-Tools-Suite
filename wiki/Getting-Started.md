@@ -65,11 +65,16 @@ Most tools are for the GM. Players see **Crafting** in their Axecleft's Tools gr
 
 The last button, **User Guide**, opens this wiki in your web browser.
 
+<a id="the-axecleft-menu"></a>
+**The Axecleft menu:** on a D35E actor or item sheet, the suite's buttons (**Print**, **Spellbook**, **A&M**, **Scribe**, **Hoard Editor**, **English name**…) are gathered in one **Axecleft** button (a toolbox) in the title bar: click it for the list. A sheet with only one of them shows that button on its own. On Foundry 11 the suite's windows put **Tour** and **Help** there too.
+
+**The compendiums:** the suite's compendiums sit in one **Axecleft's Tool Suite** folder in the Compendium sidebar, a folder for each module (setting in [Tool Suite settings](Settings#tool-suite-settings-in-every-module)).
+
 ## Tours
 
-Most windows have guided tours. Open **Configure Settings → Tour Management** and look under the module's name, or use **Tour of this tab** in a window's ⋮ menu (Foundry 13–14). On Foundry 11 the window's title bar has a **Tour** button instead. Players get tours for the windows they use too (the shop sheet, A&M, the VooDoo phone window).
+Most windows have guided tours. Open **Configure Settings → Tour Management** and look under the module's name, or use **Tour of this tab** in a window's ⋮ menu (Foundry 13–14). On Foundry 11 the window's title bar has **Tour** in its **Axecleft** menu instead. Players get tours for the windows they use too (the shop sheet, A&M, the VooDoo phone window).
 
-**Help on hover**: in a window that has a tour, turn on **Help on hover** in its ⋮ menu (Foundry 11: the **Help** button in its title bar), then rest the mouse on a part of the window. What the tour says about that part pops up beside it, without starting the tour.
+**Help on hover**: in a window that has a tour, turn on **Help on hover** in its ⋮ menu (Foundry 11: **Help** in its title bar's **Axecleft** menu), then rest the mouse on a part of the window. What the tour says about that part pops up beside it, without starting the tour.
 
 ## First things to set up
 

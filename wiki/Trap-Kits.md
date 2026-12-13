@@ -104,4 +104,4 @@ In **Configure Settings → Axecleft's Traps, Poisons, and Diseases**.
 
 ## Tours
 
-The Crafting window's **Trap kits** and **Magic traps** tabs each have a guided tour: the window's **⋮** menu → **Tour of this tab** (on Foundry 11, the **Tour** button in the title bar), or **Configure Settings → Tour Management**.
+The Crafting window's **Trap kits** and **Magic traps** tabs each have a guided tour: the window's **⋮** menu → **Tour of this tab** (on Foundry 11, **Tour** in the title bar's **Axecleft** menu), or **Configure Settings → Tour Management**.

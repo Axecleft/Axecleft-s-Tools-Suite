@@ -12,7 +12,7 @@ Any one of them works alone. Each adds its part to the shared tools: Armory (wea
 Yes. Install any one module (except the Tool Suite manager) with the link for your Foundry version: it recommends all the others, and Foundry offers to install them with it. See [Install links](Install-Links).
 
 **What does a part of a window do?**
-Turn on **Help on hover** in the window's ⋮ menu (Foundry 11: its **Help** button) and rest the mouse on that part: its tour text pops up. Windows with tours have it.
+Turn on **Help on hover** in the window's ⋮ menu (Foundry 11: **Help** in its title bar's **Axecleft** menu) and rest the mouse on that part: its tour text pops up. Windows with tours have it.
 
 **Something is missing on Foundry 11.**
 Intelligent items need D35E 3.1 or later, so their options are hidden on Foundry 11.

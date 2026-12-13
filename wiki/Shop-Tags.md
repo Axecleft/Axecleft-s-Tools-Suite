@@ -25,17 +25,19 @@ Shop tags are ordinary D35E item tags, written as `Shop: Scroll`, `Shop: Book` a
 2. **Show**: All items, Items with Shop tags, Items without Shop tags, Rows with new suggestions, or Ticked rows.
 3. **Filter by name, folder or tag** to narrow the rows. Long lists show 600 rows at a time; filter to see the rest.
 4. Each row shows the **Item**, what it's **Sold as** now, and its **Shop tags**. Edit a row's tags directly, separated by commas.
-5. Tick the rows to change. The tick box in the header ticks or unticks every row shown.
+5. Tick the rows to change. The tick box in the header ticks or unticks every row shown. Clicking an item's name ticks its row.
 6. To change many rows at once:
    - **Add**: add a tag to every ticked row.
    - **Remove**: remove a tag from every ticked row.
    - **Clear**: clear the tags of every ticked row.
    - **Reset**: go back to the current tags plus suggestions.
+
+   With no row ticked, they work on the row you last clicked or typed in (and tick it).
 7. Press **Write Tags to Ticked Items**, and confirm. A ticked row with no tags has its Shop tags removed. Only Shop tags change; an item's other tags are kept.
 
 ## Notes
 
-- This tab has a tour: the window's ⋮ menu → **Tour of this tab**, or Configure Settings → **Tour Management** (on Foundry 11, the **Tour** button in the title bar).
+- This tab has a tour: the window's ⋮ menu → **Tour of this tab**, or Configure Settings → **Tour Management** (on Foundry 11, **Tour** in the title bar's **Axecleft** menu).
 - Only compendiums in your [Item Sources](Merchant-Generator#item-sources-tab) stock merchants.
 - Locked compendiums are unlocked for the write and locked again.
 - Write tags in **your own** compendiums. System and module compendiums are replaced when they update, and the tags would be lost.

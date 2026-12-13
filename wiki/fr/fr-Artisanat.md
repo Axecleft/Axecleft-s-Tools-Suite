@@ -26,7 +26,7 @@ Remarques sur la fenêtre :
 
 ## Visites guidées
 
-Chaque onglet d'artisanat a une visite guidée, pour les joueurs aussi : le menu **⋮** de la fenêtre (en haut à droite) → **Visite de cet onglet**, ou **Configurer les paramètres → Gestion des visites guidées**. Sous Foundry 11, utilisez le bouton **Visite** de la barre de titre de la fenêtre. Chaque visite montre aussi l'**Artisan**, le résumé et **Envoyer pour approbation**.
+Chaque onglet d'artisanat a une visite guidée, pour les joueurs aussi : le menu **⋮** de la fenêtre (en haut à droite) → **Visite de cet onglet**, ou **Configurer les paramètres → Gestion des visites guidées**. Sous Foundry 11, utilisez **Visite** dans le menu **Axecleft** de la barre de titre de la fenêtre. Chaque visite montre aussi l'**Artisan**, le résumé et **Envoyer pour approbation**.
 
 ## Conditions
 
@@ -87,6 +87,7 @@ Les sorts à composante matérielle coûteuse ou à composante de PX ajoutent ce
 | Alchimie | Artisanat (alchimie). Seul un lanceur de sorts peut l'utiliser. |
 
 - On ne peut pas faire 20 sur un test d'Artisanat, puisqu'un échec coûte des matériaux. Lancez, ou faites 10.
+- **+10 au DD pour travailler plus vite** (SRD) : un test d'Artisanat à progression hebdomadaire peut être lancé au DD +10. La progression est le résultat du test × le DD plus élevé, mais l'échec est plus probable. Décidez avant chaque test.
 - L'Artisanat sans formation est permis et affiché « sans formation ».
 
 ## La carte de demande

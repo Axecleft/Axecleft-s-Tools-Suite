@@ -39,9 +39,9 @@ Chaque module fonctionne seul, et ils fonctionnent mieux ensemble. Chacun recomm
 
 ## Visites guidées
 
-La plupart des fenêtres ont des visites guidées : **Configurer les paramètres → Gestion des visites guidées**, sous le nom du module, ou **Visite de cet onglet** dans le menu **⋮** de la fenêtre (Foundry 13–14). Sous Foundry 11, un bouton **Visite** se trouve dans la barre de titre de la fenêtre.
+La plupart des fenêtres ont des visites guidées : **Configurer les paramètres → Gestion des visites guidées**, sous le nom du module, ou **Visite de cet onglet** dans le menu **⋮** de la fenêtre (Foundry 13–14). Sous Foundry 11, **Visite** se trouve dans la barre de titre de la fenêtre, dans son menu **Axecleft**.
 
-**Aide au survol** : dans une fenêtre qui a une visite guidée, activez **Aide au survol** dans son menu **⋮** (Foundry 11 : le bouton **Aide** de sa barre de titre), puis laissez la souris sur une partie de la fenêtre. Ce que la visite dit de cette partie s'affiche à côté, sans lancer la visite.
+**Aide au survol** : dans une fenêtre qui a une visite guidée, activez **Aide au survol** dans son menu **⋮** (Foundry 11 : **Aide** dans le menu **Axecleft** de sa barre de titre), puis laissez la souris sur une partie de la fenêtre. Ce que la visite dit de cette partie s'affiche à côté, sans lancer la visite.
 
 ## Soutenir la suite
 

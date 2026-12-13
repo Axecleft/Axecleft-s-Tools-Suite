@@ -20,7 +20,7 @@ The modules work with compendiums translated by Babele. Items keep their English
 
 ### English names for your own items
 
-In a world that isn't in English, naming or renaming an item asks for its **English name**. It's optional: **Skip**, or **Don't ask again**. Item sheets also get an **English name** button in the header.
+In a world that isn't in English, naming or renaming an item asks for its **English name**. It's optional: **Skip**, or **Don't ask again**. Item sheets also get an **English name** button in the title bar (in the **Axecleft** menu when the sheet has other suite buttons).
 
 The English name lets the generators, merchants and crafting recognize the item. Every item the modules make keeps its English name too, so translated names never break anything.
 
@@ -48,6 +48,12 @@ Rules for the text file:
 - Lines starting with `__` only show which script the texts come from. Leave them empty.
 
 Texts shared by several modules (Treasure Generator, Merchant Generator, Crafting, Tools) appear in each module's template. Translate them once and copy them between files.
+
+Each module reads its own language file first, then those of Armory, Curios, Gemstones and Traps (they share the treasure windows), then the others. So a word one module translates its own way (A&M's *Dread* or *Ranged*) doesn't change another module's windows: give it its translation in that module's file.
+
+**Armory's special abilities:** their names in the Forge, the Fabrication window and a crafted item's notes come from Armory's file first (`"Light Fortification": "Défense légère"`), then from the D35E enhancement's translated name (Babele). Its `template.json` lists all 145 names, under their own heading.
+
+After changing a language file, reload Foundry with **Ctrl+F5**: the browser can keep the old file.
 
 ### Names built from parts
 

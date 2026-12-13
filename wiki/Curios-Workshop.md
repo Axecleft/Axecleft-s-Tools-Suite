@@ -65,6 +65,25 @@ For a spellbook, choosing a class in the list also sets **Spellbook class**, so 
 | **Number of spells** | With random spells: random levels from 0 to the highest, with no duplicates. It stops early if the book is full (100 pages). |
 | **Spellbook class** | The class whose spellbook the spells go into when the owner learns them (default Wizard). |
 
+<a id="copying-a-scroll-into-a-spellbook"></a>
+### Copying a scroll into a spellbook
+
+**Where:** the sheet of a scroll a character carries → **Scribe** (in the sheet's **Axecleft** menu when it has other suite buttons). GM and players.
+
+The SRD's rule for adding a spell to a wizard's spellbook from a scroll:
+
+| Step | What happens |
+|---|---|
+| **Decipher** | Spellcraft DC 20 + spell level. Tick **Deciphered** to skip it: already deciphered, or with *read magic*. |
+| **Copy** | Spellcraft DC 15 + spell level. **Roll**, **Take 10**, or (GM) **Succeeds**. Spellcraft is trained only. |
+| **Ink and pages** | 100 gp a page, a page per spell level (one for a 0-level spell); 24 hours. Ticked, the ink is paid from the character's coins before the checks, so it's spent even on a failure. |
+
+- **Spellbook**: the character's prepared arcane spellbooks. Only arcane spells can be copied, and only spells on the book's class list.
+- **Success**: the spell goes into the spellbook at its level, and the scroll's spell is used up: its magic goes into the book.
+- **Failure**: the scroll is kept, but the character can't try that spell again until gaining a rank in Spellcraft.
+
+The spell is the scroll's own, or found by the scroll's name in your Spell sources. A macro can do the same: `game.modules.get("axeclefts-curios").api.scribe(actor, scroll)`.
+
 ## Psionic items
 
 > **<img width="600" height="841" alt="image" src="https://github.com/user-attachments/assets/c6b143dd-bc7f-44b1-b2b1-9f2d43657c88" />**

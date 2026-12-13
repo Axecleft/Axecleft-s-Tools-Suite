@@ -25,8 +25,8 @@ Aventuriers et Serviteurs (A&M) remplace les anciens Ability Assigner et Class A
 |---|---|---|
 | Système de jeu | D35E 3.1 | D35E 2.4.3 |
 | Module | Aventuriers et Serviteurs d'Axecleft, **1.14.x** | Aventuriers et Serviteurs d'Axecleft pour v11, **1.11.x** |
-| Modifier depuis la fiche d'un acteur | Le menu **⋮** de la fiche | Le bouton A&M de la barre de titre de la fiche |
-| Visite guidée d'une page | Le menu **⋮** de la fenêtre → **Visite de cet onglet** | Le bouton **Visite** de la fenêtre |
+| Modifier depuis la fiche d'un acteur | **A&M** dans la barre de titre de la fiche (son menu **Axecleft**) | La même chose |
+| Visite guidée d'une page | Le menu **⋮** de la fenêtre → **Visite de cet onglet** | **Visite** dans la barre de titre de la fenêtre (son menu **Axecleft**) |
 
 Tout le reste fonctionne de la même façon sur les deux.
 
@@ -42,7 +42,7 @@ A&M recommande le reste de la suite : l'installer propose d'installer aussi les 
 | Bouton **Aventuriers et Serviteurs** de la barre d'outils des tokens | La modification de l'acteur du token sélectionné si vous en êtes propriétaire ; sinon la page d'accueil. |
 | **Modifier avec Aventuriers et Serviteurs** (menu du clic droit d'un acteur dans la barre latérale des Acteurs) | Cet acteur, relu dans les étapes (voir [Modifier un acteur](fr-AS-Modifier-un-acteur)). |
 | **Modifier avec le Créateur de créatures** (menu du clic droit d'un PNJ dans la barre latérale des Acteurs) | Ce PNJ dans le [Créateur de créatures](fr-AS-Créateur-de-créatures). |
-| La fiche d'un acteur : le menu **⋮** (Foundry 13–14) ou le bouton A&M de la barre de titre (Foundry 11) | La même chose, pour cet acteur. |
+| La fiche d'un acteur : **A&M** dans le menu **Axecleft** de la barre de titre | La même chose, pour cet acteur. |
 
 <a id="who-can-use-it"></a>
 ## Qui peut s'en servir
@@ -73,9 +73,9 @@ Pendant qu'A&M travaille (Générer, Relancer, Choisir pour moi, Équipement sta
 
 ## Visites guidées
 
-Chaque page de la fenêtre a sa visite guidée : la page d'accueil, Aléatoire, Modifier un acteur, chaque étape, et (MJ) Profils de jeu et Conditions des classes de prestige. Lancez-en une depuis **Configurer les paramètres → Gestion des visites guidées**, ou, pour la page affichée, depuis le menu **⋮** de la fenêtre → **Visite de cet onglet** (Foundry 11 : le bouton **Visite** de la fenêtre). Les joueurs peuvent les suivre aussi. Le Créateur de créatures et le Générateur de rencontres n'ont pas encore de visite guidée : les pages de ce guide les décrivent.
+Chaque page de la fenêtre a sa visite guidée : la page d'accueil, Aléatoire, Modifier un acteur, chaque étape, et (MJ) Profils de jeu et Conditions des classes de prestige. Lancez-en une depuis **Configurer les paramètres → Gestion des visites guidées**, ou, pour la page affichée, depuis le menu **⋮** de la fenêtre → **Visite de cet onglet** (Foundry 11 : **Visite** dans le menu **Axecleft** de la barre de titre). Les joueurs peuvent les suivre aussi. Le Créateur de créatures et le Générateur de rencontres n'ont pas encore de visite guidée : les pages de ce guide les décrivent.
 
-**Aide au survol** : dans le menu **⋮** de la fenêtre (Foundry 11 : son bouton **Aide**), activez-la et laissez la souris sur une partie de la fenêtre pour voir ce qu'en dit sa visite guidée.
+**Aide au survol** : dans le menu **⋮** de la fenêtre (Foundry 11 : **Aide** dans le menu **Axecleft** de sa barre de titre), activez-la et laissez la souris sur une partie de la fenêtre pour voir ce qu'en dit sa visite guidée.
 
 Quand le personnage en cours n'a encore aucun niveau, la visite d'une étape montre un personnage d'exemple (un rôdeur 3 / roublard 1 humain) pour avoir quelque chose à montrer. Votre personnage revient à la fin de la visite ; l'exemple n'est jamais enregistré.
 

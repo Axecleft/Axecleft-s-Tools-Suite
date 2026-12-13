@@ -45,7 +45,7 @@ Le paramètre du monde **Classes variantes** (activé par défaut) désactive le
 | Aspect de la nature | Druide | À la place de la forme animale. |
 
 - Les barbares totémiques et les autres classes variantes peuvent les prendre aussi.
-- Ce qu'elles donnent s'affiche avec les aptitudes de classe et va sur l'acteur sous forme de notes sur la classe. Les aptitudes qu'elles remplacent quittent l'acteur (les aptitudes désactivées de D35E).
+- Dans le tableau **Classes et niveaux**, une variante s'affiche par son nom aux niveaux où elle donne quelque chose ; pointez dessus pour lire quoi. Sur **Vérification** aussi. Sur l'acteur, ce qu'elles donnent va sous forme de notes sur la classe. Les aptitudes qu'elles remplacent quittent l'acteur (les aptitudes désactivées de D35E).
 - Modifier un acteur les relit et les change.
 
 ### Variantes de magicien spécialiste
@@ -149,10 +149,13 @@ Le profil change aussi l'équipement : l'arc d'un archer reçoit le meilleur bon
 |---|---|
 | Classe | La classe dont vous changez les profils. |
 | Profil | Le profil propre à la classe, l'un de ceux d'A&M (un archer, un guérisseur…), ou **Nouveau profil**. |
-| Les champs du profil | L'ordre des caractéristiques et les augmentations, les compétences, les dons, les alignements, les sorts favoris, les armes, et les domaines d'un prêtre ou les écoles d'un magicien. Un par ligne. Ce qui est laissé vide suit le profil propre à la classe. |
-| **Enregistrer** | Garde le profil dans le monde. |
-| **Masquer** | Retire l'un des profils d'A&M des listes. |
-| **Oublier les vôtres** | Revient au profil d'A&M. |
+| Les champs du profil | L'ordre des caractéristiques et les augmentations, les compétences, les alignements, les domaines d'un prêtre ou les écoles d'un magicien, et les listes ci-dessous. Ce qui est laissé vide suit le profil propre à la classe. |
+| **Dons** | Une liste dans l'ordre où ils sont pris (quand leurs conditions le permettent), affichés par leur nom dans la langue de votre monde. Tapez un nom dans **Ajouter un don** *(à vérifier)* (une liste en suggère), puis **Ajouter**. Chaque ligne a ↑ ↓ pour la déplacer et la corbeille pour la retirer. Un don pris avec un choix (Arme de prédilection, Talent…) a une case pour lui : Grande hache, Discrétion… Les dons sans choix n'en ont pas. ⚠ marque un don introuvable dans vos compendiums : il est gardé tel que tapé. |
+| **Sorts favoris** | Le même genre de liste (**Ajouter un sort** *(à vérifier)*), pour les sorts qu'un lanceur prend en premier. |
+| **Arme de corps à corps**, **Arme à distance** | Choisissez dans la liste de vos armes, dans la langue de votre monde, ou tapez-en une. Vide : celle de la classe. Une Arme de prédilection parmi les dons choisit aussi l'arme. Avec elles : **L'arme à distance reçoit le meilleur bonus d'altération**, **Pas de bouclier**, **Une seconde arme de corps à corps**. |
+| **Enregistrer** | Garde le profil dans le monde. Les noms sont enregistrés en anglais, pour qu'un profil se lise de la même façon dans toutes les langues. |
+| **Masquer ce profil** / **Afficher ce profil** *(à vérifier)* | Retire n'importe quel profil, d'A&M ou à vous, des listes (Aléatoire ne le choisit jamais, et il n'est pas proposé), ou le remet. La liste des profils le marque **masqué**, et la page le signale. |
+| **Revenir à celui d'A&M** | Oublie vos modifications d'un des profils d'A&M. |
 | **Exporter** / **Importer** | Transférer vos profils vers un autre monde. |
 
 Vous pouvez aussi renommer et changer le profil propre à une classe.

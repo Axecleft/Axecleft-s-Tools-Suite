@@ -12,7 +12,7 @@ N'importe lequel fonctionne seul. Chacun ajoute sa part aux outils partagés : A
 Oui. Installez n'importe quel module (sauf le gestionnaire Suite d'outils) avec le lien de votre version de Foundry : il recommande tous les autres, et Foundry propose de les installer avec lui. Voir [Liens d'installation](fr-Liens-d'installation).
 
 **À quoi sert une partie d'une fenêtre ?**
-Activez **Aide au survol** dans le menu **⋮** de la fenêtre (Foundry 11 : son bouton **Aide**) et laissez la souris sur cette partie : le texte de sa visite guidée s'affiche. Les fenêtres qui ont une visite guidée l'ont.
+Activez **Aide au survol** dans le menu **⋮** de la fenêtre (Foundry 11 : **Aide** dans le menu **Axecleft** de sa barre de titre) et laissez la souris sur cette partie : le texte de sa visite guidée s'affiche. Les fenêtres qui ont une visite guidée l'ont.
 
 **Il manque quelque chose sous Foundry 11.**
 Les objets intelligents demandent D35E 3.1 ou plus récent ; leurs options sont donc masquées sous Foundry 11.

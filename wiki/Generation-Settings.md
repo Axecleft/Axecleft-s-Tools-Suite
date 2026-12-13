@@ -71,6 +71,18 @@ Kinds no module covers still come from your compendiums.
 
 **Treasure weight tags:** give an item in your compendiums the D35E item tag `Treasure weight: 3` and it comes up three times as often as the other items it is rolled with. `Treasure weight: 0` keeps it out of random treasure and merchant stock; it can still be chosen by hand in the Forge and Crafting. Items without the tag weigh 1. It isn't a [Shop tag](Shop-Tags), so the Shop Tags tool leaves it alone.
 
+<a id="rare-spells"></a>
+## Rare spells
+
+**Rare spells:** spells from outside the SRD, as rare finds. A share of the spells in random potions, scrolls and wands, and in NPC spell lists, comes from the non-SRD spells in your Spell sources (supplements you've imported, Shared Data…). The rest stay SRD spells.
+
+- **% of treasure** (default 5): potions, scrolls, wands and epic scrolls in [Treasure by Level](Treasure-by-Level) and [Token Loot](Token-Loot).
+- **% of merchant stock** (default 5): the potions, scrolls and wands merchants stock.
+- **% of NPC spells** (default 5): the spells [Adventurers and Minions](Adventurers-and-Minions) gives casters (it replaces A&M's own **Non-SRD spells per caster level** setting while the Treasure Generator is active).
+- Unticked: SRD spells only.
+
+A rare spell has the same level and list (arcane, divine, or the class's) as the SRD spell it stands in for. When there's none, an SRD spell is used.
+
 <a id="poisons"></a>
 ## Poisons
 

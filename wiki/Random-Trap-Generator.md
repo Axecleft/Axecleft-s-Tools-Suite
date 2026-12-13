@@ -66,4 +66,4 @@ SRD sample traps have fixed stats, so they can't be customized: they're generate
 
 ## Tours
 
-The Random Trap Generator and its **Customize** window each have a guided tour: the window's **⋮** menu → **Tour of this window** (on Foundry 11, the **Tour** button in the title bar), or **Configure Settings → Tour Management**.
+The Random Trap Generator and its **Customize** window each have a guided tour: the window's **⋮** menu → **Tour of this window** (on Foundry 11, **Tour** in the title bar's **Axecleft** menu), or **Configure Settings → Tour Management**.

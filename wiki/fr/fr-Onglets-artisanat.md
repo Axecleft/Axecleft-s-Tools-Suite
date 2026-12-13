@@ -19,7 +19,7 @@ Chaque module ajoute ses propres onglets. Vous ne voyez que ceux des modules act
 
 > **[Capture : les onglets de la fenêtre d'Artisanat]**
 
-Chaque onglet a une visite guidée, pour les joueurs aussi : le menu **⋮** de la fenêtre d'Artisanat → **Visite de cet onglet** (sous Foundry 11, le bouton **Visite** de la barre de titre). Voir [Artisanat](fr-Artisanat#visites-guidées).
+Chaque onglet a une visite guidée, pour les joueurs aussi : le menu **⋮** de la fenêtre d'Artisanat → **Visite de cet onglet** (sous Foundry 11, **Visite** dans le menu **Axecleft** de la barre de titre). Voir [Artisanat](fr-Artisanat#visites-guidées).
 
 ---
 

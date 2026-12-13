@@ -52,7 +52,7 @@ While you edit an NPC, a line at the top says so: nothing changes on the actor u
 |---|---|
 | **Hit Dice** | The creature's racial Hit Dice. Crossing into a larger size's range on the advancement table grows the creature, as D35E's Advance does. |
 | The racial HD item | Shown with its **Hit die**, **Base attack** (Good, Average or Poor), **Fortitude**, **Reflex** and **Will** (Good or Poor), **Skill points per HD** and **CR per added HD**. D35E works out hit points, BAB, saves and skill points from it. |
-| **Hit points** | The dice only (D35E adds Constitution). Blank: the average. |
+| **Hit points** | The dice only (D35E adds Constitution). Blank: the average. **Roll** rolls them. |
 | **Ability scores** | Leave a score blank (or type –) for none: constructs and undead have no Constitution, mindless creatures no Intelligence. |
 | **Advancement** | D35E's own advancement table: **From HD**, **To HD** and the size, or **No change**. **Add a row** adds one. D35E's Advance button on the NPC sheet reads this table. |
 
@@ -66,13 +66,13 @@ D35E's template classes: half-fiend, celestial and fiendish creature, lich, vamp
 
 ### Attacks
 
-**Natural attacks** are typed as a Medium creature's (**Medium dice**); D35E scales them to the creature's size (**At its size**). Each has **How many**, **Primary** or **Secondary**, and a **Bonus**: an enhancement or racial attack bonus of its own, written as D35E's Attack Roll Bonus (a number or a formula). An attack whose dice don't change with size shows them fixed, with a **Scale with size** button. The **Attack** column shows the attack bonus and damage at the creature's size, and the full attack is made from them.
+**Natural attacks** are typed as a Medium creature's (**Medium dice**); D35E scales them to the creature's size (**At its size**). Each has **How many**, **Primary** or **Secondary**, and a **Bonus**: an enhancement or racial attack bonus of its own, written as D35E's Attack Roll Bonus (a number or a formula). The button beside the dice switches between dice that scale with size and fixed dice, for damage such as 1d8+5 that doesn't change with size. The **Attack** column shows the attack bonus and damage at the creature's size, and the full attack is made from them.
 
 **Special attacks** (breath weapons, poison, improved grab…) have a **/day** box: uses a day, such as 3 for a breath weapon used three times a day. Blank keeps the sheet's own, 0 is no daily limit.
 
 ### Defenses
 
-Defenses go on the racial HD item, where the SRD bestiary keeps them: **Natural armor**, **Spell resistance** (a number or a formula such as `11 + @attributes.hd.total`), **Fortification %**, **Fast healing**, **Regeneration**, **Damage reduction** (with its type: magic, silver, cold iron, adamantine, an alignment, epic, a weapon type, or – for none) and **Energy resistance, immunity and vulnerability**. Special abilities that grant defenses count too.
+Defenses go on the racial HD item, where the SRD bestiary keeps them: **Natural armor**, **Spell resistance** (a number or a formula such as `11 + @attributes.hd.total`), **Fortification %**, **Fast healing**, **Regeneration**, **Damage reduction** (with its type: magic, silver, cold iron, adamantine, an alignment, epic, a weapon type, or – for none) and **Energy resistance, immunity and vulnerability** (the energy types of D35E's Damage Types compendium, with **Half damage** for an energy the creature takes half damage from). Special abilities that grant defenses count too.
 
 ### Special abilities
 
@@ -100,7 +100,7 @@ Any spell or power, in the NPC's Spell-likes book. Caster level is its Hit Dice 
 | CR | **D35E's own CR estimate** (a guide, not the SRD's rule): **Use it** takes it. |
 | **Attacks** | The attacks with their bonuses and damage, organization, treasure, level adjustment, space and reach, and the advancement. |
 | **Parts** | Its templates, special attacks, special qualities and spell-like abilities. |
-| **Similar SRD creatures** | The SRD sets a new creature's CR by comparing it with similar ones. These are the closest in Hit Dice, hit points, AC, type and size, with their CRs; **Use CR** takes the middle of the closest three. A guide only: special attacks, defenses and spell-like abilities count for a lot and aren't weighed here. |
+| **Similar SRD creatures** | The SRD sets a new creature's CR by comparing it with similar ones. These are the closest in Hit Dice, hit points, AC, type and size, with their size and CRs, and **This creature's CR** beside them; **Use CR** takes the middle of the closest three. A guide only: special attacks, defenses and spell-like abilities count for a lot and aren't weighed here. |
 | **To look at** | Anything the builder noticed. Click a line to go to its step. |
 | **Where** | A new creature's **Folder**, and for the GM its **Owner**. |
 
@@ -110,7 +110,7 @@ A player's new creature is made by a GM's Foundry, as a character is (a GM needs
 
 ## Adding parts
 
-Every step that takes parts has a search: **Find a component to add**. It looks through D35E's natural attacks and racial abilities, the SRD bestiary's special attacks and qualities (some 550, each with its versions and the creatures that have them), A&M's **Monster Abilities** compendium (the Monster Manual's generic abilities, such as Frightful Presence, Improved Grab, Pounce, Trample and Swallow Whole) and your homebrew ones. Where a part has several versions, **Versions** lists them. Every search has an **x** to clear it.
+Every step that takes parts has a search: **Find a component to add**. Type the name in your world's language or in English: with a translated D35E (Babele), the SRD bestiary's parts and the creatures that have them show their translated names (point at one for its English name). Their short descriptions stay as the translation has them, mostly in English. It looks through D35E's natural attacks and racial abilities, the SRD bestiary's special attacks and qualities (some 550, each with its versions and the creatures that have them), A&M's **Monster Abilities** compendium (the Monster Manual's generic abilities, such as Frightful Presence, Improved Grab, Pounce, Trample and Swallow Whole) and your homebrew ones. Where a part has several versions, **Versions** lists them. Every search has an **x** to clear it.
 
 **Copy from a creature**: type a bestiary creature's name, or drop any NPC, tick the parts you want and **Add the ticked ones**.
 

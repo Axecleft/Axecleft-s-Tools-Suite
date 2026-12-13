@@ -29,7 +29,7 @@ Whether gems, jewelry and art count as trade goods is set by **Full resale price
 ## Tours
 
 The sheet has four tours: **Axecleft's Shop: the merchant (GM)**, **Axecleft's Shop: buying and selling**, **Axecleft's Shop: loot and party storage (GM)** and **Axecleft's Shop: loot and party storage**.
-- Start them from Configure Settings → **Tour Management**, or from the sheet's ⋮ menu: **Tour of this window** starts the GM's tour for a GM and the players' tour for players, for the kind of sheet that is open. On Foundry 11, use the **Tour** button in the title bar.
+- Start them from Configure Settings → **Tour Management**, or from the sheet's ⋮ menu: **Tour of this window** starts the GM's tour for a GM and the players' tour for players, for the kind of sheet that is open. On Foundry 11, use **Tour** in the title bar's **Axecleft** menu.
 - A tour opens a sheet of its kind when none is open.
 - While a tour runs, the sheet shows an example of the parts it points at that aren't there yet, marked "(example)": the haggling buttons and **Pick a pocket**, a basket, a closed container's lock buttons, an empty log. Their buttons don't work, and they go when the tour ends.
 

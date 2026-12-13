@@ -65,11 +65,16 @@ La plupart des outils sont réservés au MJ. Les joueurs voient **Artisanat** da
 
 Le dernier bouton, **Guide d'utilisation**, ouvre ce wiki dans votre navigateur, dans la langue choisie dans Foundry.
 
+<a id="the-axecleft-menu"></a>
+**Le menu Axecleft :** sur une fiche d'acteur ou d'objet D35E, les boutons de la suite (**Imprimer**, **Grimoire**, **A&M**, **Scribe**, **Éditeur de trésors**, **Nom anglais**…) sont regroupés dans un seul bouton **Axecleft** (une boîte à outils) dans la barre de titre : cliquez dessus pour la liste. Une fiche qui n'en a qu'un affiche ce bouton seul. Sous Foundry 11, les fenêtres de la suite y mettent aussi **Visite** et **Aide**.
+
+**Les compendiums :** les compendiums de la suite se trouvent dans un dossier **Axecleft's Tool Suite** de la barre latérale des Compendiums, avec un dossier par module (paramètre dans [Paramètres de la suite d'outils](fr-Paramètres#paramètres-de-la-suite-doutils-dans-chaque-module)).
+
 ## Visites guidées
 
-La plupart des fenêtres ont des visites guidées. Ouvrez **Configurer les paramètres → Gestion des visites guidées** et regardez sous le nom du module, ou utilisez **Visite de cet onglet** dans le menu **⋮** d'une fenêtre (Foundry 13–14). Sous Foundry 11, la barre de titre de la fenêtre a un bouton **Visite** à la place. Les joueurs ont aussi des visites guidées pour les fenêtres qu'ils utilisent (la feuille de boutique, A&M, la fenêtre du téléphone VooDoo).
+La plupart des fenêtres ont des visites guidées. Ouvrez **Configurer les paramètres → Gestion des visites guidées** et regardez sous le nom du module, ou utilisez **Visite de cet onglet** dans le menu **⋮** d'une fenêtre (Foundry 13–14). Sous Foundry 11, la barre de titre de la fenêtre a **Visite** dans son menu **Axecleft** à la place. Les joueurs ont aussi des visites guidées pour les fenêtres qu'ils utilisent (la feuille de boutique, A&M, la fenêtre du téléphone VooDoo).
 
-**Aide au survol** : dans une fenêtre qui a une visite guidée, activez **Aide au survol** dans son menu **⋮** (Foundry 11 : le bouton **Aide** de sa barre de titre), puis laissez la souris sur une partie de la fenêtre. Ce que la visite dit de cette partie s'affiche à côté, sans lancer la visite.
+**Aide au survol** : dans une fenêtre qui a une visite guidée, activez **Aide au survol** dans son menu **⋮** (Foundry 11 : **Aide** dans le menu **Axecleft** de sa barre de titre), puis laissez la souris sur une partie de la fenêtre. Ce que la visite dit de cette partie s'affiche à côté, sans lancer la visite.
 
 ## Premiers réglages
 

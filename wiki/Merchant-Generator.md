@@ -6,7 +6,7 @@ Create, stock and restock D35E merchants. A merchant is an NPC actor on the [Axe
 
 The window has five tabs: **Merchant**, **Shop Types**, **People**, **Item Sources** and **Shop Tags**.
 
-**Tours:** each tab has a tour. Start it from the window's ⋮ menu (**Tour of this tab**), or from Configure Settings → **Tour Management**. On Foundry 11, use the **Tour** button in the title bar.
+**Tours:** each tab has a tour. Start it from the window's ⋮ menu (**Tour of this tab**), or from Configure Settings → **Tour Management**. On Foundry 11, use **Tour** in the title bar's **Axecleft** menu.
 
 > **<img width="1004" height="982" alt="image" src="https://github.com/user-attachments/assets/2ce6e875-666f-41b8-83cd-452722d8bc28" />**
 

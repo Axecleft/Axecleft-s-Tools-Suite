@@ -29,7 +29,7 @@ Le fait que les gemmes, bijoux et objets d'art comptent comme des marchandises e
 ## Visites guidées
 
 La feuille a quatre visites guidées : **Boutique d'Axecleft : le marchand (MJ)**, **Boutique d'Axecleft : acheter et vendre**, **Boutique d'Axecleft : butin et réserve du groupe (MJ)** et **Boutique d'Axecleft : butin et réserve du groupe**.
-- Lancez-les depuis **Configurer les paramètres → Gestion des visites guidées**, ou depuis le menu ⋮ de la feuille : **Visite de cette fenêtre** lance la visite du MJ pour un MJ et celle des joueurs pour les joueurs, pour le genre de feuille ouvert. Sous Foundry 11, utilisez le bouton **Visite** de la barre de titre.
+- Lancez-les depuis **Configurer les paramètres → Gestion des visites guidées**, ou depuis le menu ⋮ de la feuille : **Visite de cette fenêtre** lance la visite du MJ pour un MJ et celle des joueurs pour les joueurs, pour le genre de feuille ouvert. Sous Foundry 11, utilisez **Visite** dans le menu **Axecleft** de la barre de titre.
 - Une visite ouvre une feuille de son genre quand aucune n'est ouverte.
 - Pendant une visite, la feuille montre un exemple des parties qu'elle désigne et qui ne sont pas encore là, marqué « (exemple) » : les boutons de marchandage et **Faire les poches**, un panier, les boutons de serrure d'un contenant fermé, un journal vide. Leurs boutons ne fonctionnent pas, et ils disparaissent à la fin de la visite.
 

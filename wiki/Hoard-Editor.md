@@ -1,6 +1,6 @@
 # Hoard Editor (Axecleft's Hoard Editor)
 
-**Where:** Treasure Generator → **Hoards** tab. On a hoard's sheet, the GM also has a **Hoard Editor** button in the title bar, which opens this tab on that hoard. GM only.
+**Where:** Treasure Generator → **Hoards** tab. On a hoard's sheet, the GM also has **Hoard Editor** in the title bar (in its **Axecleft** menu when the sheet has other suite buttons), which opens this tab on that hoard. GM only.
 
 Build, fill, save and share out treasure hoards. A hoard is a chest your players can loot: an NPC actor in the **Hoards** Actors folder, opened on D35E's loot sheet, with a random chest picture (from Foundry's own icons) as its portrait and token. Place it on a scene like any actor.
 

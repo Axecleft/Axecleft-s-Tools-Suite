@@ -19,7 +19,7 @@ Each module adds its own tabs. You only see the tabs of the modules you have act
 
 > **<img width="610" height="248" alt="image" src="https://github.com/user-attachments/assets/7aedf4bf-e8b1-4044-b8dc-bda438a35991" />**
 
-Every tab has a guided tour, for players too: the Crafting window's **⋮** menu → **Tour of this tab** (on Foundry 11, the **Tour** button in the title bar). See [Crafting](Crafting#tours).
+Every tab has a guided tour, for players too: the Crafting window's **⋮** menu → **Tour of this tab** (on Foundry 11, **Tour** in the title bar's **Axecleft** menu). See [Crafting](Crafting#tours).
 
 ---
 

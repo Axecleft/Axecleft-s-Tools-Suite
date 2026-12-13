@@ -83,4 +83,4 @@ Your custom poisons and diseases appear in the creator's **Template** list, so y
 
 ## Tour
 
-The Poison & Disease Creator has a guided tour: the window's **⋮** menu → **Tour of this window** (on Foundry 11, the **Tour** button in the title bar), or **Configure Settings → Tour Management**.
+The Poison & Disease Creator has a guided tour: the window's **⋮** menu → **Tour of this window** (on Foundry 11, **Tour** in the title bar's **Axecleft** menu), or **Configure Settings → Tour Management**.

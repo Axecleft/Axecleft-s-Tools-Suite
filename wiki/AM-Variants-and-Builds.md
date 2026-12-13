@@ -45,7 +45,7 @@ The world setting **Variant classes** (on by default) turns off the variant clas
 | Aspect of nature | Druid | Instead of wild shape. |
 
 - Totem barbarians and the other variant classes can take them too.
-- What they give shows with the class features and goes on the actor as notes on the class. The features they replace leave the actor (D35E's own disabled abilities).
+- In the **Classes and levels** table, a variant shows by its name at the levels it gives something; point at it to read what. On **Review** too. On the actor, what they give goes as notes on the class. The features they replace leave the actor (D35E's own disabled abilities).
 - Edit reads them back and changes them.
 
 ### Specialist wizard variants
@@ -149,10 +149,13 @@ The build changes the gear too: an archer's bow gets the better enhancement, a t
 |---|---|
 | Class | The class whose builds you're changing. |
 | Build | The class's own build, one of A&M's (an archer, a healer…), or **New build**. |
-| The build's fields | The ability order and increases, skills, feats, alignments, favourite spells, weapons, and a cleric's domains or a wizard's schools. One per line. What's left empty follows the class's own build. |
-| **Save** | Keeps the build in the world. |
-| **Hide** | Takes one of A&M's builds off the lists. |
-| **Forget yours** | Goes back to A&M's build. |
+| The build's fields | The ability order and increases, skills, alignments, a cleric's domains or a wizard's schools, and the lists below. What's left empty follows the class's own build. |
+| **Feats** | A list in the order they're taken (when their prerequisites allow), shown by their names in your world's language. Type a name in **Add a feat** (a list suggests them), then **Add**. Each row has ↑ ↓ to move it and the bin to remove it. A feat taken with a choice (Weapon Focus, Skill Focus…) has a box for it: Greataxe, Hide… Feats with no choice have none. ⚠ marks a feat not found in your compendiums: it is kept as typed. |
+| **Favourite spells** | The same kind of list (**Add a spell**), for the spells a caster takes first. |
+| **Melee weapon**, **Ranged weapon** | Pick from the list of your weapons, in your world's language, or type one. Blank: the class's. A Weapon Focus in the feats also picks the weapon. With them: **The ranged weapon gets the better enhancement**, **No shield**, **A second melee weapon**. |
+| **Save** | Keeps the build in the world. Names are saved in English, so a build reads the same in every language. |
+| **Hide this build** / **Show this build** | Takes any build, A&M's or yours, off the lists (Random never picks it, and it isn't offered), or brings it back. The build list marks it **hidden**, and the page says so. |
+| **Back to A&M's** | Forgets your changes to one of A&M's builds. |
 | **Export** / **Import** | Move your builds to another world. |
 
 You can also rename and change a class's own build.

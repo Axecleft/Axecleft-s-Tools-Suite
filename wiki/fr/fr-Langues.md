@@ -20,7 +20,7 @@ Les modules fonctionnent avec les compendiums traduits par Babele. Les objets ga
 
 ### Noms anglais de vos propres objets
 
-Dans un monde qui n'est pas en anglais, nommer ou renommer un objet demande son **Nom anglais**. C'est facultatif : **Passer**, ou **Ne plus demander**. Les fiches d'objet reçoivent aussi un bouton **Nom anglais** dans leur en-tête.
+Dans un monde qui n'est pas en anglais, nommer ou renommer un objet demande son **Nom anglais**. C'est facultatif : **Passer**, ou **Ne plus demander**. Les fiches d'objet reçoivent aussi un bouton **Nom anglais** dans leur barre de titre (dans le menu **Axecleft** quand la feuille a d'autres boutons de la suite).
 
 Le nom anglais permet aux générateurs, aux marchands et à l'artisanat de reconnaître l'objet. Chaque objet créé par les modules garde aussi son nom anglais : les noms traduits ne cassent donc jamais rien.
 
@@ -49,6 +49,12 @@ Règles pour le fichier de textes :
 - Les lignes qui commencent par `__` indiquent seulement de quel script viennent les textes. Laissez-les vides.
 
 Les textes partagés par plusieurs modules (Générateur de trésors, Générateur de marchands, Artisanat, Outils) apparaissent dans le modèle de chaque module. Traduisez-les une fois et copiez-les d'un fichier à l'autre.
+
+Chaque module lit d'abord son propre fichier de langue, puis ceux d'Armurerie, Curiosités, Gemmes et Pièges (ils partagent les fenêtres de trésor), puis les autres. Ainsi, un mot qu'un module traduit à sa façon (*Dread* ou *Ranged* d'A&M) ne change pas les fenêtres d'un autre module : donnez-lui sa traduction dans le fichier de ce module.
+
+**Les propriétés spéciales d'Armurerie :** leurs noms dans la Forge, la fenêtre de fabrication et les notes d'un objet fabriqué viennent d'abord du fichier d'Armurerie (`"Light Fortification": "Défense légère"`), puis du nom traduit de l'altération de D35E (Babele). Son `template.json` liste les 145 noms, sous leur propre titre.
+
+Après avoir modifié un fichier de langue, rechargez Foundry avec **Ctrl+F5** : le navigateur peut garder l'ancien fichier.
 
 ### Noms construits à partir d'éléments
 

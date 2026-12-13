@@ -12,7 +12,7 @@ A&M records your choices the way D35E's level-up window does: the actor is made 
 
 | Part | What it does |
 |---|---|
-| **Steps** (along the top) | **Basics**, **Abilities**, **Classes and levels**, **Skills**, **Feats**, **Spells**, **Equipment**, **Review**. Open any of them at any time, in any order. The dot on each step shows whether it's done (green) or needs a look. |
+| **Steps** (along the top) | **Basics**, **Abilities**, **Classes and levels**, **Skills**, **Feats**, **Spells**, **Divine Rank** (see [below](#divine-rank)), **Equipment**, **Review**. Open any of them at any time, in any order. The dot on each step shows whether it's done (green) or needs a look. |
 | **Summary** (right) | The character so far: level, hit points, BAB, saves and ability scores, skill points and feats still to choose, and how many things are left to check (see them on Review). It updates as you choose. |
 | **Back**, **Next** and **Create** (bottom) | Move between the steps, or create the actor from any step (Edit: **Apply changes**). |
 
@@ -23,7 +23,8 @@ A&M records your choices the way D35E's level-up window does: the actor is made 
 | **Name** | The actor's name. |
 | **PC** or **NPC** | A player character (character sheet, PC wealth) or an NPC (NPC sheet, NPC gear value). |
 | **Race** | From your compendiums. The race's ability adjustments, size, speed, languages and bonus feat or skill points follow. |
-| **Sex**, **Deity**, **Age**, **Height**, **Weight** | The character's details. |
+| **Deity** | Type a god, or pick one from the list: the deities on the **Deities** page of the [Treasure Lists](Treasure-Lists) journal (A&M's own examples, since the SRD names no gods, and yours). A deity on the list offers a cleric only its domains, and the alignments within one step of its own (SRD). Not on the list: a cleric of a cause or an ideal chooses any two domains that fit it. |
+| **Sex**, **Age**, **Height**, **Weight** | The character's details. |
 | **Alignment** | Some classes need one (a paladin, a monk, a druid): Classes and levels warns when it doesn't fit. |
 | **Languages** | The race's own languages come by themselves. Tick bonus languages, up to the Intelligence bonus. |
 | **Portrait** and **token** | The actor's portrait and token images. |
@@ -112,13 +113,13 @@ One block per spellcasting or psionic class (both classes of a gestalt character
 | Control | What it does |
 |---|---|
 | **Choose for me** | Fills every caster class by its profile's favourite spells or powers, then at random. Edit: **Add spells for new levels** adds what the new levels bring and keeps the actor's spells. |
-| **Domains** | A cleric's two domains (alignment domains only for a cleric of that alignment, SRD). Their spells join the list, tagged **domain**, and each spell level from 1st gets **+1 domain slot**. |
+| **Domains** | A cleric's two domains (alignment domains only for a cleric of that alignment, SRD): those of D35E's Spell Schools and Domains compendium and your own from the **Domains** page of the [Treasure Lists](Treasure-Lists) journal, or only the deity's when it is on the Deities list. Their spells join the list, tagged **domain**, and each spell level from 1st gets **+1 domain slot**. A domain of your own goes on the actor as a D35E domain feat, its granted power written in its description (D35E doesn't automate granted powers). |
 | **Specialist school** | A wizard's school, and the schools given up (two, or one for a diviner): their spells are never learned, and any already chosen are taken off. Each spell level from 1st gets **+1 specialty slot** for a spell of the school. The list also offers the arcane domains (see [Domain wizard](AM-Variants-and-Builds#domain-wizard)). |
 | **slot** | The spell prepared in that level's domain or specialty slot (D35E's special slot on the actor). |
 | Spells by level | Each spell level: how many are known or in the spellbook, prepared against the day's slots, and the spells. Add one by name, remove one, or change how many times it's prepared. Non-SRD spells are marked. |
 
 What each class gets:
-- **Clerics, druids, paladins, rangers and adepts** get their whole class list: every SRD spell of the levels they can cast, plus random non-SRD spells from your other compendiums (setting **Non-SRD spells per caster level**). Some are prepared to fill their slots.
+- **Clerics, druids, paladins, rangers and adepts** get their whole class list: every SRD spell of the levels they can cast, plus random non-SRD spells from your other compendiums (setting **Non-SRD spells per caster level**, or the Treasure Generator's [Rare spells](Generation-Settings#rare-spells) share when it's active). Some are prepared to fill their slots.
 - **Wizards** get a spellbook: every SRD 0-level spell, 3 + Intelligence modifier 1st-level spells, 2 new spells a level, and spells found adventuring (at each spell level 1, plus 1 for every 2 levels since they gained it, mostly SRD). They're prepared to fill their slots.
 - **Sorcerers and bards** get their table's spells known, mostly SRD.
 - Each class takes its profile's favourite spells first.
@@ -127,6 +128,19 @@ What each class gets:
 - **Spontaneous casting:** with the world setting on, or a Spontaneous variant class, clerics, druids, paladins and rangers know a few spells of each level and cast without preparing, and a wizard casts any spell in its spellbook. Nothing is prepared then. See [Spontaneous casting](AM-Variants-and-Builds#spontaneous-casting).
 
 The actor gets the domain or school feats, so D35E's sheet marks domain, school and prohibited spells.
+
+<a id="divine-rank"></a>
+## Divine Rank
+
+For epic play: a divine being of the SRD's Divine Ranks and Powers. The step shows to the GM only by default (setting **Divine ranks (Epic)**: the GM only, everyone, or no one), and always for an actor that already has a rank.
+
+| Control | What it does |
+|---|---|
+| **Divine rank** | **Not divine**, or 0 to 20: a quasi-deity (0), demigod (1–5), lesser (6–10), intermediate (11–15) or greater deity (16–20). |
+| What the rank gives | The divine bonus on AC, natural armor, attacks, saves, skills and ability checks; spell resistance, damage reduction (epic) and fire resistance; the energy immunities; maximum hit points for each Hit Die (replacing the hit points chosen on Classes and levels); the aura, senses and remote senses. |
+| **Salient divine abilities** | At least one per divine rank (SRD). ✓ means its prerequisites are met (rank, domains, alignment, other abilities); some take a choice (an energy, a skill, a domain, a weapon…). A quasi-deity has none, and grants no spells. |
+
+On the actor: one **Divine Rank** buff that D35E calculates, the immunities D35E knows, and each salient divine ability as a trait. Bonuses D35E can apply (spell resistance, damage reduction, energy resistance and immunity, Divine Skill Focus, Divine Fast Healing) go on the sheet; the others are described on their trait. The rank's other powers (aura, senses, remote sensing, automatic actions, travel, realm…) are written in the buff's description.
 
 <a id="equipment"></a>
 ## Equipment

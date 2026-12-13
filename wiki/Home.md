@@ -39,9 +39,9 @@ Each module works on its own, and they work better together. Each one recommends
 
 ## Tours
 
-Most windows have guided tours: **Configure Settings → Tour Management**, under the module's name, or **Tour of this tab** in the window's ⋮ menu (Foundry 13–14). On Foundry 11 a **Tour** button sits in the window's title bar.
+Most windows have guided tours: **Configure Settings → Tour Management**, under the module's name, or **Tour of this tab** in the window's ⋮ menu (Foundry 13–14). On Foundry 11, **Tour** sits in the window's title bar, in its **Axecleft** menu.
 
-**Help on hover**: in a window that has a tour, turn on **Help on hover** in its ⋮ menu (Foundry 11: the **Help** button in its title bar), then rest the mouse on a part of the window. What the tour says about that part pops up beside it, without starting the tour.
+**Help on hover**: in a window that has a tour, turn on **Help on hover** in its ⋮ menu (Foundry 11: **Help** in its title bar's **Axecleft** menu), then rest the mouse on a part of the window. What the tour says about that part pops up beside it, without starting the tour.
 
 ## Support the suite
 

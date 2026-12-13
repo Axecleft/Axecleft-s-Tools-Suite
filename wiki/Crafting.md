@@ -27,7 +27,7 @@ Notes on the window:
 
 ## Tours
 
-Every crafting tab has a guided tour, for players too: the window's **⋮** menu (top right) → **Tour of this tab**, or **Configure Settings → Tour Management**. On Foundry 11, use the **Tour** button in the window's title bar. Each tour also points out the **Crafter**, the summary and **Send for approval**.
+Every crafting tab has a guided tour, for players too: the window's **⋮** menu (top right) → **Tour of this tab**, or **Configure Settings → Tour Management**. On Foundry 11, use **Tour** in the title bar's **Axecleft** menu. Each tour also points out the **Crafter**, the summary and **Send for approval**.
 
 ## Requirements
 
@@ -88,6 +88,7 @@ Spells with a costly material component or an XP component add that cost.
 | Alchemy | Craft (alchemy). Only a spellcaster can use it. |
 
 - You can't take 20 on a Craft check, since failing costs materials. Roll, or take 10.
+- **+10 DC to work faster** (SRD): a Craft check with weekly progress can be rolled at the DC +10. Progress is the check result × the higher DC, but failing is likelier. Decide before each check.
 - Untrained Craft is allowed and shown as "untrained".
 
 ## The request card

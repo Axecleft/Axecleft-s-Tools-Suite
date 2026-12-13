@@ -1,6 +1,6 @@
 # Edit an actor (Adventurers and Minions)
 
-**Where:** [Adventurers and Minions](Adventurers-and-Minions) → **Edit an actor**; **Edit with Adventurers and Minions** in an actor's right-click menu in the Actors directory; an actor's sheet (the **⋮** menu on Foundry 13–14, the A&M button in the title bar on Foundry 11); or the **Adventurers and Minions** button in the token controls, for the selected token's actor when you own it.
+**Where:** [Adventurers and Minions](Adventurers-and-Minions) → **Edit an actor**; **Edit with Adventurers and Minions** in an actor's right-click menu in the Actors directory; an actor's sheet (**A&M** in its title bar's **Axecleft** menu); or the **Adventurers and Minions** button in the token controls, for the selected token's actor when you own it.
 
 Read an existing actor back into the steps, add levels or change classes, and apply only what changed. A copy of the actor is kept first. Players can edit the actors they own.
 
