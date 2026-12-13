@@ -143,7 +143,7 @@ The build changes the gear too: an archer's bow gets the better enhancement, a t
 
 **Where:** the start page → **Build profiles**. GM only.
 
-> 📷 **Screenshot:** the Build profiles page with the fighter's archer build open.
+> **<img width="1441" height="948" alt="image" src="https://github.com/user-attachments/assets/ea2c3173-0ae0-427c-846b-91678598a2c5" />**
 
 | Control | What it does |
 |---|---|
