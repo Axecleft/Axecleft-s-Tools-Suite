@@ -177,7 +177,8 @@ The same sheet serves a loot pile (a chest, a body to search) and the party's st
 
 A container is unlocked, untrapped and open until you set a lock or a trap.
 
-> 📷 **Screenshot:** a loot container's sheet as the GM sees it, with **GM: settings** open (lock, container and trap rows).
+> **<img width="923" height="933" alt="image" src="https://github.com/user-attachments/assets/71e88b4c-1fd1-4e23-a757-51ccaf3063de" />**
+> **<img width="919" height="932" alt="image" src="https://github.com/user-attachments/assets/fc14729a-cebd-4b4d-a827-2d7830902557" />**
 
 ## Loot: GM side
 
