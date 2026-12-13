@@ -4,7 +4,8 @@
 
 Axecleft's Shop is an actor sheet for NPC actors, used three ways: a **merchant** that players buy from and sell to, a **loot** pile, and **party storage**. It comes with Axecleft's Gemstones, Armory and Curios; any one of them is enough. The sheet is on D35E's parchment, like D35E's own actor sheets. You can also pick **Axecleft's Shop** in any NPC actor's sheet settings.
 
-> 📷 **Screenshot:** a merchant's Axecleft's Shop sheet as a player sees it, on the Buy tab.
+> **<img width="885" height="706" alt="image" src="https://github.com/user-attachments/assets/2ae23e7d-5c4a-49aa-b037-6597be030997" />**
+
 
 ## Before you start
 
