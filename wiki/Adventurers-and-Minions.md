@@ -6,7 +6,7 @@ Make complete D35E characters and NPCs: build one step by step, roll random ones
 
 Adventurers and Minions (A&M) replaces the earlier Ability Assigner and Class Assigner: **Build a character** and **Edit an actor** do their jobs.
 
-> 📷 **Screenshot:** the Adventurers and Minions start page, with the five large choices, the Recent list and the GM buttons.
+> **<img width="1032" height="829" alt="image" src="https://github.com/user-attachments/assets/d8121b42-93e8-4f56-93fd-acbb55dd93a5" />**
 
 ## Pages of this guide
 
