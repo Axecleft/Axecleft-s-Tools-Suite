@@ -4,7 +4,7 @@
 
 Encounters for your party by Encounter Level, climate, terrain and creature type. Each one is built from a creature's own SRD organization (*pack (7–16)*, *troupe (1–2 pit fiends, 2–5 horned devils and 2–5 barbed devils)*, a dragon's family with its younger offspring), with its EL, how hard it is for the party, the XP each character earns and the treasure. Encounter Levels, difficulty and XP follow the 3.5 rules.
 
-> 📷 **Screenshot:** the Encounter generator, with the party on the left and a few suggested encounters on the right.
+> **<img width="1076" height="903" alt="image" src="https://github.com/user-attachments/assets/a6d1b2b5-2d23-45ab-8d94-cda5ff646efc" />**
 
 ## Party
 
