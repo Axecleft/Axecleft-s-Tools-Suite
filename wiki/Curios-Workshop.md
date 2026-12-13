@@ -57,7 +57,8 @@ For a spellbook, choosing a class in the list also sets **Spellbook class**, so 
 
 ## Spellbooks
 
-> **<img width="602" height="1011" alt="image" src="https://github.com/user-attachments/assets/72c44ce0-3b3c-4eca-982f-d722d16f1e17" />**
+> **<img width="602" height="1009" alt="image" src="https://github.com/user-attachments/assets/cfe8191f-0071-4c8c-8c00-0a45bcb54809" />
+**
 
 | Control | What it does |
 |---|---|
