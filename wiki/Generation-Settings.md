@@ -71,6 +71,9 @@ Kinds no module covers still come from your compendiums.
 
 **Treasure weight tags:** give an item in your compendiums the D35E item tag `Treasure weight: 3` and it comes up three times as often as the other items it is rolled with. `Treasure weight: 0` keeps it out of random treasure and merchant stock; it can still be chosen by hand in the Forge and Crafting. Items without the tag weigh 1. It isn't a [Shop tag](Shop-Tags), so the Shop Tags tool leaves it alone.
 
+
+> **<img width="590" height="611" alt="image" src="https://github.com/user-attachments/assets/81da9647-426d-45eb-b961-a44459123cd7" />**
+
 <a id="rare-spells"></a>
 ## Rare spells
 
