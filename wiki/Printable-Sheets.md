@@ -8,7 +8,8 @@ Axecleft's Printable Sheets runs on Foundry 13 and 14 (versions 1.14.x) and on F
 
 The printed sheets are in the world's language: every label, heading and worked-out line, and the buttons, menu entries and settings, go through the suite's translation files (see [Languages](Languages)). French is included.
 
-> 📷 **Screenshot:** an actor sheet's title bar with the Axecleft menu open on Print, and the Actors sidebar right-click menu with the Print entries
+> **<img width="927" height="844" alt="image" src="https://github.com/user-attachments/assets/91bf576f-06f1-4e56-a51d-5b2b018b67b3" />**
+> **<img width="263" height="446" alt="image" src="https://github.com/user-attachments/assets/4354b4d8-e3de-4e09-a4fc-84a0702d6029" />**
 
 ## How to print
 
@@ -30,14 +31,14 @@ Three layouts:
 | **eTools-style sheet** | The layout of eTools' standard character sheet. Sections flow from page to page (no forced page breaks), and spellcasters get a spells section after their feats. |
 | **Monster Manual stat block** | The familiar stat block (Hit Dice, Initiative, Speed, Armor Class, Base Attack/Grapple, Attack, Full Attack, Space/Reach, Special Attacks, Special Qualities, Saves, Abilities, Skills, Feats), the ecology lines (Environment, Organization, Challenge Rating, Treasure, Alignment, Advancement, Level Adjustment), spells if any, then the actor's biography as its description. |
 
-> 📷 **Screenshot:** page 1 of the Classic 3.5 sheet beside a Monster Manual stat block
+> **<img width="1878" height="905" alt="image" src="https://github.com/user-attachments/assets/f2d544b8-b5e5-4e34-bd7a-6b1eb8206648" />**
 
 <a id="spellbook"></a>
 ### Spellbook
 
 **Spellbook (two columns)** prints a caster's spells (or a manifester's powers) as the Player's Handbook lays them out: each spell's name, school, level, components, casting time, range, area or targets, duration, saving throw and spell resistance, then its full description. The numbers are worked out for this caster, as D35E does when the spell is cast: caster level, save DC, ranges and durations, and the values that grow with level. It's offered only for actors with spells.
 
-> 📷 **Screenshot:** a page of the two-column spellbook.
+> **<img width="817" height="852" alt="image" src="https://github.com/user-attachments/assets/4e322b72-58a8-4216-aa5f-a2e353058d67" />**
 
 ### The eTools-style sheet
 
@@ -78,7 +79,7 @@ Merchants made by the [Merchant Generator](Merchant-Generator) (on the [Axecleft
 | **Player** | A **price list** of what they can see on the sheet, with a tick box per item and note lines. Players need only Limited permission on a merchant to print it, as to trade. |
 | **GM** | The **full stock**: true names, hidden items and trade goods marked, value, price each and the stock total. Then the shop's settings (prices, trade goods %, haggling, pickpocketing and security, lock-outs, purse) and the latest log entries. |
 
-> 📷 **Screenshot:** a player's merchant price list beside the GM's full stock
+> **<img width="1902" height="921" alt="image" src="https://github.com/user-attachments/assets/1caf4b13-1e83-4265-a760-2d3d4fd1e632" />**
 
 <a id="loot"></a>
 ### Loot piles and party storage
