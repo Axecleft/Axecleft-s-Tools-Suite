@@ -4,7 +4,7 @@
 
 A random character or NPC, or many at once. Choose what matters; anything left on **Random** is chosen for you by the class profiles, modelled on the DMG's sample NPCs.
 
-> 📷 **Screenshot:** the Random character page, with Race, Class, Build, Total level, Prestige class, How many and Generate.
+> **<img width="1042" height="938" alt="image" src="https://github.com/user-attachments/assets/126df47a-a7b8-4fc9-9314-d2f17db0c485" />**
 
 ## The choices
 
