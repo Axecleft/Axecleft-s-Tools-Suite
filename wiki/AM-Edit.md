@@ -4,7 +4,7 @@
 
 Read an existing actor back into the steps, add levels or change classes, and apply only what changed. A copy of the actor is kept first. Players can edit the actors they own.
 
-> 📷 **Screenshot:** the Edit an actor page with an actor picked, and the Open button.
+> **<img width="1046" height="941" alt="image" src="https://github.com/user-attachments/assets/3ea63293-1cc9-4b55-a4f1-1d7ec0c00fbe" />**
 
 ## Choosing the actor
 
