@@ -167,7 +167,7 @@ You can also rename and change a class's own build.
 
 The requirements A&M checks before each prestige class's first level (see [Prestige classes](AM-Build#prestige-classes)). The SRD's come with A&M: 15 core and 9 psionic prestige classes.
 
-> 📷 **Screenshot:** the Prestige requirements page with a prestige class open.
+> **<img width="1441" height="938" alt="image" src="https://github.com/user-attachments/assets/c7951181-721e-4dbd-8424-3b6bfb60d83c" />**
 
 | Control | What it does |
 |---|---|
