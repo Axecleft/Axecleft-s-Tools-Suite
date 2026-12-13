@@ -2,7 +2,7 @@
 
 Your own entries for every Axecleft module live in a journal named **Axecleft's Treasure Lists**: custom gems, art objects, materials, curses, price corrections, Adventurers and Minions' deities, domains and creature details, and the built-in entries you've switched off. Each list is a page with a table. Edit the tables in the journal directly, or use the Treasure Generator's **Lists** tab.
 
-> **<img width="964" height="805" alt="image" src="https://github.com/user-attachments/assets/357aa51d-aae2-4ce5-af94-2646a7da8357" />**
+> **<img width="966" height="810" alt="image" src="https://github.com/user-attachments/assets/bf06169d-407a-4f5d-987b-3796649357a2" />**
 
 ## The pages
 
@@ -69,7 +69,7 @@ Adventurers and Minions' built-in deities are the module's own examples (the SRD
 
 **Where:** Treasure Generator → **Lists** tab.
 
-> **<img width="595" height="1062" alt="image" src="https://github.com/user-attachments/assets/3c60ee04-825a-4a85-872b-b269ce484531" />**
+> **<img width="596" height="994" alt="image" src="https://github.com/user-attachments/assets/bdbbe525-d104-4632-8ba2-5df308f9928a" />**
 
 - **List**: pick a list. It shows how many entries you've added and how many built-ins you've switched off.
 - **Add to List**: a form with that list's columns. Hover a column's label to see what goes in it; the list's notes show under the fields. Fill it in and press **Add to [list]**.
