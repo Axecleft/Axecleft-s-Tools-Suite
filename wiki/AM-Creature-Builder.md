@@ -8,7 +8,7 @@ What it makes is a **plain D35E NPC**: a racial Hit Dice item, D35E's advancemen
 
 The Creature Builder is the GM's unless the setting **Players can build creatures** is on (see [Settings](#settings)).
 
-> 📷 **Screenshot:** the Creature Builder's start page: A new creature, Start from a creature, A random creature and Homebrew components.
+> **<img width="1036" height="947" alt="image" src="https://github.com/user-attachments/assets/ed0e2313-94eb-49e0-bb11-594799f53c90" />**
 
 ## The start page
 
