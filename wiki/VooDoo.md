@@ -10,7 +10,7 @@ On Foundry 11 (D35E 2.4.3) it's **Axecleft's VooDoo for Foundry v11**, version *
 
 ## Setting up mobile accounts (GM)
 
-> 📷 **Screenshot:** the Mobile accounts pop-up, with a player ticked, a password typed and Map ticked, and a player who already has a mobile account.
+> **<img width="562" height="569" alt="image" src="https://github.com/user-attachments/assets/66458b49-dfce-425a-ac0a-beaa9097e2f9" />**
 
 | Control | What it does |
 |---|---|
