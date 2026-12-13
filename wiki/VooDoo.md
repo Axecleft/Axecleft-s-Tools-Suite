@@ -30,7 +30,7 @@ On Foundry 11 (D35E 2.4.3) it's **Axecleft's VooDoo for Foundry v11**, version *
 
 A mobile account logs in straight into the VooDoo window. Foundry's map is switched off on that phone (Foundry's own per-browser setting), unless **Map** is on for the account. If the same browser later logs in with a normal account, the map is switched back on.
 
-> 📷 **Screenshot:** the phone window on the Character view, Stats tab, with the top bar and the bottom bar.
+> **<img width="1080" height="2087" alt="image" src="https://github.com/user-attachments/assets/7fa3edf2-fd16-466d-91de-b345fd3998f9" />**
 
 **Tap to roll, press and hold for options.** A tap rolls an ability, save, skill or attack, casts a spell or uses an item straight away. Pressing and holding opens D35E's own roll options (situational bonus, Take 10 / Take 20, Power Attack and other optional feats, roll mode) in a phone-sized panel. Tap a name with an **ⓘ** to read its description.
 
@@ -99,7 +99,7 @@ The GM's phone has more buttons: see [The GM's phone](#gm-phone).
 
 Foundry's own map, made for touch. Only when **Map** is on for the account.
 
-> 📷 **Screenshot:** the Map view on a phone, with a targeted token, the target chips under the map and the help line.
+> **<img width="1080" height="2091" alt="image" src="https://github.com/user-attachments/assets/75c9588b-cf9b-466f-a8cc-042488571adc" />**
 
 | Touch or control | What it does |
 |---|---|
