@@ -109,7 +109,7 @@ Every feat slot of the character, level by level: a feat every third level, the 
 
 One block per spellcasting or psionic class (both classes of a gestalt character). Spells and Equipment are filled in on your first visit, or when the actor is created without visiting them.
 
-> 📷 **Screenshot:** the Spells step of a cleric 2 / wizard 2, with the domains, the specialist school and the spells by level.
+> **<img width="1049" height="943" alt="image" src="https://github.com/user-attachments/assets/b5318801-fcd1-439d-bfd6-dc1fec043b62" />**
 
 | Control | What it does |
 |---|---|
