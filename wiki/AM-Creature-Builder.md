@@ -135,7 +135,7 @@ It's built from real SRD creatures:
 
 It opens in the builder, where a line at the top names the creatures it was built on. Change anything, or **Reroll**. Nothing is made until **Create creature**.
 
-> 📷 **Screenshot:** a random creature open on Basics, with the "built on" line and Reroll.
+> **<img width="1041" height="950" alt="image" src="https://github.com/user-attachments/assets/4ad28879-0a07-427d-b2ea-aaf09c241f75" />**
 
 <a id="homebrew-components"></a>
 ## Homebrew components
