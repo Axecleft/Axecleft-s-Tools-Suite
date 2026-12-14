@@ -44,8 +44,6 @@ The top of the sheet shows the merchant's name and shop, and "Sells at …%, buy
 > **<img width="1056" height="341" alt="image" src="https://github.com/user-attachments/assets/292c6c29-8810-4bcf-9cd3-448296729017" />**
 > **<img width="1060" height="338" alt="image" src="https://github.com/user-attachments/assets/b897d661-7ec5-4ebb-ae6d-15e3b657aac0" />**
 
- open.
-
 ### GM: shop settings
 
 Click **GM: shop settings** to open or close it. Players don't see it. Open, it takes at most half of the sheet and scrolls in its own box, so the item list stays in view below it.

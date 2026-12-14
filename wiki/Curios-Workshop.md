@@ -4,8 +4,7 @@
 
 Make potions, scrolls, wands and spellbooks from any spell in your spell sources, and psionic tattoos, power stones and dorjes from your power sources. You can also make specific rings, rods, staffs and wondrous items, or roll random ones. Prices follow the SRD. Treasure starts unidentified.
 
-> **<img width="602" height="1002" alt="image" src="https://github.com/user-attachments/assets/cbc75943-8afd-4b15-a894-c548217034e3" />
-**
+> **<img width="602" height="1002" alt="image" src="https://github.com/user-attachments/assets/cbc75943-8afd-4b15-a894-c548217034e3" />**
 
 ## Make
 
@@ -57,8 +56,7 @@ For a spellbook, choosing a class in the list also sets **Spellbook class**, so 
 
 ## Spellbooks
 
-> **<img width="602" height="1009" alt="image" src="https://github.com/user-attachments/assets/cfe8191f-0071-4c8c-8c00-0a45bcb54809" />
-**
+> **<img width="602" height="1009" alt="image" src="https://github.com/user-attachments/assets/cfe8191f-0071-4c8c-8c00-0a45bcb54809" />**
 
 | Control | What it does |
 |---|---|
