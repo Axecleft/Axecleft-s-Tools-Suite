@@ -45,6 +45,8 @@ Os nomes são montados a partir das partes, por exemplo *Fine, Silver Holy Symbo
 
 Suas próprias gemas, objetos de arte, materiais e gemas de adorno vão nas páginas das [listas de tesouros](pt-BR-Listas-de-tesouros): **Custom Gems**, **Custom Art & Jewelry**, **Custom Materials** e **Custom Embellishment Gems**.
 
+> **<img width="603" height="964" alt="image" src="https://github.com/user-attachments/assets/56950e1b-d197-464b-adf9-e135dde73328" />**
+
 ## Configurações do módulo
 
 Em **Configure Settings → Axecleft's Gemstones** (configurar opções):

@@ -2,6 +2,9 @@
 
 Um **kit de armadilha** (Trap Kit) é um item que contém as peças de uma armadilha mecânica pronta, embalada para ser montada em outro lugar. Um personagem o carrega, usa-o para montar a armadilha numa cena e pode embalá-la de novo depois.
 
+> **<img width="918" height="836" alt="image" src="https://github.com/user-attachments/assets/5ce5fa9b-2b3b-4376-bb13-fbb31711dd58" />**
+> **<img width="563" height="657" alt="image" src="https://github.com/user-attachments/assets/f368ede4-86e2-4bad-8ab8-0ac0aae4eb64" />**
+
 > **[Captura de tela: um kit de armadilha numa ficha de personagem]**
 
 ## Conseguir um kit de armadilha
@@ -55,6 +58,8 @@ Cada armadilha montada está **Active** (ativa), **Disabled** (desativada) ou **
 ## My Traps (minhas armadilhas)
 
 **Onde:** **Axecleft's Tools → My Traps**. Jogadores e Mestre.
+
+> **<img width="516" height="360" alt="image" src="https://github.com/user-attachments/assets/53399c3a-88e3-4419-8842-4516d5f4aef5" />**
 
 > **[Captura de tela: My Traps]**
 

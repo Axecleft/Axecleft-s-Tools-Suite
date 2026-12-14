@@ -2,7 +2,7 @@
 
 Suas próprias entradas para os módulos de Axecleft ficam num diário chamado **Axecleft's Treasure Lists**: gemas, objetos de arte, materiais e maldições personalizados, correções de preço, e as entradas embutidas que você desativou. Cada lista é uma página com uma tabela. Edite as tabelas direto no diário, ou use a aba **Lists** (listas) do Treasure Generator.
 
-> **<img width="964" height="805" alt="image" src="https://github.com/user-attachments/assets/357aa51d-aae2-4ce5-af94-2646a7da8357" />**
+> **<img width="966" height="810" alt="image" src="https://github.com/user-attachments/assets/bf06169d-407a-4f5d-987b-3796649357a2" />**
 
 ## As páginas
 
@@ -56,7 +56,7 @@ Entradas embutidas que nunca devem ser usadas, uma página por módulo. **List**
 
 **Onde:** Treasure Generator → aba **Lists**.
 
-> **<img width="595" height="1062" alt="image" src="https://github.com/user-attachments/assets/3c60ee04-825a-4a85-872b-b269ce484531" />**
+> **<img width="596" height="994" alt="image" src="https://github.com/user-attachments/assets/bdbbe525-d104-4632-8ba2-5df308f9928a" />**
 
 - **List** (lista): escolha uma lista. Ela mostra quantas entradas você adicionou e quantas embutidas desativou.
 - **Add to List** (adicionar à lista): um formulário com as colunas dessa lista. Preencha e clique em **Add to [lista]**.
