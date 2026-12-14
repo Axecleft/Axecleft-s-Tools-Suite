@@ -6,6 +6,9 @@ Los personajes fabrican objetos según las reglas del SRD: objetos mágicos con 
 
 Crafting viene con Armory, Curios y Traps. Cada módulo añade sus propias pestañas a la ventana. Consulta [Pestañas de fabricación](es-Pestañas-de-fabricación) para cada pestaña.
 
+> **<img width="1026" height="1002" alt="image" src="https://github.com/user-attachments/assets/6c2e1414-68fd-47b9-8353-be2b3562cec2" />**
+> **<img width="614" height="431" alt="image" src="https://github.com/user-attachments/assets/d8db4da2-f630-4ee9-9451-2c0704f7181b" />**
+
 > **[Captura: la ventana Crafting]**
 
 ## La ventana

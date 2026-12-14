@@ -15,6 +15,8 @@ Cada módulo añade sus propias pestañas. Solo ves las de los módulos que tien
 | [Crystals, psicrowns](#crystals-psicrowns-cristales-psicoronas) (cristales, psicoronas) | Curios | Craft Cognizance Crystal, Craft Psicrown (Fabricar cristal de cognición, Fabricar psicorona) |
 | [Trap kits](#trap-kits-kits-de-trampa) (kits de trampa) | Traps | Craft (trapmaking): Artesanía (fabricación de trampas) |
 
+> **<img width="610" height="248" alt="image" src="https://github.com/user-attachments/assets/7aedf4bf-e8b1-4044-b8dc-bda438a35991" />**
+
 > **[Captura: las pestañas de la ventana Crafting]**
 
 ---
@@ -58,6 +60,8 @@ La regla **Añadir nuevas aptitudes** de la Guía del Dungeon Master (p. 288 de 
 
 ## Specific magic arms (armas mágicas específicas)
 
+> **<img width="624" height="772" alt="image" src="https://github.com/user-attachments/assets/ad98ed50-c795-48a4-a54c-8784f69ac629" />**
+
 Armas, armaduras, escudos y munición mágicos específicos (*Flame Tongue*, *Celestial Armor*…) de tus compendios de objetos.
 
 | Control | Qué hace |
@@ -71,6 +75,8 @@ Armas, armaduras, escudos y munición mágicos específicos (*Flame Tongue*, *Ce
 - La sección de ayuda de la pestaña, **How requirements are found** (cómo se encuentran los requisitos), explica cómo hacer que tus propios objetos se puedan fabricar. Consulta [Fabricación](es-Fabricación#cómo-se-encuentran-los-requisitos).
 
 ## Arms and armor (Craft) (armas y armaduras, Artesanía)
+
+> **<img width="621" height="705" alt="image" src="https://github.com/user-attachments/assets/74793b01-f562-4fdd-93a2-6d6b27d8cbf3" />**
 
 Armas, armaduras, escudos y munición comunes fabricados con Artesanía (SRD).
 
@@ -88,6 +94,9 @@ Armas, armaduras, escudos y munición comunes fabricados con Artesanía (SRD).
 ---
 
 ## Scrolls, potions, wands (pergaminos, pociones, varitas)
+
+> **<img width="622" height="790" alt="image" src="https://github.com/user-attachments/assets/523fd2b4-eb26-4824-bf75-e61d830ac239" />**
+> **<img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/7855a84d-a90e-40c2-9435-e1ebc94befb7" />**
 
 Pergaminos, pociones y varitas, y (mientras Psionics esté activado) piedras de poder, tatuajes psiónicos y dorjes (SRD). Los materiales cuestan ½ del precio base y los PX 1/25 de él.
 
@@ -107,6 +116,8 @@ Pergaminos, pociones y varitas, y (mientras Psionics esté activado) piedras de 
 
 ## Rings, rods, staffs, wondrous (anillos, cetros, bastones, maravillosos)
 
+>**<img width="621" height="891" alt="image" src="https://github.com/user-attachments/assets/08f0e25b-2c0b-4485-852f-511a28965d97" />**
+
 Anillos, cetros, bastones y objetos maravillosos (y objetos psiónicos universales) de tus compendios de objetos (SRD). El precio base es el precio de mercado; los materiales cuestan la mitad, y los PX 1/25.
 
 | Control | Qué hace |
@@ -120,6 +131,8 @@ Anillos, cetros, bastones y objetos maravillosos (y objetos psiónicos universal
 
 ## Alchemical items (objetos alquímicos)
 
+> **<img width="624" height="688" alt="image" src="https://github.com/user-attachments/assets/c42ce538-9be8-4ef5-8ac4-46f4866aa78c" />**
+
 Artesanía (alquimia) según el SRD: las materias primas cuestan ⅓ del precio; una prueba contra la CD del objeto.
 
 | Control | Qué hace |
@@ -132,6 +145,8 @@ Artesanía (alquimia) según el SRD: las materias primas cuestan ⅓ del precio;
 - Solo un lanzador de conjuros puede usar Artesanía (alquimia). Un laboratorio de alquimista da +2.
 
 ## Crystals, psicrowns (cristales, psicoronas)
+
+>**<img width="620" height="737" alt="image" src="https://github.com/user-attachments/assets/8173e890-74a9-47ef-ad6f-9020dc5733fb" />**
 
 Solo mientras Psionics esté activado (Treasure Generator → [ajustes de generación](es-Ajustes-de-generación)). Los materiales cuestan ½ del precio y los PX 1/25 de él.
 
@@ -149,6 +164,8 @@ Solo mientras Psionics esté activado (Treasure Generator → [ajustes de genera
 ---
 
 ## Trap kits (kits de trampa)
+
+> **<img width="614" height="685" alt="image" src="https://github.com/user-attachments/assets/28b0dcba-3075-4bdf-a6b4-89e4929b8ba5" />**
 
 Artesanía (fabricación de trampas) según el SRD: solo trampas mecánicas. El resultado es un objeto **Trap Kit** (kit de trampa) que el personaje puede colocar en algún sitio. Consulta [Kits de trampa](es-Kits-de-trampa).
 

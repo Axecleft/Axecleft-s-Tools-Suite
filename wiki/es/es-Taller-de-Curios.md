@@ -4,7 +4,7 @@
 
 Crea pociones, pergaminos, varitas y libros de conjuros a partir de cualquier conjuro de tus fuentes de conjuros, y tatuajes psiónicos, piedras de poder y dorjes a partir de tus fuentes de poderes. También puedes crear anillos, cetros, bastones y objetos maravillosos concretos, o tirarlos al azar. Los precios siguen el SRD. El tesoro empieza sin identificar.
 
-> **<img width="596" height="1072" alt="image" src="https://github.com/user-attachments/assets/8962409c-1cf8-4a43-bcdb-50a92cdc6fbb" />**
+> **<img width="602" height="1002" alt="image" src="https://github.com/user-attachments/assets/cbc75943-8afd-4b15-a894-c548217034e3" />**
 
 ## Make (crear)
 
@@ -56,7 +56,7 @@ Para un libro de conjuros, elegir una clase en la lista también ajusta **Spellb
 
 ## Libros de conjuros
 
-> **<img width="602" height="1011" alt="image" src="https://github.com/user-attachments/assets/72c44ce0-3b3c-4eca-982f-d722d16f1e17" />**
+> **<img width="602" height="1009" alt="image" src="https://github.com/user-attachments/assets/cfe8191f-0071-4c8c-8c00-0a45bcb54809" />**
 
 | Control | Qué hace |
 |---|---|

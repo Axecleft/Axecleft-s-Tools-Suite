@@ -2,6 +2,9 @@
 
 Un **kit de trampa** (Trap Kit) es un objeto que contiene las piezas de una trampa mecánica ya construida, empaquetada para montarla en otro lugar. Un personaje lo lleva, lo usa para colocar la trampa en una escena, y puede volver a empaquetarla más tarde.
 
+> **<img width="918" height="836" alt="image" src="https://github.com/user-attachments/assets/5ce5fa9b-2b3b-4376-bb13-fbb31711dd58" />**
+> **<img width="563" height="657" alt="image" src="https://github.com/user-attachments/assets/f368ede4-86e2-4bad-8ab8-0ac0aae4eb64" />**
+
 > **[Captura: un kit de trampa en una hoja de personaje]**
 
 ## Conseguir un kit de trampa
@@ -55,6 +58,8 @@ Cada trampa colocada está **Active** (activa), **Disabled** (inutilizada) o **T
 ## My Traps (mis trampas)
 
 **Dónde:** **Axecleft's Tools → My Traps**. Jugadores y DJ.
+
+> **<img width="516" height="360" alt="image" src="https://github.com/user-attachments/assets/53399c3a-88e3-4419-8842-4516d5f4aef5" />**
 
 > **[Captura: My Traps]**
 
