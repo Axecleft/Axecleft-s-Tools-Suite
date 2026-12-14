@@ -8,7 +8,8 @@ It's one module for Foundry 11 and Foundry 13–14. It knows which Foundry it ru
 
 Not to be confused with the **Axecleft's Tool Suite** button in each module's own settings, which holds the welcome window settings (see [Settings](Settings#tool-suite-settings-in-every-module)).
 
-> 📷 **Screenshot:** the Axecleft's Tool Suite window, with a module ticked off (highlighted), one row showing Update available and one Not installed.
+> **<img width="943" height="591" alt="image" src="https://github.com/user-attachments/assets/3d988796-a82f-4cc9-bcc2-a4b9b3912b7a" />**
+
 
 ## Installing
 
