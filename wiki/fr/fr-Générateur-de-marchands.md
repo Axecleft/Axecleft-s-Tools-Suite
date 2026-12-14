@@ -6,7 +6,7 @@ Créez, approvisionnez et réapprovisionnez des marchands D35E. Un marchand est 
 
 La fenêtre a cinq onglets : **Marchand**, **Types de boutique**, **Personnes**, **Sources d'objets** et **Étiquettes de boutique**.
 
-**Visites guidées :** chaque onglet a sa visite guidée. Lancez-la depuis le menu ⋮ de la fenêtre (**Visite de cet onglet**), ou depuis **Configurer les paramètres → Gestion des visites guidées**. Sous Foundry 11, utilisez le bouton **Visite** de la barre de titre.
+**Visites guidées :** chaque onglet a sa visite guidée. Lancez-la depuis le menu ⋮ de la fenêtre (**Visite de cet onglet**), ou depuis **Configurer les paramètres → Gestion des visites guidées**. Sous Foundry 11, utilisez **Visite** dans le menu **Axecleft** de la barre de titre.
 
 > **<img width="1004" height="982" alt="image" src="https://github.com/user-attachments/assets/2ce6e875-666f-41b8-83cd-452722d8bc28" />**
 

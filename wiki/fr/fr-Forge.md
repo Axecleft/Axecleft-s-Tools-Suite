@@ -83,6 +83,8 @@ Une visite guidée de l'onglet Forge se trouve dans le menu **⋮** de la fenêt
 <a id="crystals-tab"></a>
 ## Onglet Cristaux (cristaux de sertissage)
 
+> **<img width="604" height="486" alt="image" src="https://github.com/user-attachments/assets/1726aa1a-ab4a-487f-9994-f45f7b9f7b7d" />**
+
 **Où :** Générateur de trésors → onglet **Cristaux**. Seulement tant que **Configurer les paramètres → Armurerie d'Axecleft → Cristaux de sertissage** est activé (désactivé par défaut ; Foundry recharge quand vous le changez).
 
 Créez des cristaux de sertissage, tirés ou choisis. La liste contient les neuf cristaux d'exemple de l'Armurerie (trois pour les armes, trois pour les armures et trois pour les boucliers, un de chaque rang : Cinder Shard, Stormglass Prism, Huntsman's Eye ; Hushstone, Hearthfire Garnet, Ironheart Opal ; Warden's Pebble, Mirror Mica, Aegis Beryl), et les cristaux de vos compendiums d'objets, comme les cristaux d'augmentation d'Axecleft's Shared Data. Vos compendiums sont lus chaque fois que la fenêtre s'ouvre. Un cristal pris dans un compendium est une copie de l'objet du compendium.
@@ -91,6 +93,8 @@ Réglez [Placer les objets dans](fr-Générateur-de-trésors#placer-les-objets-d
 
 <a id="using-a-crystal"></a>
 ### Utiliser un cristal
+
+> **<img width="563" height="739" alt="image" src="https://github.com/user-attachments/assets/a4d0d514-4e2b-494e-8d25-6cee411e2c98" />**
 
 Tant que le paramètre est activé, une arme, une armure ou un bouclier que porte un personnage a un bouton **Cristal de sertissage** sur sa fiche. Choisissez un cristal dans l'inventaire du personnage et il est serti dans l'objet (un cristal par objet). Un bouton **Cristal** sur l'objet permet ensuite de le retirer et de le remettre dans l'inventaire. La fiche du cristal lui-même a un bouton **Sertir dans…**.
 

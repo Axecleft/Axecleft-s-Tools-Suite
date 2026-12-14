@@ -73,6 +73,20 @@ Les genres qu'aucun module ne couvre viennent toujours de vos compendiums.
 
 **Étiquettes de poids de trésor :** donnez à un objet de vos compendiums l'étiquette d'objet D35E `Treasure weight: 3` et il sort trois fois plus souvent que les autres objets avec lesquels il est tiré. `Treasure weight: 0` le tient à l'écart du trésor aléatoire et du stock des marchands ; on peut toujours le choisir à la main dans la Forge et l'Artisanat. Les objets sans l'étiquette pèsent 1. Ce n'est pas une [étiquette de boutique](fr-Étiquettes-de-boutique) : l'outil Étiquettes de boutique n'y touche donc pas.
 
+> **<img width="590" height="611" alt="image" src="https://github.com/user-attachments/assets/81da9647-426d-45eb-b961-a44459123cd7" />**
+
+<a id="rare-spells"></a>
+## Sorts rares
+
+**Sorts rares** *(à vérifier)* : des sorts hors SRD, comme des trouvailles rares. Une part des sorts des potions, parchemins et baguettes aléatoires, et des listes de sorts des PNJ, vient des sorts hors SRD de vos sources de sorts (suppléments importés, Shared Data…). Les autres restent des sorts du SRD.
+
+- **% des trésors** (5 par défaut) : les potions, parchemins, baguettes et parchemins épiques du [Trésor par niveau](fr-Trésor-par-niveau) et du [Butin Token](fr-Butin-Token).
+- **% du stock des marchands** (5 par défaut) : les potions, parchemins et baguettes du stock des marchands.
+- **% des sorts des PNJ** *(à vérifier)* (5 par défaut) : les sorts qu'[Aventuriers et Serviteurs](fr-Aventuriers-et-Serviteurs) donne aux lanceurs de sorts (il remplace le paramètre **Sorts hors SRD par niveau de lanceur** d'A&M tant que le Générateur de trésors est actif).
+- Décoché : sorts du SRD seulement.
+
+Un sort rare a le même niveau et la même liste (profane, divine, ou celle de la classe) que le sort du SRD qu'il remplace. S'il n'y en a aucun, un sort du SRD est utilisé.
+
 ## Poisons
 
 **… % des tirages d'objets ordinaires deviennent un poison** pris dans vos sources d'objets (règle maison ; 1 % par défaut). Augmentez-le dans les campagnes où le poison est courant. Il faut des poisons dans vos sources d'objets, par exemple les compendiums de Pièges, poisons et maladies.

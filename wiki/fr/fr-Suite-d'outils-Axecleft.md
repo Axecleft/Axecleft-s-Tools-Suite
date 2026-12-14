@@ -8,7 +8,7 @@ C'est un seul module pour Foundry 11 et Foundry 13–14. Il sait sous quel Found
 
 À ne pas confondre avec le bouton **Suite d'outils d'Axecleft** des paramètres de chaque module, qui regroupe les réglages de la fenêtre d'accueil (voir [Paramètres](fr-Paramètres#paramètres-de-la-suite-doutils-dans-chaque-module)).
 
-> 📷 **Capture d'écran :** la fenêtre Suite d'outils d'Axecleft, avec un module décoché (en surbrillance), une ligne indiquant Mise à jour disponible et une Non installé.
+> **<img width="943" height="591" alt="image" src="https://github.com/user-attachments/assets/3d988796-a82f-4cc9-bcc2-a4b9b3912b7a" />**
 
 ## Installation
 

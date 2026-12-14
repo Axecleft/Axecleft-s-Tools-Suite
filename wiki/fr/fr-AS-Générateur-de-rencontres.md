@@ -4,7 +4,7 @@
 
 Des rencontres pour votre groupe selon le Niveau de rencontre, le climat, le terrain et le type de créature. Chacune est construite à partir de l'organisation SRD d'une créature (*meute (7–16)*, *troupe (1–2 diantrefosses, 2–5 diables cornus et 2–5 diables barbelés)*, la famille d'un dragon avec ses petits plus jeunes), avec son NR, sa difficulté pour le groupe, l'XP que chaque personnage gagne et le trésor. Les Niveaux de rencontre, la difficulté et l'XP suivent les règles 3.5.
 
-> 📷 **Capture d'écran :** le Générateur de rencontres, avec le groupe à gauche et quelques rencontres proposées à droite.
+> **<img width="1076" height="903" alt="image" src="https://github.com/user-attachments/assets/a6d1b2b5-2d23-45ab-8d94-cda5ff646efc" />**
 
 ## Groupe
 

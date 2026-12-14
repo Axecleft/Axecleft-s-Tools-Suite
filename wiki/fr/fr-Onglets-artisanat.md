@@ -17,6 +17,8 @@ Chaque module ajoute ses propres onglets. Vous ne voyez que ceux des modules act
 | [Kits de piège](#kits-de-piège) | Pièges | Artisanat (fabrication de pièges) |
 | [Pièges magiques](#magic-traps) | Pièges | Lancer le sort (pièges à sort), Création d'objets merveilleux (pièges à dispositif magique) |
 
+> **<img width="610" height="248" alt="image" src="https://github.com/user-attachments/assets/7aedf4bf-e8b1-4044-b8dc-bda438a35991" />**
+
 > **[Capture : les onglets de la fenêtre d'Artisanat]**
 
 Chaque onglet a une visite guidée, pour les joueurs aussi : le menu **⋮** de la fenêtre d'Artisanat → **Visite de cet onglet** (sous Foundry 11, **Visite** dans le menu **Axecleft** de la barre de titre). Voir [Artisanat](fr-Artisanat#visites-guidées).
@@ -62,6 +64,8 @@ La règle **Ajouter de nouvelles propriétés** du Guide du Maître (p. 288 de l
 
 ## Armes et armures magiques spécifiques
 
+> **<img width="624" height="772" alt="image" src="https://github.com/user-attachments/assets/ad98ed50-c795-48a4-a54c-8784f69ac629" />**
+
 Les armes, armures, boucliers et munitions magiques spécifiques (*Langue de feu*, *Armure céleste*…) de vos compendiums d'objets.
 
 | Commande | Effet |
@@ -75,6 +79,8 @@ Les armes, armures, boucliers et munitions magiques spécifiques (*Langue de feu
 - La section d'aide de l'onglet, **Comment les conditions sont trouvées**, explique comment rendre vos propres objets fabricables. Voir [Artisanat](fr-Artisanat#comment-les-conditions-sont-trouvées).
 
 ## Armes et armures (Artisanat)
+
+> **<img width="621" height="705" alt="image" src="https://github.com/user-attachments/assets/74793b01-f562-4fdd-93a2-6d6b27d8cbf3" />**
 
 Armes, armures, boucliers et munitions ordinaires fabriqués avec Artisanat (SRD).
 
@@ -102,6 +108,9 @@ Seulement tant que **Configurer les paramètres → Armurerie d'Axecleft → Cri
 
 ## Parchemins, potions, baguettes
 
+> **<img width="622" height="790" alt="image" src="https://github.com/user-attachments/assets/523fd2b4-eb26-4824-bf75-e61d830ac239" />**
+> **<img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/7855a84d-a90e-40c2-9435-e1ebc94befb7" />**
+
 Parchemins, potions et baguettes, et (si Psioniques est activé) pierres psioniques, tatouages psioniques et dorjés (SRD). Les fournitures coûtent ½ du prix de base et les PX 1/25 de celui-ci.
 
 | Commande | Effet |
@@ -120,6 +129,8 @@ Parchemins, potions et baguettes, et (si Psioniques est activé) pierres psioniq
 
 ## Anneaux, sceptres, bâtons, merveilleux
 
+>**<img width="621" height="891" alt="image" src="https://github.com/user-attachments/assets/08f0e25b-2c0b-4485-852f-511a28965d97" />**
+
 Anneaux, sceptres, bâtons et objets merveilleux (et objets psioniques universels) de vos compendiums d'objets (SRD). Le prix de base est le prix de vente ; les fournitures en coûtent la moitié, et les PX 1/25.
 
 | Commande | Effet |
@@ -133,6 +144,8 @@ Anneaux, sceptres, bâtons et objets merveilleux (et objets psioniques universel
 
 ## Objets spéciaux
 
+> **<img width="624" height="688" alt="image" src="https://github.com/user-attachments/assets/c42ce538-9be8-4ef5-8ac4-46f4866aa78c" />**
+
 Artisanat (alchimie) selon le SRD : les matières premières coûtent ⅓ du prix ; un test contre le DD de l'objet.
 
 | Commande | Effet |
@@ -145,6 +158,8 @@ Artisanat (alchimie) selon le SRD : les matières premières coûtent ⅓ du pri
 - Seul un lanceur de sorts peut utiliser Artisanat (alchimie). Un laboratoire d'alchimiste donne +2.
 
 ## Cristaux, couronnes psioniques
+
+>**<img width="620" height="737" alt="image" src="https://github.com/user-attachments/assets/8173e890-74a9-47ef-ad6f-9020dc5733fb" />**
 
 Seulement si Psioniques est activé (Générateur de trésors → [Réglages de génération](fr-Réglages-de-génération)). Les fournitures coûtent ½ du prix et les PX 1/25 de celui-ci.
 
@@ -162,6 +177,8 @@ Seulement si Psioniques est activé (Générateur de trésors → [Réglages de 
 ---
 
 ## Kits de piège
+
+> **<img width="614" height="685" alt="image" src="https://github.com/user-attachments/assets/28b0dcba-3075-4bdf-a6b4-89e4929b8ba5" />**
 
 Artisanat (fabrication de pièges) selon le SRD : pièges mécaniques seulement. Le résultat est un objet **Kit de piège** que le personnage peut poser quelque part. Voir [Kits de piège](fr-Kits-de-piège).
 

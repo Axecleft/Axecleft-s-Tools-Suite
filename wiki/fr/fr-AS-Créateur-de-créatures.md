@@ -8,7 +8,7 @@ Le résultat est un **PNJ D35E ordinaire** : un objet de dés de vie raciaux, la
 
 Le Créateur de créatures est réservé au MJ, sauf si le paramètre **Les joueurs peuvent créer des créatures** est activé (voir [Paramètres](#settings)).
 
-> 📷 **Capture d'écran :** la page d'accueil du Créateur de créatures : Une nouvelle créature, Partir d'une créature, Une créature aléatoire et Composants maison.
+> **<img width="1036" height="947" alt="image" src="https://github.com/user-attachments/assets/ed0e2313-94eb-49e0-bb11-594799f53c90" />**
 
 ## La page d'accueil
 
@@ -52,7 +52,7 @@ Quand vous modifiez un PNJ, une ligne en haut le rappelle : rien ne change sur l
 |---|---|
 | **Dés de vie** | Les dés de vie raciaux de la créature. Passer dans la plage d'une taille supérieure de la table de progression fait grandir la créature, comme Faire progresser de D35E. |
 | L'objet de DV raciaux | Affiché avec son **Dé de vie**, son **Bonus de base à l'attaque** (Bon, Moyen ou Faible), sa **Vigueur**, ses **Réflexes** et sa **Volonté** (Bon ou Faible), ses **Points de compétence par DV** et son **FP par DV ajouté**. D35E en tire les points de vie, le BBA, les jets de sauvegarde et les points de compétence. |
-| **Points de vie** | Les dés seulement (D35E ajoute la Constitution). Vide : la moyenne. |
+| **Points de vie** | Les dés seulement (D35E ajoute la Constitution). Vide : la moyenne. **Lancer** les lance. |
 | **Valeurs de caractéristiques** | Laissez une valeur vide (ou tapez –) pour aucune : les créatures artificielles et les morts-vivants n'ont pas de Constitution, les créatures dénuées d'intelligence pas d'Intelligence. |
 | **Progression** | La table de progression de D35E : **De DV**, **À DV** et la taille, ou **Inchangée**. **Ajouter une ligne** en ajoute une. Le bouton Faire progresser de D35E sur la fiche du PNJ lit cette table. |
 
@@ -66,13 +66,13 @@ Les classes d'archétype de D35E : semi-fiélon, créature céleste et fiélonne
 
 ### Attaques
 
-Les **Attaques naturelles** sont notées comme celles d'une créature de taille M (**Dés (taille M)**) ; D35E les adapte à la taille de la créature (**À sa taille**). Chacune a **Combien**, **Principale** ou **Secondaire**, et un **Bonus** : un bonus d'attaque propre (d'altération ou racial), écrit comme le bonus au jet d'attaque de D35E (un nombre ou une formule). Une attaque dont les dés ne changent pas avec la taille les montre fixes, avec un bouton **Adapter à la taille**. La colonne **Attaque** montre le bonus d'attaque et les dégâts à la taille de la créature, et l'attaque à outrance est faite à partir d'elles.
+Les **Attaques naturelles** sont notées comme celles d'une créature de taille M (**Dés (taille M)**) ; D35E les adapte à la taille de la créature (**À sa taille**). Chacune a **Combien**, **Principale** ou **Secondaire**, et un **Bonus** : un bonus d'attaque propre (d'altération ou racial), écrit comme le bonus au jet d'attaque de D35E (un nombre ou une formule). Le bouton à côté des dés passe des dés qui s'adaptent à la taille à des dés fixes, pour des dégâts comme 1d8+5 qui ne changent pas avec la taille. La colonne **Attaque** montre le bonus d'attaque et les dégâts à la taille de la créature, et l'attaque à outrance est faite à partir d'elles.
 
 Les **Attaques spéciales** (souffles, poison, étreinte…) ont une case **/jour** : les utilisations par jour, par exemple 3 pour un souffle utilisable trois fois par jour. Vide garde celles de la fiche, 0 veut dire sans limite quotidienne.
 
 ### Défenses
 
-Les défenses vont sur l'objet de DV raciaux, là où le bestiaire du SRD les garde : **Armure naturelle**, **Résistance à la magie** (un nombre ou une formule comme `11 + @attributes.hd.total`), **Défense critique %**, **Guérison accélérée**, **Régénération**, **Réduction des dégâts** (avec son type : magie, argent, fer froid, adamantium, un alignement, épique, un type d'arme, ou – pour aucun) et **Résistance, immunité et vulnérabilité aux énergies**. Les propriétés spéciales qui donnent des défenses comptent aussi.
+Les défenses vont sur l'objet de DV raciaux, là où le bestiaire du SRD les garde : **Armure naturelle**, **Résistance à la magie** (un nombre ou une formule comme `11 + @attributes.hd.total`), **Défense critique %**, **Guérison accélérée**, **Régénération**, **Réduction des dégâts** (avec son type : magie, argent, fer froid, adamantium, un alignement, épique, un type d'arme, ou – pour aucun) et **Résistance, immunité et vulnérabilité aux énergies** (les types d'énergie du compendium Types de dégâts de D35E, avec **Demi-dégâts** *(à vérifier)* pour une énergie dont la créature ne subit que la moitié des dégâts). Les propriétés spéciales qui donnent des défenses comptent aussi.
 
 ### Propriétés spéciales
 
@@ -100,7 +100,7 @@ N'importe quel sort ou pouvoir, dans le grimoire Pouvoirs magiques du PNJ. Le ni
 | FP | **L'estimation de FP de D35E** (un repère, pas la règle du SRD) : **L'utiliser** la prend. |
 | **Attaques** | Les attaques avec leurs bonus et leurs dégâts, l'organisation, le trésor, l'ajustement de niveau, l'espace occupé et l'allonge, et la progression. |
 | **Éléments** | Ses archétypes, attaques spéciales, particularités et pouvoirs magiques. |
-| **Créatures SRD semblables** | Le SRD fixe le FP d'une nouvelle créature en la comparant à des créatures semblables. Voici les plus proches en dés de vie, points de vie, CA, type et taille, avec leur FP ; **Prendre FP** prend celui du milieu des trois plus proches. Un repère seulement : les attaques spéciales, les défenses et les pouvoirs magiques comptent beaucoup et ne sont pas pris en compte ici. |
+| **Créatures SRD semblables** | Le SRD fixe le FP d'une nouvelle créature en la comparant à des créatures semblables. Voici les plus proches en dés de vie, points de vie, CA, type et taille, avec leur taille et leur FP, et **FP de cette créature** *(à vérifier)* à côté ; **Prendre FP** prend celui du milieu des trois plus proches. Un repère seulement : les attaques spéciales, les défenses et les pouvoirs magiques comptent beaucoup et ne sont pas pris en compte ici. |
 | **À vérifier** | Ce que le créateur a remarqué. Cliquez sur une ligne pour aller à son étape. |
 | **Où** | Le **Dossier** d'une nouvelle créature et, pour le MJ, son **Propriétaire**. |
 
@@ -110,7 +110,7 @@ La nouvelle créature d'un joueur est créée par le Foundry d'un MJ, comme un p
 
 ## Ajouter des éléments
 
-Chaque étape qui prend des éléments a une recherche : **Chercher un composant à ajouter**. Elle parcourt les attaques naturelles et aptitudes raciales de D35E, les attaques spéciales et particularités du bestiaire du SRD (quelque 550, chacune avec ses versions et les créatures qui l'ont), le compendium **Monster Abilities** d'A&M (les capacités génériques du *Manuel des Monstres*, comme Présence terrifiante, Étreinte, Bond, Piétinement et Engloutissement) et vos composants maison. Quand un élément a plusieurs versions, **Versions** les liste. Chaque recherche a un **x** pour l'effacer.
+Chaque étape qui prend des éléments a une recherche : **Chercher un composant à ajouter**. Tapez le nom dans la langue de votre monde ou en anglais : avec un D35E traduit (Babele), les éléments du bestiaire du SRD et les créatures qui les ont affichent leur nom traduit (pointez sur l'un d'eux pour son nom anglais). Leurs courtes descriptions restent telles que la traduction les donne, surtout en anglais. Elle parcourt les attaques naturelles et aptitudes raciales de D35E, les attaques spéciales et particularités du bestiaire du SRD (quelque 550, chacune avec ses versions et les créatures qui l'ont), le compendium **Monster Abilities** d'A&M (les capacités génériques du *Manuel des Monstres*, comme Présence terrifiante, Étreinte, Bond, Piétinement et Engloutissement) et vos composants maison. Quand un élément a plusieurs versions, **Versions** les liste. Chaque recherche a un **x** pour l'effacer.
 
 **Copier d'une créature** : tapez le nom d'une créature du bestiaire, ou déposez n'importe quel PNJ, cochez les éléments voulus puis **Ajouter ceux cochés**.
 
@@ -135,7 +135,7 @@ Elle est construite à partir de vraies créatures du SRD :
 
 Elle s'ouvre dans le créateur, où une ligne en haut nomme les créatures dont elle est tirée. Changez ce que vous voulez, ou **Relancer**. Rien n'est créé avant **Créer la créature**.
 
-> 📷 **Capture d'écran :** une créature aléatoire ouverte sur Généralités, avec la ligne « construite sur » et Relancer.
+> **<img width="1041" height="950" alt="image" src="https://github.com/user-attachments/assets/4ad28879-0a07-427d-b2ea-aaf09c241f75" />**
 
 <a id="homebrew-components"></a>
 ## Composants maison

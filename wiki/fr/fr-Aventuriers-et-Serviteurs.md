@@ -6,7 +6,7 @@ Créez des personnages et des PNJ D35E complets : construisez-en un étape par �
 
 Aventuriers et Serviteurs (A&M) remplace les anciens Ability Assigner et Class Assigner : **Créer un personnage** et **Modifier un acteur** font leur travail.
 
-> 📷 **Capture d'écran :** la page d'accueil d'Aventuriers et Serviteurs, avec les cinq grands choix, la liste des récents et les boutons du MJ.
+> **<img width="1032" height="829" alt="image" src="https://github.com/user-attachments/assets/d8121b42-93e8-4f56-93fd-acbb55dd93a5" />**
 
 ## Pages de ce guide
 

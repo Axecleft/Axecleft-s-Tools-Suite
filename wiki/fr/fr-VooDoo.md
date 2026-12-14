@@ -10,7 +10,7 @@ Sous Foundry 11 (D35E 2.4.3), c'est **Axecleft's VooDoo for Foundry v11**, versi
 
 ## Créer les comptes mobiles (MJ)
 
-> 📷 **Capture d'écran :** la fenêtre Comptes mobiles, avec un joueur coché, un mot de passe tapé et Carte cochée, et un joueur qui a déjà un compte mobile.
+> **<img width="562" height="569" alt="image" src="https://github.com/user-attachments/assets/66458b49-dfce-425a-ac0a-beaa9097e2f9" />**
 
 | Commande | Effet |
 |---|---|
@@ -30,7 +30,7 @@ Sous Foundry 11 (D35E 2.4.3), c'est **Axecleft's VooDoo for Foundry v11**, versi
 
 Un compte mobile se connecte directement dans la fenêtre VooDoo. La carte de Foundry est désactivée sur ce téléphone (le paramètre de Foundry propre à chaque navigateur), sauf si **Carte** est activé pour le compte. Si le même navigateur se connecte plus tard avec un compte normal, la carte est réactivée.
 
-> 📷 **Capture d'écran :** la fenêtre du téléphone dans la vue Personnage, onglet Caractéristiques, avec la barre du haut et la barre du bas.
+> **<img width="1080" height="2087" alt="image" src="https://github.com/user-attachments/assets/7fa3edf2-fd16-466d-91de-b345fd3998f9" />**
 
 **Touchez pour lancer, appuyez longuement pour les options.** Une touche lance une caractéristique, une sauvegarde, une compétence ou une attaque, lance un sort ou utilise un objet tout de suite. Un appui long ouvre les options de jet de D35E (bonus de circonstance, Faire 10 / Faire 20, Attaque en puissance et autres dons optionnels, mode de jet) dans un panneau à la taille du téléphone. Touchez un nom marqué **ⓘ** pour lire sa description.
 
@@ -99,7 +99,7 @@ Le téléphone du MJ a plus de boutons : voir [Le téléphone du MJ](#gm-phone).
 
 La carte de Foundry elle-même, adaptée au tactile. Seulement quand **Carte** est activé pour le compte.
 
-> 📷 **Capture d'écran :** la vue Carte sur un téléphone, avec un token ciblé, les pastilles des cibles sous la carte et la ligne d'aide.
+> **<img width="1080" height="2091" alt="image" src="https://github.com/user-attachments/assets/75c9588b-cf9b-466f-a8cc-042488571adc" />**
 
 | Geste ou commande | Effet |
 |---|---|

@@ -4,7 +4,7 @@
 
 Relisez un acteur existant dans les étapes, ajoutez des niveaux ou changez des classes, et n'appliquez que ce qui a changé. Une copie de l'acteur est gardée d'abord. Les joueurs peuvent modifier les acteurs dont ils sont propriétaires.
 
-> 📷 **Capture d'écran :** la page Modifier un acteur avec un acteur choisi, et le bouton Ouvrir.
+> **<img width="1046" height="941" alt="image" src="https://github.com/user-attachments/assets/3ea63293-1cc9-4b55-a4f1-1d7ec0c00fbe" />**
 
 ## Choisir l'acteur
 

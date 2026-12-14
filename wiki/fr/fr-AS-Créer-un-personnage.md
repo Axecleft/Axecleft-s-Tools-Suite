@@ -6,13 +6,13 @@ Créez un personnage ou un PNJ étape par étape. Les personnages aléatoires et
 
 A&M enregistre vos choix comme le fait la fenêtre de passage de niveau de D35E : l'acteur est créé avec la progression par niveaux de D35E activée, et ses enregistrements de niveau (classe, points de vie et points de compétence de chaque niveau) sont sur la fiche. D35E calcule ensuite le BBA, les jets de sauvegarde, les totaux de compétence, la CA, les attaques, les emplacements de sorts et les aptitudes de classe. Les règles non respectées sont affichées, jamais imposées.
 
-> 📷 **Capture d'écran :** la fenêtre de création à l'étape Classes et niveaux, avec la barre des étapes, le résumé à droite et Retour / Suivant / Créer en bas.
+> **<img width="1002" height="744" alt="image" src="https://github.com/user-attachments/assets/c7d2e36c-5228-4d59-8e09-b6c0f6fa6c17" />**
 
 ## La fenêtre
 
 | Partie | Effet |
 |---|---|
-| **Étapes** (en haut) | **Généralités**, **Caractéristiques**, **Classes et niveaux**, **Compétences**, **Dons**, **Sorts**, **Équipement**, **Vérification**. Ouvrez-en n'importe laquelle à tout moment, dans n'importe quel ordre. Le point de chaque étape indique si elle est terminée (vert) ou demande un coup d'œil. |
+| **Étapes** (en haut) | **Généralités**, **Caractéristiques**, **Classes et niveaux**, **Compétences**, **Dons**, **Sorts**, **Rang divin** (voir [plus bas](#divine-rank)), **Équipement**, **Vérification**. Ouvrez-en n'importe laquelle à tout moment, dans n'importe quel ordre. Le point de chaque étape indique si elle est terminée (vert) ou demande un coup d'œil. |
 | **Résumé** (à droite) | Le personnage jusqu'ici : niveau, points de vie, BBA, jets de sauvegarde et valeurs de caractéristiques, points de compétence et dons encore à choisir, et combien de points restent à vérifier (voyez-les dans Vérification). Il se met à jour au fil de vos choix. |
 | **Retour**, **Suivant** et **Créer** (en bas) | Passer d'une étape à l'autre, ou créer l'acteur depuis n'importe quelle étape (Modifier un acteur : **Appliquer les modifications**). |
 
@@ -23,7 +23,8 @@ A&M enregistre vos choix comme le fait la fenêtre de passage de niveau de D35E 
 | **Nom** | Le nom de l'acteur. |
 | **Personnage joueur** ou **PNJ** | Un personnage joueur (fiche de personnage, richesse de PJ) ou un PNJ (fiche de PNJ, valeur de l'équipement de PNJ). |
 | **Race** | Tirée de vos compendiums. Les ajustements de caractéristiques, la taille, la vitesse, les langues et le don ou les points de compétence supplémentaires de la race suivent. |
-| **Sexe**, **Divinité**, **Âge**, **Taille**, **Poids** | Les détails du personnage. |
+| **Divinité** | Tapez un dieu, ou choisissez-en un dans la liste : les divinités de la page **Deities** (Divinités) du journal [Listes de trésors](fr-Listes-de-trésors) (les exemples d'A&M, puisque le SRD ne nomme aucun dieu, et les vôtres). Une divinité de la liste n'offre à un prêtre que ses domaines, et les alignements à un cran du sien (SRD). Hors de la liste : un prêtre d'une cause ou d'un idéal choisit deux domaines qui lui conviennent. |
+| **Sexe**, **Âge**, **Taille**, **Poids** | Les détails du personnage. |
 | **Alignement** | Certaines classes en demandent un (paladin, moine, druide) : Classes et niveaux avertit quand il ne convient pas. |
 | **Langues** | Les langues propres à la race viennent toutes seules. Cochez les langues supplémentaires, jusqu'au bonus d'Intelligence. |
 | **Portrait** et **Jeton** | Les images du portrait et du token de l'acteur. |
@@ -44,7 +45,7 @@ Les six valeurs de caractéristiques avant les ajustements raciaux, et les augme
 
 Une ligne par niveau de personnage : la classe prise à ce niveau, les points de vie, le BBA, les jets de sauvegarde et ce que le niveau apporte.
 
-> 📷 **Capture d'écran :** l'étape Classes et niveaux d'un rôdeur 3 / roublard 1, avec la colonne Gains, la ligne de la classe de prédilection et la liste À vérifier.
+> **<img width="1046" height="942" alt="image" src="https://github.com/user-attachments/assets/40ba721a-2a7a-44f7-994f-8604df1c58da" />**
 
 | Commande | Effet |
 |---|---|
@@ -108,18 +109,18 @@ Chaque emplacement de don du personnage, niveau par niveau : un don tous les tro
 
 Un bloc par classe de lanceur de sorts ou classe psionique (les deux classes d'un personnage gestalt). Sorts et Équipement sont remplis à votre première visite, ou quand l'acteur est créé sans que vous les ayez ouverts.
 
-> 📷 **Capture d'écran :** l'étape Sorts d'un prêtre 2 / magicien 2, avec les domaines, l'école de spécialisation et les sorts par niveau.
+> **<img width="1049" height="943" alt="image" src="https://github.com/user-attachments/assets/b5318801-fcd1-439d-bfd6-dc1fec043b62" />**
 
 | Commande | Effet |
 |---|---|
 | **Choisir pour moi** | Remplit chaque classe de lanceur avec les sorts ou pouvoirs favoris de son profil, puis au hasard. Modifier un acteur : **Ajouter les sorts des nouveaux niveaux** ajoute ce qu'apportent les nouveaux niveaux et garde les sorts de l'acteur. |
-| **Domaines** | Les deux domaines d'un prêtre (domaines d'alignement seulement pour un prêtre de cet alignement, SRD). Leurs sorts rejoignent la liste, marqués **domaine**, et chaque niveau de sort à partir du 1er reçoit **+1 emplacement de domaine**. |
+| **Domaines** | Les deux domaines d'un prêtre (domaines d'alignement seulement pour un prêtre de cet alignement, SRD) : ceux du compendium Écoles de sorts et domaines de D35E et les vôtres de la page **Domains** (Domaines) du journal [Listes de trésors](fr-Listes-de-trésors), ou seulement ceux de la divinité quand elle est sur la liste des divinités. Leurs sorts rejoignent la liste, marqués **domaine**, et chaque niveau de sort à partir du 1er reçoit **+1 emplacement de domaine**. Un domaine à vous va sur l'acteur comme un don de domaine D35E, son pouvoir accordé écrit dans sa description (D35E n'automatise pas les pouvoirs accordés). |
 | **École de spécialisation** | L'école d'un magicien, et les écoles abandonnées (deux, ou une pour un devin) : leurs sorts ne sont jamais appris, et ceux déjà choisis sont retirés. Chaque niveau de sort à partir du 1er reçoit **+1 emplacement de spécialité** pour un sort de l'école. La liste propose aussi les domaines arcaniques (voir [Magicien à domaine](fr-AS-Variantes-et-profils#domain-wizard)). |
 | **emplacement** | Le sort préparé dans l'emplacement de domaine ou de spécialité de ce niveau (l'emplacement spécial de D35E sur l'acteur). |
 | Sorts par niveau | Chaque niveau de sort : combien de sorts sont connus ou dans le grimoire, combien sont préparés par rapport aux emplacements du jour, et les sorts. Ajoutez-en un par son nom, retirez-en un, ou changez combien de fois il est préparé. Les sorts hors SRD sont marqués. |
 
 Ce que reçoit chaque classe :
-- **Les prêtres, druides, paladins, rôdeurs et adeptes** reçoivent toute la liste de leur classe : tous les sorts du SRD des niveaux qu'ils peuvent lancer, plus des sorts hors SRD aléatoires de vos autres compendiums (paramètre **Sorts hors SRD par niveau de lanceur**). Une partie est préparée pour remplir leurs emplacements.
+- **Les prêtres, druides, paladins, rôdeurs et adeptes** reçoivent toute la liste de leur classe : tous les sorts du SRD des niveaux qu'ils peuvent lancer, plus des sorts hors SRD aléatoires de vos autres compendiums (paramètre **Sorts hors SRD par niveau de lanceur**, ou la part de [Sorts rares](fr-Réglages-de-génération#rare-spells) du Générateur de trésors quand il est actif). Une partie est préparée pour remplir leurs emplacements.
 - **Les magiciens** reçoivent un grimoire : tous les sorts de niveau 0 du SRD, 3 + modificateur d'Intelligence sorts de niveau 1, 2 nouveaux sorts par niveau, et des sorts trouvés en aventure (à chaque niveau de sort, 1, plus 1 tous les 2 niveaux depuis qu'il y a accès, surtout du SRD). Ils sont préparés pour remplir leurs emplacements.
 - **Les ensorceleurs et les bardes** reçoivent les sorts connus de leur table, surtout du SRD.
 - Chaque classe prend d'abord les sorts favoris de son profil.
@@ -129,12 +130,25 @@ Ce que reçoit chaque classe :
 
 L'acteur reçoit les dons de domaine ou d'école, donc la fiche de D35E marque les sorts de domaine, d'école et interdits.
 
+<a id="divine-rank"></a>
+## Rang divin
+
+Pour le jeu épique : un être divin selon les rangs et pouvoirs divins du SRD. L'étape n'apparaît par défaut qu'au MJ (paramètre **Rangs divins (épique)** : le MJ seulement, tout le monde ou personne), et toujours pour un acteur qui a déjà un rang.
+
+| Contrôle | Ce qu'il fait |
+|---|---|
+| **Rang divin** *(à vérifier)* | **Pas divin** *(à vérifier)*, ou de 0 à 20 : quasi-divinité (0), demi-dieu (1–5), divinité mineure (6–10), intermédiaire (11–15) ou majeure (16–20). |
+| Ce que donne le rang | Le bonus divin à la CA, à l'armure naturelle, aux attaques, aux jets de sauvegarde, aux compétences et aux tests de caractéristique ; la résistance à la magie, la réduction des dégâts (épique) et la résistance au feu ; les immunités aux énergies ; le maximum de points de vie par dé de vie (à la place des points de vie choisis dans Classes et niveaux) ; l'aura, les sens et les sens à distance. |
+| **Aptitudes divines saillantes** *(à vérifier)* | Au moins une par rang divin (SRD). ✓ indique que leurs conditions sont remplies (rang, domaines, alignement, autres aptitudes) ; certaines demandent un choix (une énergie, une compétence, un domaine, une arme…). Une quasi-divinité n'en a aucune et n'accorde pas de sorts. |
+
+Sur l'acteur : un buff **Rang divin** que D35E calcule, les immunités que D35E connaît, et chaque aptitude divine saillante comme trait. Les bonus que D35E sait appliquer (résistance à la magie, réduction des dégâts, résistance et immunité aux énergies, Talent divin, Guérison accélérée divine) vont sur la fiche ; les autres sont décrits sur leur trait. Les autres pouvoirs du rang (aura, sens, perception à distance, actions automatiques, déplacement, royaume…) sont écrits dans la description du buff.
+
 <a id="equipment"></a>
 ## Équipement
 
 L'équipement selon le Guide du Maître : la valeur de l'équipement d'un PNJ, ou la richesse d'un PJ pour son niveau.
 
-> 📷 **Capture d'écran :** l'étape Équipement, avec Équipement standard, la ligne Ajouter, la ligne de charge et le trésor pour le reste.
+> **<img width="1051" height="945" alt="image" src="https://github.com/user-attachments/assets/a1969d63-d86a-4889-8986-0c8fa1450cf8" />**
 
 | Commande | Effet |
 |---|---|

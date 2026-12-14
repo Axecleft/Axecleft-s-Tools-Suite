@@ -4,7 +4,7 @@
 
 La Boutique d'Axecleft est une feuille d'acteur pour les acteurs PNJ, utilisée de trois façons : un **marchand** à qui les joueurs achètent et vendent, un tas de **butin**, et la **réserve du groupe**. Elle est fournie avec les Gemmes, l'Armurerie et les Curiosités d'Axecleft ; un seul de ces modules suffit. La feuille utilise le parchemin de D35E, comme les feuilles d'acteur de D35E. Vous pouvez aussi choisir **Boutique d'Axecleft** dans les réglages de feuille de n'importe quel acteur PNJ.
 
-> 📷 **Capture d'écran :** la feuille Boutique d'Axecleft d'un marchand, telle qu'un joueur la voit, sur l'onglet Acheter.
+> **<img width="885" height="706" alt="image" src="https://github.com/user-attachments/assets/2ae23e7d-5c4a-49aa-b037-6597be030997" />**
 
 ## Avant de commencer
 
@@ -39,7 +39,9 @@ Le haut de la feuille montre le nom du marchand et sa boutique, et « Vend à �
 
 **Fiche de personnage** (en haut à droite, MJ seulement) : ouvre le marchand sur la feuille de PNJ de D35E, à côté de la boutique, pour lancer ses caractéristiques, compétences, jets de sauvegarde et attaques. La boutique reste la feuille de l'acteur.
 
-> 📷 **Capture d'écran :** la feuille d'un marchand telle que le MJ la voit, avec **MJ : réglages de la boutique** ouvert.
+> **<img width="1060" height="344" alt="image" src="https://github.com/user-attachments/assets/c5103c0c-0f50-4175-b627-c41d085183ea" />**
+> **<img width="1056" height="341" alt="image" src="https://github.com/user-attachments/assets/292c6c29-8810-4bcf-9cd3-448296729017" />**
+> **<img width="1060" height="338" alt="image" src="https://github.com/user-attachments/assets/b897d661-7ec5-4ebb-ae6d-15e3b657aac0" />**
 
 ### MJ : réglages de la boutique
 
@@ -173,7 +175,8 @@ La même feuille sert à un tas de butin (un coffre, un corps à fouiller) et à
 
 Un contenant est déverrouillé, sans piège et ouvert tant que vous ne lui donnez pas de serrure ou de piège.
 
-> 📷 **Capture d'écran :** la feuille d'un contenant de butin telle que le MJ la voit, avec **MJ : réglages** ouvert (lignes de la serrure, du contenant et du piège).
+> **<img width="923" height="933" alt="image" src="https://github.com/user-attachments/assets/71e88b4c-1fd1-4e23-a757-51ccaf3063de" />**
+> **<img width="919" height="932" alt="image" src="https://github.com/user-attachments/assets/fc14729a-cebd-4b4d-a827-2d7830902557" />**
 
 ## Butin : côté MJ
 

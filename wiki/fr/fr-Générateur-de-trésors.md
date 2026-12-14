@@ -57,6 +57,6 @@ Les visites guidées parcourent un onglet une partie à la fois, en montrant ce 
 
 - **Visite de cet onglet** : dans le menu **⋮** de la fenêtre (en haut à droite). Elle lance la visite de l'onglet ouvert.
 - **Configurer les paramètres → Gestion des visites guidées** : la liste de toutes les visites dans Foundry.
-- **Foundry 11** : un bouton **Visite** dans la barre de titre de la fenêtre, à la place du menu ⋮.
+- **Foundry 11** : **Visite** dans la barre de titre de la fenêtre (menu **Axecleft**), à la place du menu ⋮.
 
 La fenêtre d'accueil qui s'ouvre au démarrage de Foundry a aussi **Faire une visite guidée**, qui ouvre la Gestion des visites guidées.

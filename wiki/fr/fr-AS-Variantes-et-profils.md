@@ -143,7 +143,7 @@ Le profil change aussi l'équipement : l'arc d'un archer reçoit le meilleur bon
 
 **Où :** la page d'accueil → **Profils de jeu**. MJ seulement.
 
-> 📷 **Capture d'écran :** la page Profils de jeu avec le profil archer du guerrier ouvert.
+> **<img width="1441" height="948" alt="image" src="https://github.com/user-attachments/assets/ea2c3173-0ae0-427c-846b-91678598a2c5" />**
 
 | Commande | Effet |
 |---|---|
@@ -167,7 +167,7 @@ Vous pouvez aussi renommer et changer le profil propre à une classe.
 
 Les conditions qu'A&M vérifie avant le premier niveau de chaque classe de prestige (voir [Classes de prestige](fr-AS-Créer-un-personnage#prestige-classes)). Celles du SRD sont fournies avec A&M : 15 classes de prestige de base et 9 psioniques.
 
-> 📷 **Capture d'écran :** la page Conditions des classes de prestige avec une classe de prestige ouverte.
+> **<img width="1441" height="938" alt="image" src="https://github.com/user-attachments/assets/c7951181-721e-4dbd-8424-3b6bfb60d83c" />**
 
 | Commande | Effet |
 |---|---|

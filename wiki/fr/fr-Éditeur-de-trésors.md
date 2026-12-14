@@ -1,6 +1,6 @@
 # Éditeur de trésors (Éditeur de trésors d'Axecleft)
 
-**Où :** Générateur de trésors → onglet **Trésors**. Sur la feuille d'un trésor, le MJ a aussi un bouton **Éditeur de trésors** dans la barre de titre, qui ouvre cet onglet sur ce trésor. MJ seulement.
+**Où :** Générateur de trésors → onglet **Trésors**. Sur la feuille d'un trésor, le MJ a aussi **Éditeur de trésors** dans la barre de titre (dans son menu **Axecleft** quand la feuille a d'autres boutons de la suite), qui ouvre cet onglet sur ce trésor. MJ seulement.
 
 Créez, remplissez, enregistrez et partagez des trésors. Un trésor est un coffre que vos joueurs peuvent piller : un acteur PNJ dans le dossier d'Acteurs **Trésors**, ouvert sur la feuille de butin de D35E, avec une image de coffre aléatoire (tirée des icônes de Foundry) comme portrait et comme token. Placez-le sur une scène comme n'importe quel acteur.
 
@@ -8,7 +8,7 @@ L'onglet Trésors fait partie du [Générateur de trésors](fr-Générateur-de-t
 
 Recommandés avec lui : l'Armurerie et les Curiosités (armes et armures magiques et autres objets magiques pour les trésors) et Pièges, poisons et maladies d'Axecleft (des acteurs pièges pour chaque piège du SRD, pour piéger un coffre).
 
-> 📷 **Capture d'écran :** l'onglet Trésors du Générateur de trésors avec un trésor choisi, montrant la liste des trésors, l'image du coffre et le Contenu
+> **<img width="606" height="1006" alt="image" src="https://github.com/user-attachments/assets/4b13ea4d-048e-4e91-86e4-cb034f76de57" />**
 
 L'onglet comporte ces parties, de haut en bas : [Trésor](#hoard), [le nom du trésor et Les joueurs peuvent le piller](#players-can-loot-it), [Contenu](#contents), [Valeur cible](#target-value), [Rassembler le butin](#gather-loot), [Sur la scène](#on-the-scene), [Donner à un seul](#give-to-one) et [Partager entre le groupe](#share-among-the-party).
 
@@ -43,7 +43,7 @@ Sous la liste, l'image du coffre et le nom du trésor, et la case **Les joueurs 
 <a id="contents"></a>
 ## Contenu
 
-> 📷 **Capture d'écran :** la section Contenu avec des pièces, quelques objets et les totaux
+> **<img width="601" height="866" alt="image" src="https://github.com/user-attachments/assets/23d7d118-339a-4474-b041-fbf52d2724a3" />**
 
 ### Pièces
 
@@ -163,7 +163,8 @@ Une ligne indique lequel de ces cas vous voyez. S'il n'y a personne du tout, l'o
 - Les **objets** sont distribués du plus précieux au moins précieux, chacun à celui qui a le moins jusque-là. Une pile de 50 au plus est partagée objet par objet ; une pile plus grande part d'un bloc.
 - La fenêtre liste les pièces, les objets, la valeur et le poids de chaque personnage, et les pièces qui restent dans le trésor. Appuyez sur **Oui** pour partager.
 
-> 📷 **Capture d'écran :** la fenêtre Partager avec les pièces, les objets, la valeur et le poids de chaque personnage
+> **<img width="594" height="856" alt="image" src="https://github.com/user-attachments/assets/d3c4737c-b73e-4b43-b2d7-b7e09acca143" />**
+> **<img width="564" height="582" alt="image" src="https://github.com/user-attachments/assets/118b5695-9b21-4257-9014-e6f72819f182" />**
 
 ## Visites guidées
 

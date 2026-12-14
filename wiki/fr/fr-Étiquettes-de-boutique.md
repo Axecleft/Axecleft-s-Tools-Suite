@@ -25,17 +25,19 @@ Les étiquettes de boutique sont des étiquettes d'objet D35E ordinaires, écrit
 2. **Afficher** : Tous les objets, Objets avec étiquettes de boutique, Objets sans étiquettes de boutique, Lignes avec de nouvelles suggestions, ou Lignes cochées.
 3. **Filtrer par nom, dossier ou étiquette** pour réduire les lignes. Les longues listes affichent 600 lignes à la fois ; filtrez pour voir le reste.
 4. Chaque ligne montre l'**Objet**, comment il est **Vendu comme** actuellement, et ses **Étiquettes de boutique**. Modifiez directement les étiquettes d'une ligne, séparées par des virgules.
-5. Cochez les lignes à modifier. La case de l'en-tête coche ou décoche toutes les lignes affichées.
+5. Cochez les lignes à modifier. La case de l'en-tête coche ou décoche toutes les lignes affichées. Cliquer sur le nom d'un objet coche sa ligne.
 6. Pour modifier beaucoup de lignes à la fois :
    - **Ajouter** : ajoute une étiquette à chaque ligne cochée.
    - **Retirer** : retire une étiquette de chaque ligne cochée.
    - **Effacer** : efface les étiquettes de chaque ligne cochée.
    - **Réinitialiser** : revient aux étiquettes actuelles plus les suggestions.
+
+   Si aucune ligne n'est cochée, ils agissent sur la dernière ligne où vous avez cliqué ou tapé (et la cochent).
 7. Appuyez sur **Écrire les étiquettes sur les objets cochés**, et confirmez. Une ligne cochée sans étiquette voit ses étiquettes de boutique retirées. Seules les étiquettes de boutique changent ; les autres étiquettes d'un objet sont gardées.
 
 ## Remarques
 
-- Cet onglet a une visite guidée : le menu ⋮ de la fenêtre → **Visite de cet onglet**, ou **Configurer les paramètres → Gestion des visites guidées** (sous Foundry 11, le bouton **Visite** de la barre de titre).
+- Cet onglet a une visite guidée : le menu ⋮ de la fenêtre → **Visite de cet onglet**, ou **Configurer les paramètres → Gestion des visites guidées** (sous Foundry 11, **Visite** dans le menu **Axecleft** de la barre de titre).
 - Seuls les compendiums de vos [Sources d'objets](fr-Générateur-de-marchands#onglet-sources-dobjets) approvisionnent les marchands.
 - Les compendiums verrouillés sont déverrouillés pour l'écriture, puis reverrouillés.
 - Écrivez les étiquettes dans **vos propres** compendiums. Les compendiums du système et des modules sont remplacés lors de leurs mises à jour, et les étiquettes seraient perdues.

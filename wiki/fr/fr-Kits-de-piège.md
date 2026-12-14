@@ -2,6 +2,9 @@
 
 Un **kit de piège** est un objet qui contient les pièces d'un piège mécanique prêt à l'emploi, emballé pour être posé ailleurs. Un personnage le transporte, s'en sert pour poser le piège sur une scène, et peut le remballer plus tard.
 
+> **<img width="918" height="836" alt="image" src="https://github.com/user-attachments/assets/5ce5fa9b-2b3b-4376-bb13-fbb31711dd58" />**
+> **<img width="563" height="657" alt="image" src="https://github.com/user-attachments/assets/f368ede4-86e2-4bad-8ab8-0ac0aae4eb64" />**
+
 > **[Capture : un kit de piège sur une feuille de personnage]**
 
 ## Obtenir un kit de piège
@@ -60,6 +63,8 @@ Chaque piège posé est **Actif**, **Désactivé** ou **Déclenché**.
 
 **Où :** **Outils d'Axecleft → Mes pièges**. Joueurs et MJ.
 
+> **<img width="516" height="360" alt="image" src="https://github.com/user-attachments/assets/53399c3a-88e3-4419-8842-4516d5f4aef5" />**
+
 > **[Capture : Mes pièges]**
 
 ### Pour les joueurs
@@ -103,4 +108,4 @@ Dans **Configurer les paramètres → Pièges, poisons et maladies d'Axecleft**.
 
 ## Visites guidées
 
-Les onglets **Kits de piège** et **Pièges magiques** de la fenêtre d'Artisanat ont chacun une visite guidée : le menu **⋮** de la fenêtre → **Visite de cet onglet** (sous Foundry 11, le bouton **Visite** de la barre de titre), ou **Configurer les paramètres → Gestion des visites guidées**.
+Les onglets **Kits de piège** et **Pièges magiques** de la fenêtre d'Artisanat ont chacun une visite guidée : le menu **⋮** de la fenêtre → **Visite de cet onglet** (sous Foundry 11, **Visite** dans le menu **Axecleft** de la barre de titre), ou **Configurer les paramètres → Gestion des visites guidées**.

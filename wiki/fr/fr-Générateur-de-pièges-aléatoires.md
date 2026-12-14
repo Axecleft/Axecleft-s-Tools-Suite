@@ -66,4 +66,4 @@ Les pièges d'exemple du SRD ont des caractéristiques fixes et ne peuvent donc 
 
 ## Visites guidées
 
-Le Générateur de pièges aléatoires et sa fenêtre **Personnaliser** ont chacun une visite guidée : le menu **⋮** de la fenêtre → **Visite de cette fenêtre** (sous Foundry 11, le bouton **Visite** de la barre de titre), ou **Configurer les paramètres → Gestion des visites guidées**.
+Le Générateur de pièges aléatoires et sa fenêtre **Personnaliser** ont chacun une visite guidée : le menu **⋮** de la fenêtre → **Visite de cette fenêtre** (sous Foundry 11, **Visite** dans le menu **Axecleft** de la barre de titre), ou **Configurer les paramètres → Gestion des visites guidées**.

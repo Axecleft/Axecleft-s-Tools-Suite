@@ -8,7 +8,8 @@ Les Fiches imprimables d'Axecleft fonctionnent sur Foundry 13 et 14 (versions 1.
 
 Les fiches imprimées sont dans la langue du monde : chaque libellé, titre et ligne calculée, ainsi que les boutons, entrées de menu et paramètres, passent par les fichiers de traduction de la suite (voir [Langues](fr-Langues)). Le français est inclus.
 
-> 📷 **Capture d'écran :** la barre de titre d'une feuille d'acteur avec le menu Axecleft ouvert sur Imprimer, et le menu du clic droit de la barre latérale des Acteurs avec les entrées Imprimer
+> **<img width="927" height="844" alt="image" src="https://github.com/user-attachments/assets/91bf576f-06f1-4e56-a51d-5b2b018b67b3" />**
+> **<img width="263" height="446" alt="image" src="https://github.com/user-attachments/assets/4354b4d8-e3de-4e09-a4fc-84a0702d6029" />**
 
 ## Comment imprimer
 
@@ -30,14 +31,14 @@ Trois présentations :
 | **Feuille style eTools** (*eTools-style sheet*) | La présentation de la feuille de personnage standard d'eTools. Les sections s'enchaînent d'une page à l'autre (pas de sauts de page forcés), et les lanceurs de sorts ont une section de sorts après leurs dons. |
 | **Bloc de statistiques du Manuel des Monstres** (*Monster Manual stat block*) | Le bloc de statistiques habituel (Dés de vie, Initiative, Vitesse de déplacement, Classe d'armure, Attaque de base/Lutte, Attaque, Attaque à outrance, Espace occupé/Allonge, Attaques spéciales, Particularités, Jets de sauvegarde, Caractéristiques, Compétences, Dons), les lignes d'écologie (Environnement, Organisation sociale, Facteur de puissance, Trésor, Alignement, Évolution possible, Ajustement de niveau), les sorts s'il y en a, puis la biographie de l'acteur comme description. |
 
-> 📷 **Capture d'écran :** la page 1 de la feuille 3.5 classique à côté d'un bloc de statistiques du Manuel des Monstres
+> **<img width="1878" height="905" alt="image" src="https://github.com/user-attachments/assets/f2d544b8-b5e5-4e34-bd7a-6b1eb8206648" />**
 
 <a id="grimoire"></a>
 ### Grimoire
 
 **Grimoire (deux colonnes)** imprime les sorts d'un lanceur (ou les pouvoirs d'un manifesteur) comme le *Manuel des Joueurs* les présente : le nom de chaque sort, son école, son niveau, ses composantes, son temps d'incantation, sa portée, sa zone ou ses cibles, sa durée, son jet de sauvegarde et sa résistance à la magie, puis sa description complète. Les chiffres sont calculés pour ce lanceur, comme D35E le fait quand le sort est lancé : niveau de lanceur, DD de sauvegarde, portées et durées, et les valeurs qui augmentent avec le niveau. Il n'est proposé que pour les acteurs qui ont des sorts.
 
-> 📷 **Capture d'écran :** une page du grimoire en deux colonnes.
+> **<img width="817" height="852" alt="image" src="https://github.com/user-attachments/assets/4e322b72-58a8-4216-aa5f-a2e353058d67" />**
 
 ### La feuille style eTools
 
@@ -78,7 +79,7 @@ Les marchands créés par le [Générateur de marchands](fr-Générateur-de-marc
 | **Joueur** | Une **liste de prix** de ce qu'il peut voir sur la feuille, avec une case à cocher par objet et des lignes de notes. Un joueur n'a besoin que de la permission Limité sur un marchand pour l'imprimer, comme pour commercer. |
 | **MJ** | Le **stock complet** : vrais noms, objets cachés et marchandises signalés, valeur, prix unitaire et total du stock. Puis les réglages de la boutique (prix, % des marchandises, marchandage, vol à la tire et sécurité, interdictions, bourse) et les dernières entrées du journal. |
 
-> 📷 **Capture d'écran :** la liste de prix d'un marchand pour un joueur à côté du stock complet du MJ
+> **<img width="1902" height="921" alt="image" src="https://github.com/user-attachments/assets/1caf4b13-1e83-4265-a760-2d3d4fd1e632" />**
 
 <a id="loot"></a>
 ### Tas de butin et réserve du groupe

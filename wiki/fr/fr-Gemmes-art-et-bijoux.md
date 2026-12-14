@@ -55,6 +55,8 @@ Les noms sont construits à partir des éléments, par exemple *Symbole sacré b
 
 Vos propres gemmes, objets d'art, matériaux, gemmes d'ornement et pièces toutes faites vont dans les pages des [Listes de trésors](fr-Listes-de-trésors) : **Gemmes personnalisées**, **Art et bijoux personnalisés**, **Matériaux personnalisés**, **Gemmes d'ornement personnalisées** et **Art tout fait personnalisé**.
 
+> **<img width="603" height="964" alt="image" src="https://github.com/user-attachments/assets/56950e1b-d197-464b-adf9-e135dde73328" />**
+
 ## Visites guidées
 
 Les onglets Gemmes, Objets d'art et Bijoux ont chacun une visite guidée, dans le menu **⋮** de la fenêtre (**Visite de cet onglet**). Voir [Visites guidées](fr-Générateur-de-trésors#tours).

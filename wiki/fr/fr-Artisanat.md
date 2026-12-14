@@ -6,6 +6,9 @@ Les personnages fabriquent des objets selon les règles du SRD : objets magiques
 
 L'Artisanat est fourni avec l'Armurerie, les Curiosités et les Pièges. Chaque module ajoute ses propres onglets à la fenêtre. Voir [Onglets d'artisanat](fr-Onglets-artisanat) pour chaque onglet.
 
+> **<img width="1026" height="1002" alt="image" src="https://github.com/user-attachments/assets/6c2e1414-68fd-47b9-8353-be2b3562cec2" />**
+> **<img width="614" height="431" alt="image" src="https://github.com/user-attachments/assets/d8db4da2-f630-4ee9-9451-2c0704f7181b" />**
+
 > **[Capture : la fenêtre d'Artisanat]**
 
 ## La fenêtre

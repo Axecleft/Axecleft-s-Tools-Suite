@@ -83,4 +83,4 @@ Vos poisons et maladies personnalisés apparaissent dans la liste **Modèle** du
 
 ## Visite guidée
 
-Le Créateur de poisons et maladies a une visite guidée : le menu **⋮** de la fenêtre → **Visite de cette fenêtre** (sous Foundry 11, le bouton **Visite** de la barre de titre), ou **Configurer les paramètres → Gestion des visites guidées**.
+Le Créateur de poisons et maladies a une visite guidée : le menu **⋮** de la fenêtre → **Visite de cette fenêtre** (sous Foundry 11, **Visite** dans le menu **Axecleft** de la barre de titre), ou **Configurer les paramètres → Gestion des visites guidées**.

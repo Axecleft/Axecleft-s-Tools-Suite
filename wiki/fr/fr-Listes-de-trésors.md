@@ -1,10 +1,10 @@
 # Les listes de trésors et l'onglet Listes
 
-Vos propres entrées pour les modules d'Axecleft se trouvent dans un journal nommé **Axecleft's Treasure Lists** : gemmes, objets d'art, matériaux et malédictions personnalisés, corrections de prix, et les entrées intégrées que vous avez désactivées. Chaque liste est une page avec un tableau. Modifiez les tableaux directement dans le journal, ou utilisez l'onglet **Listes** du Générateur de trésors.
+Vos propres entrées pour tous les modules d'Axecleft se trouvent dans un journal nommé **Axecleft's Treasure Lists** : gemmes, objets d'art, matériaux et malédictions personnalisés, corrections de prix, les divinités, domaines et détails de créatures d'Aventuriers et Serviteurs, et les entrées intégrées que vous avez désactivées. Chaque liste est une page avec un tableau. Modifiez les tableaux directement dans le journal, ou utilisez l'onglet **Listes** du Générateur de trésors.
 
 Les noms des pages et des colonnes sont donnés ci-dessous en anglais, avec leur traduction entre parenthèses ; dans votre monde, le journal les affiche dans sa langue.
 
-> **<img width="964" height="805" alt="image" src="https://github.com/user-attachments/assets/357aa51d-aae2-4ce5-af94-2646a7da8357" />**
+> **<img width="966" height="810" alt="image" src="https://github.com/user-attachments/assets/bf06169d-407a-4f5d-987b-3796649357a2" />**
 
 ## Les pages
 
@@ -17,6 +17,9 @@ Les noms des pages et des colonnes sont donnés ci-dessous en anglais, avec leur
 | **Custom Premade Art** (Art tout fait personnalisé) | Gemmes | Vos propres objets d'art et livres tout faits, générés exactement tels qu'ils sont écrits. Voir [ci-dessous](#custom-premade-art). |
 | **Custom Curses** (Malédictions personnalisées) | Générateur de trésors | Curse, Table, Weight, Items, What it does, Penalties (buff). L'onglet **Listes** montre la probabilité de chaque malédiction sur sa table. Voir [Objets maudits](fr-Objets-maudits#quelle-est-la-probabilité-dune-malédiction-personnalisée-). |
 | **Price Corrections** (Corrections de prix) | Générateur de trésors | Item, Compendium, Price (gp), Note |
+| **Deities** (Divinités) | Aventuriers et Serviteurs | Deity, Title, Alignment, Domains, Favored Weapon, Portfolio, Holy Symbol. Voir [Créer un personnage](fr-AS-Créer-un-personnage#généralités). |
+| **Domains** (Domaines) | Aventuriers et Serviteurs | Domain, Alignment, Granted Power, 1st à 9th (ses sorts de domaine). Voir [Créer un personnage](fr-AS-Créer-un-personnage#spells). |
+| **Creature Details** (Détails des créatures, *à vérifier*) | Aventuriers et Serviteurs | Creature, Environment, Organization : vos formulations pour ce que le Créateur de créatures reprend du SRD. Voir [Créateur de créatures](fr-AS-Créateur-de-créatures#généralités). |
 | **Disabled Entries (module)** (Entrées désactivées) | chaque module | Name, List |
 
 Le journal est écrit dans la langue de votre monde, noms des pages compris. Chaque page explique ses colonnes, une par ligne, et se termine par une ligne d'exemple dans un tableau séparé qui n'est jamais lu. Gardez les en-têtes de colonnes tels quels : les modules relisent les tableaux grâce à eux. Quand la langue du monde change, les pages sont réécrites la prochaine fois que le MJ charge le monde, en gardant vos lignes ; une page dont les en-têtes de colonnes ont été modifiés à la main est laissée telle quelle.
@@ -60,13 +63,15 @@ Corrigez le prix d'objets de compendium sans modifier le compendium.
 
 ### Entrées désactivées
 
-Les entrées intégrées qui ne doivent jamais servir, une page par module. **List** est la liste à laquelle elles appartiennent (par exemple `gems`, `curses`), ou `any`. Une entrée désactivée n'est jamais tirée ni proposée.
+Les entrées intégrées qui ne doivent jamais servir, une page par module. **List** est la liste à laquelle elles appartiennent (par exemple `gems`, `curses`, `deities`), ou `any`. Une entrée désactivée n'est jamais tirée ni proposée.
+
+Les divinités intégrées d'Aventuriers et Serviteurs sont les exemples du module (le SRD ne nomme aucun dieu) : désactivez celles dont vous ne voulez pas sur sa page Entrées désactivées, et ajoutez les vôtres sur **Deities**. Une ligne de cette page qui porte le nom d'une divinité intégrée la remplace.
 
 ## L'onglet Listes
 
 **Où :** Générateur de trésors → onglet **Listes**.
 
-> **<img width="595" height="1062" alt="image" src="https://github.com/user-attachments/assets/3c60ee04-825a-4a85-872b-b269ce484531" />**
+> **<img width="596" height="994" alt="image" src="https://github.com/user-attachments/assets/bdbbe525-d104-4632-8ba2-5df308f9928a" />**
 
 - **Liste** : choisissez une liste. Elle montre combien d'entrées vous avez ajoutées et combien d'entrées intégrées vous avez désactivées.
 - **Ajouter à la liste** : un formulaire avec les colonnes de cette liste. Survolez l'étiquette d'une colonne pour voir ce qu'elle contient ; les notes de la liste s'affichent sous les champs. Remplissez-le et appuyez sur **Ajouter à [liste]**.

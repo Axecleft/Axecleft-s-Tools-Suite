@@ -4,7 +4,7 @@
 
 Créez des potions, parchemins, baguettes et grimoires à partir de n'importe quel sort de vos sources de sorts, et des tatouages psioniques, pierres psioniques et dorjés à partir de vos sources de pouvoirs. Vous pouvez aussi créer des anneaux, sceptres, bâtons et objets merveilleux précis, ou en tirer au hasard. Les prix suivent le SRD. Le trésor commence non identifié.
 
-> **<img width="596" height="1072" alt="image" src="https://github.com/user-attachments/assets/8962409c-1cf8-4a43-bcdb-50a92cdc6fbb" />**
+> **<img width="602" height="1002" alt="image" src="https://github.com/user-attachments/assets/cbc75943-8afd-4b15-a894-c548217034e3" />**
 
 ## Créer
 
@@ -56,7 +56,7 @@ Pour un grimoire, choisir une classe dans la liste règle aussi **Classe du grim
 
 ## Grimoires
 
-> **<img width="602" height="1011" alt="image" src="https://github.com/user-attachments/assets/72c44ce0-3b3c-4eca-982f-d722d16f1e17" />**
+> **<img width="602" height="1009" alt="image" src="https://github.com/user-attachments/assets/cfe8191f-0071-4c8c-8c00-0a45bcb54809" />**
 
 | Commande | Effet |
 |---|---|
@@ -64,6 +64,25 @@ Pour un grimoire, choisir une classe dans la liste règle aussi **Classe du grim
 | **Niveau de sort maximal** | Avec des sorts aléatoires : de 0 (tours de magie seulement) à 9. |
 | **Nombre de sorts** | Avec des sorts aléatoires : niveaux aléatoires de 0 au maximum, sans doublons. S'arrête plus tôt si le livre est plein (100 pages). |
 | **Classe du grimoire** | La classe dans le grimoire de laquelle vont les sorts quand le propriétaire les apprend (Magicien par défaut). |
+
+<a id="copying-a-scroll-into-a-spellbook"></a>
+### Copier un parchemin dans un grimoire
+
+**Où :** la feuille d'un parchemin que porte un personnage → **Scribe** (dans le menu **Axecleft** de la feuille quand elle a d'autres boutons de la suite). MJ et joueurs.
+
+La règle du SRD pour ajouter un sort au grimoire d'un magicien à partir d'un parchemin :
+
+| Étape | Ce qui se passe |
+|---|---|
+| **Déchiffrer** *(à vérifier)* | Art de la magie DD 20 + niveau du sort. Cochez **Déchiffré** *(à vérifier)* pour la sauter : déjà déchiffré, ou avec *lecture de la magie*. |
+| **Copier** | Art de la magie DD 15 + niveau du sort. **Lancer**, **Faire 10** *(à vérifier)*, ou (MJ) **Réussit**. Art de la magie s'utilise seulement avec formation. |
+| **Encre et pages** *(à vérifier)* | 100 po par page, une page par niveau de sort (une pour un sort de niveau 0) ; 24 heures. Coché, l'encre est payée avec les pièces du personnage avant les tests, donc elle est dépensée même en cas d'échec. |
+
+- **Grimoire** : les grimoires profanes préparés du personnage. Seuls les sorts profanes peuvent être copiés, et seulement ceux de la liste de la classe du grimoire.
+- **Réussite** : le sort entre dans le grimoire à son niveau, et le sort du parchemin est consommé : sa magie passe dans le livre.
+- **Échec** : le parchemin est gardé, mais le personnage ne peut pas retenter ce sort avant d'avoir gagné un rang en Art de la magie.
+
+Le sort est celui du parchemin, ou trouvé d'après le nom du parchemin dans vos sources de sorts. Une macro peut faire de même : `game.modules.get("axeclefts-curios").api.scribe(actor, scroll)`.
 
 ## Objets psioniques
 

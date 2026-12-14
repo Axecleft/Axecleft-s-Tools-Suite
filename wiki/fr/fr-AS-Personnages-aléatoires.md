@@ -4,7 +4,7 @@
 
 Un personnage ou un PNJ aléatoire, ou plusieurs d'un coup. Choisissez ce qui compte ; tout ce qui reste sur **Aléatoire** est choisi pour vous par les profils de classe, inspirés des PNJ d'exemple du Guide du Maître.
 
-> 📷 **Capture d'écran :** la page Personnage aléatoire, avec Race, Classe, Profil, Niveau total, Classe de prestige, Combien et Générer.
+> **<img width="1042" height="938" alt="image" src="https://github.com/user-attachments/assets/126df47a-a7b8-4fc9-9314-d2f17db0c485" />**
 
 ## Les choix
 
