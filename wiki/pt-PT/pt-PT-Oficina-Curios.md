@@ -4,7 +4,7 @@
 
 Crie poções, pergaminhos, varinhas e grimórios a partir de qualquer magia das suas fontes de magias, e tatuagens psiónicas, pedras de poder e dorjes a partir das suas fontes de poderes. Também pode criar anéis, bastões, cajados e itens maravilhosos específicos, ou lançá-los aleatoriamente. Os preços seguem o SRD. O tesouro começa não identificado.
 
-> **<img width="596" height="1072" alt="image" src="https://github.com/user-attachments/assets/8962409c-1cf8-4a43-bcdb-50a92cdc6fbb" />**
+> **<img width="602" height="1002" alt="image" src="https://github.com/user-attachments/assets/cbc75943-8afd-4b15-a894-c548217034e3" />**
 
 ## Make (criar)
 
@@ -56,7 +56,7 @@ Para um grimório, escolher uma classe na lista também define **Spellbook class
 
 ## Grimórios
 
-> **<img width="602" height="1011" alt="image" src="https://github.com/user-attachments/assets/72c44ce0-3b3c-4eca-982f-d722d16f1e17" />**
+> **<img width="602" height="1009" alt="image" src="https://github.com/user-attachments/assets/cfe8191f-0071-4c8c-8c00-0a45bcb54809" />**
 
 | Controlo | O que faz |
 |---|---|

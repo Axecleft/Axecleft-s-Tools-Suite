@@ -15,6 +15,8 @@ Cada módulo adiciona os seus próprios separadores. Só vê os separadores dos 
 | [Crystals, psicrowns](#crystals-psicrowns-cristais-psicoroas) (cristais, psicoroas) | Curios | Craft Cognizance Crystal, Craft Psicrown (Criar Cristal de Cognição, Criar Psicoroa) |
 | [Trap kits](#trap-kits-kits-de-armadilha) (kits de armadilha) | Traps | Craft (trapmaking): Ofícios (armadilhas) |
 
+> **<img width="610" height="248" alt="image" src="https://github.com/user-attachments/assets/7aedf4bf-e8b1-4044-b8dc-bda438a35991" />**
+
 > **[Captura de ecrã: os separadores da janela Crafting]**
 
 ---
@@ -58,6 +60,8 @@ A regra **Adicionar novas habilidades** do Livro do Mestre (p. 288 da edição e
 
 ## Specific magic arms (armas mágicas específicas)
 
+> **<img width="624" height="772" alt="image" src="https://github.com/user-attachments/assets/ad98ed50-c795-48a4-a54c-8784f69ac629" />**
+
 Armas, armaduras, escudos e munições mágicas específicas (*Flame Tongue*, *Celestial Armor*…) dos seus compêndios de itens.
 
 | Controlo | O que faz |
@@ -71,6 +75,8 @@ Armas, armaduras, escudos e munições mágicas específicas (*Flame Tongue*, *C
 - A secção de ajuda do separador, **How requirements are found** (como as exigências são encontradas), explica como tornar os seus próprios itens fabricáveis. Veja [Fabricação](pt-PT-Fabricação#como-as-exigências-são-encontradas).
 
 ## Arms and armor (Craft) (armas e armaduras, Ofícios)
+
+> **<img width="621" height="705" alt="image" src="https://github.com/user-attachments/assets/74793b01-f562-4fdd-93a2-6d6b27d8cbf3" />**
 
 Armas, armaduras, escudos e munição comuns feitos com Ofícios (SRD).
 
@@ -88,6 +94,9 @@ Armas, armaduras, escudos e munição comuns feitos com Ofícios (SRD).
 ---
 
 ## Scrolls, potions, wands (pergaminhos, poções, varinhas)
+
+> **<img width="622" height="790" alt="image" src="https://github.com/user-attachments/assets/523fd2b4-eb26-4824-bf75-e61d830ac239" />**
+> **<img width="616" height="486" alt="image" src="https://github.com/user-attachments/assets/7855a84d-a90e-40c2-9435-e1ebc94befb7" />**
 
 Pergaminhos, poções e varinhas e (enquanto Psionics estiver ativado) pedras de poder, tatuagens psiónicas e dorjes (SRD). Os materiais custam ½ do preço base e o XP 1/25 dele.
 
@@ -107,6 +116,8 @@ Pergaminhos, poções e varinhas e (enquanto Psionics estiver ativado) pedras de
 
 ## Rings, rods, staffs, wondrous (anéis, bastões, cajados, maravilhosos)
 
+>**<img width="621" height="891" alt="image" src="https://github.com/user-attachments/assets/08f0e25b-2c0b-4485-852f-511a28965d97" />**
+
 Anéis, bastões, cajados e itens maravilhosos (e itens psiónicos universais) dos seus compêndios de itens (SRD). O preço base é o preço de mercado; os materiais custam metade, e o XP 1/25.
 
 | Controlo | O que faz |
@@ -120,6 +131,8 @@ Anéis, bastões, cajados e itens maravilhosos (e itens psiónicos universais) d
 
 ## Alchemical items (itens alquímicos)
 
+> **<img width="624" height="688" alt="image" src="https://github.com/user-attachments/assets/c42ce538-9be8-4ef5-8ac4-46f4866aa78c" />**
+
 Ofícios (alquimia) pelo SRD: as matérias-primas custam ⅓ do preço; um teste contra a CD do item.
 
 | Controlo | O que faz |
@@ -132,6 +145,8 @@ Ofícios (alquimia) pelo SRD: as matérias-primas custam ⅓ do preço; um teste
 - Só um conjurador pode usar Ofícios (alquimia). Um laboratório de alquimista dá +2.
 
 ## Crystals, psicrowns (cristais, psicoroas)
+
+>**<img width="620" height="737" alt="image" src="https://github.com/user-attachments/assets/8173e890-74a9-47ef-ad6f-9020dc5733fb" />**
 
 Só enquanto Psionics estiver ativado (Treasure Generator → [definições de geração](pt-PT-Definições-de-geração)). Os materiais custam ½ do preço e o XP 1/25 dele.
 
@@ -149,6 +164,8 @@ Só enquanto Psionics estiver ativado (Treasure Generator → [definições de g
 ---
 
 ## Trap kits (kits de armadilha)
+
+> **<img width="614" height="685" alt="image" src="https://github.com/user-attachments/assets/28b0dcba-3075-4bdf-a6b4-89e4929b8ba5" />**
 
 Ofícios (armadilhas) pelo SRD: só armadilhas mecânicas. O resultado é um item **Trap Kit** (kit de armadilha) que o personagem pode montar em algum lugar. Veja [Kits de armadilha](pt-PT-Kits-de-armadilha).
 

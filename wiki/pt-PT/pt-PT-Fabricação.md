@@ -6,6 +6,9 @@ Os personagens fabricam itens pelas regras do SRD: itens mágicos com talentos d
 
 O Crafting vem com Armory, Curios e Traps. Cada módulo adiciona os seus próprios separadores à janela. Veja [Separadores de fabricação](pt-PT-Separadores-de-fabricação) para cada separador.
 
+> **<img width="1026" height="1002" alt="image" src="https://github.com/user-attachments/assets/6c2e1414-68fd-47b9-8353-be2b3562cec2" />**
+> **<img width="614" height="431" alt="image" src="https://github.com/user-attachments/assets/d8db4da2-f630-4ee9-9451-2c0704f7181b" />**
+
 > **[Captura de ecrã: a janela Crafting]**
 
 ## A janela
